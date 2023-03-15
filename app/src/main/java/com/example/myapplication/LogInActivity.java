@@ -8,9 +8,13 @@ import android.util.Log;
 import android.view.View;
 import android.view.View.OnClickListener;
 import android.widget.Button;
+import android.widget.EditText;
 import android.widget.TextView;
+import android.widget.Toast;
 
 import com.example.myapplication.LogInActivity;
+import com.google.android.material.textfield.TextInputEditText;
+import com.google.android.material.textfield.TextInputLayout;
 
 public class LogInActivity extends AppCompatActivity {
 
@@ -28,6 +32,19 @@ public class LogInActivity extends AppCompatActivity {
     public void forgotPw(View v) {
         Intent intent = new Intent(this, ResetPasswordActivity.class);
         startActivity(intent);
+    }
+
+    public void signIn(View v) {
+
+        String email = ((TextInputLayout)findViewById(R.id.etSignInEmail)).getEditText().getText().toString();
+        String pw = ((TextInputLayout)findViewById(R.id.etSignInPassword)).getEditText().getText().toString();
+
+        if (email.equals("dami") && pw.equals("oh")) {
+            Intent i = new Intent(this, MainActivity.class);
+            startActivity(i);
+        } else {
+            Toast.makeText(this, "Invalid username or password!", Toast.LENGTH_LONG).show();
+        }
     }
 
 }

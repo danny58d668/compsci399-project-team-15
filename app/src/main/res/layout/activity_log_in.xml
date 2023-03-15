@@ -107,7 +107,8 @@
                 android:paddingEnd="20dp"
                 android:paddingBottom="20dp"
                 android:text="Sign In"
-                app:cornerRadius="10dp" />
+                app:cornerRadius="10dp"
+                android:onClick="signIn"/>
         </FrameLayout>
 
         <!--forgot pw-->
