@@ -8,10 +8,17 @@
     android:background="@color/white"
     tools:context=".LogInActivity">
 
-    <Button
-        android:id="@+id/button"
+
+    <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:text="Button" />
+        android:layout_gravity="bottom">
+
+        <com.google.android.material.bottomnavigation.BottomNavigationView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:menu="@menu/bottom_navbar"/>
+
+    </LinearLayout>
 
 </ScrollView>
