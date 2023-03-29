@@ -38,6 +38,12 @@ public class MainActivity extends AppCompatActivity {
             case R.id.nav_about:
                 Toast.makeText(this, "about", Toast.LENGTH_SHORT).show();
                 return true;
+            case R.id.nav_login:
+                Toast.makeText(this, "Login", Toast.LENGTH_SHORT).show();
+                Intent login = new Intent(this, LogInActivity.class);
+                startActivity(login);
+                return true;
+
             case R.id.nav_logout:
                 Toast.makeText(this, "logout", Toast.LENGTH_SHORT).show();
             default:
