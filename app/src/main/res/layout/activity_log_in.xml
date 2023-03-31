@@ -154,7 +154,7 @@
                 android:clickable="true"
                 android:fontFamily="@font/comfortaa"
                 android:onClick="goToSignUp"
-                android:text="Sign up"
+                android:text="@string/sign_up"
                 android:textColor="#FF0000"
                 android:textSize="14sp" />
 
