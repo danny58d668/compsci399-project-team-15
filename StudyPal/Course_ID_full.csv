@@ -1,0 +1,2591 @@
+Course ID,Name
+ASTRO 100,"Planets, Stars and Galaxies"
+ASTRO 200,Astrobiology
+BIOMED 399,Capstone: Biomedical Science
+BIOSCI 100,Antarctica: The Frozen Continent
+BIOSCI 101,Life! Origins and Mechanisms
+BIOSCI 106,Foundations of Biochemistry
+BIOSCI 107,Biology for Biomedical Science: Cellular Processes
+BIOSCI 108,Biodiversity: Patterns of Life
+BIOSCI 109,Ecology and Evolution: The Continuum of Life
+BIOSCI 201,Cellular and Molecular Biology
+BIOSCI 202,Genetics
+BIOSCI 203,Biochemistry
+BIOSCI 204,Principles of Microbiology
+BIOSCI 205,"Plant, Cell and Environment"
+BIOSCI 206,Principles of Ecology
+BIOSCI 207,Adaptive Form and Function
+BIOSCI 208,Invertebrate Diversity
+BIOSCI 210,Evolution and the Origin of Life
+BIOSCI 220,Quantitative Biology
+BIOSCI 322,"Evolution of Genes, Populations and Species"
+BIOSCI 324,Plant Pathology and Symbiosis
+BIOSCI 325,Plant Diversity and Function
+BIOSCI 326,Plant Biotechnology for Crops and Health
+BIOSCI 328,Fisheries and Aquaculture
+BIOSCI 333,Marine Ecology and Conservation
+BIOSCI 334,Biology of Marine Organisms
+BIOSCI 335,Ecological Physiology
+BIOSCI 337,Animal Behaviour
+BIOSCI 338,Biology of Terrestrial Animals
+BIOSCI 347,Environmental Microbiology and Biotechnology
+BIOSCI 348,Food and Industrial Microbiology
+BIOSCI 349,Biomedical Microbiology
+BIOSCI 350,Protein Structure and Function
+BIOSCI 351,Molecular Genetics
+BIOSCI 353,Molecular and Cellular Regulation
+BIOSCI 355,Genomics and Genome Biology
+BIOSCI 356,Developmental Biology and Cancer
+BIOSCI 358,Nutritional Science
+BIOSCI 394,Terrestrial Ecology and Conservation
+BIOSCI 395,Pacific Biogeography and Biodiversity
+BIOSCI 399,Capstone: Biology: The Science of the 21st Century
+BIOSCI 700,Phylogenetics
+BIOSCI 701,Practical Approaches in Genomics
+BIOSCI 702,Modelling Biological Processes
+BIOSCI 704,Practical Applications of Cell Analysis
+BIOSCI 724,Marine Ecology
+BIOSCI 725,Ecological Physiology
+BIOSCI 727,Aquaculture
+BIOSCI 729,Evolutionary Biology
+BIOSCI 730,Entomology and Biosecurity
+BIOSCI 731,Biogeography
+BIOSCI 734,Terrestrial Plant Ecology
+BIOSCI 735,Advanced Behavioural Ecology
+BIOSCI 736,Microbial Genomics and Metabolism
+BIOSCI 737,High Resolution Imaging of Biological Molecules
+BIOSCI 738,Advanced Biological Data Analysis
+BIOSCI 739,Dialogues in Biology
+BIOSCI 741,Applied Microbiology and Biotechnology
+BIOSCI 746,The Molecular Machinery of The Cell
+BIOSCI 747,Biosecurity and Invasion Biology
+BIOSCI 748,Weed and Pest Management
+BIOSCI 749,Microbiomes
+BIOSCI 752,Plant Genomics and Biotechnology
+BIOSCI 755,Genomics and Gene Expression
+BIOSCI 757,"Molecular Form, Function and Design"
+BIOSCI 758,"Development, Differentiation and Disease"
+BIOSCI 759,Cell and Molecular Biomedicine
+BIOSCI 760,Biosystematics
+BIOSCI 761,Thesis Proposal
+BIOSCI 762,BSc(Hons) Dissertation Proposal
+BIOSCI 763,Professional Applications of Ecology
+BIOSCI 764,Human Virology
+BIOSCI 765,Translating Biomedical Science into Therapeutic Strategies
+BIOSCI 766,Global Change Ecology
+CHEM 100,Molecules that Changed the World
+CHEM 110,Chemistry of the Living World
+CHEM 120,Chemistry of the Material World
+CHEM 150,Concepts in Chemistry
+CHEM 251,Structure and Spectroscopy
+CHEM 252,Properties and Analysis of Matter
+CHEM 253,Making Molecules: Synthesis and Isolation
+CHEM 260,Introduction to Green Chemistry
+CHEM 310,Structural Chemistry and Spectroscopy
+CHEM 320,Design and Reactivity of Inorganic Compounds
+CHEM 330,Contemporary Organic Chemistry
+CHEM 340,Advanced Analytical Chemistry
+CHEM 351,Chemicals Big and Small: Nano-material to Bio-macromolecules
+CHEM 360,Contemporary Green Chemistry
+CHEM 380,Materials Chemistry
+CHEM 390,Medicinal Chemistry
+CHEM 392,Issues in Drug Design and Development
+CHEM 399,Capstone: Chemistry
+CHEM 710,Advanced Physical Chemistry
+CHEM 720,Advanced Inorganic Chemistry
+CHEM 730,Modern Methods for the Synthesis of Bioactive Molecules
+CHEM 735,Advanced Medicinal Chemistry
+CHEM 738,Biomolecular Chemistry
+CHEM 741,Chemometrics and Quality Assurance in Chemistry
+CHEM 750,Advanced Topics in Chemistry 1
+CHEM 750A,Advanced Topics in Chemistry 1
+CHEM 751,Advanced Topics in Chemistry 2
+CHEM 751A,Advanced Topics in Chemistry 2
+CHEM 760,Advanced Green Chemistry
+COMPSCI 101,Principles of Programming
+COMPSCI 110,Introduction to Computer Systems
+COMPSCI 111,An Introduction to Practical Computing
+COMPSCI 120,Mathematics for Computer Science
+COMPSCI 130,Introduction to Software Fundamentals
+COMPSCI 210,Computer Organisation
+COMPSCI 215,Data Communications and Security
+COMPSCI 220,Algorithms and Data Structures
+COMPSCI 225,Discrete Structures in Mathematics and Computer Science
+COMPSCI 230,Object Oriented Software Development
+COMPSCI 235,Software Development Methodologies
+COMPSCI 289,Research Seminar in Computer Science
+COMPSCI 313,Computer Architecture
+COMPSCI 315,Data Communications Technologies
+COMPSCI 316,Cyber Security
+COMPSCI 320,Applied Algorithmics
+COMPSCI 331,Large-Scale Software Development
+COMPSCI 335,Web Programming and Distributed Services
+COMPSCI 340,Operating Systems
+COMPSCI 345,Human-computer Interaction
+COMPSCI 350,Mathematical Foundations of Computer Science
+COMPSCI 351,Fundamentals of Database Systems
+COMPSCI 367,Artificial Intelligence
+COMPSCI 369,Computational Methods in Interdisciplinary Science
+COMPSCI 373,Computer Graphics and Image Processing
+COMPSCI 389,Research Methods in Computer Science
+COMPSCI 399,Capstone: Computer Science
+COMPSCI 701,Creating Maintainable Software
+COMPSCI 705,Advanced Topics in Human Computer Interaction
+COMPSCI 711,Parallel and Distributed Computing
+COMPSCI 715,Advanced Computer Graphics
+COMPSCI 717,Fundamentals of Algorithmics
+COMPSCI 718,Programming for Industry
+COMPSCI 719,Programming with Web Technologies
+COMPSCI 720,Advanced Design and Analysis of Algorithms
+COMPSCI 726,Network Defence and Countermeasures
+COMPSCI 732,Software Tools and Techniques
+COMPSCI 742,Advanced Internet: Global Data Communications
+COMPSCI 747,Computing Education
+COMPSCI 750,Computational Complexity
+COMPSCI 751,Advanced Topics in Database Systems
+COMPSCI 752,Big Data Management
+COMPSCI 753,Algorithms for Massive Data
+COMPSCI 760,Advanced Topics in Machine Learning
+COMPSCI 761,Advanced Topics in Artificial Intelligence
+COMPSCI 762,Foundations of Machine Learning
+COMPSCI 765,Modelling Minds
+COMPSCI 773,Intelligent Vision Systems
+EARTHSCI 105,Earth＊s Natural Hazards
+EARTHSCI 120,Planet Earth
+EARTHSCI 202,Earth History
+EARTHSCI 203,Rock and Minerals
+EARTHSCI 205,New Zealand: Half a Billion Years on the Edge
+EARTHSCI 208,Earth Structure
+EARTHSCI 220,Practice in Earth Sciences 1
+EARTHSCI 261,Climate and Society
+EARTHSCI 303,Sedimentary Systems
+EARTHSCI 307,From Ice House to Greenhouse
+EARTHSCI 308,Tectonic and Magmatic Systems
+EARTHSCI 320,Practice in Earth Sciences 2
+EARTHSCI 361,Imaging the Subsurface
+EARTHSCI 372,Engineering Geology
+EARTHSCI 399,Capstone: Earth Sciences
+EARTHSCI 714,Earthquake Geology
+EARTHSCI 732,Reconstructing Environmental Change
+EARTHSCI 752,Understanding Volcanic Systems
+EARTHSCI 754,Advanced Sedimentology
+EARTHSCI 770,Engineering Geological Mapping
+EARTHSCI 771,Advanced Engineering Geology
+EARTHSCI 772,Hydrogeology
+ENVMGT 701,Environmental Management in Practice
+ENVMGT 741,Social Change for Sustainability
+ENVMGT 742,Social Dimensions of Global Environmental Change
+ENVMGT 744,Resource Management
+ENVMGT 746,Collaborative Environmental Management
+ENVMGT 748,Coastal Management
+ENVMGT 749,Ethical Environmental Futures
+ENVMGT 751,River Management
+ENVPHYS 100,"Sun, Sand, Surf: Science of Aotearoa"
+ENVPHYS 200,Earth Observations and Models
+ENVPHYS 701,Atmosphere and Ocean Dynamics
+ENVPHYS 702,Subsurface Characterisation with Geophysical Methods
+ENVSCI 101,"Environment, Science and Management"
+ENVSCI 201,Natural and Human Environmental Systems
+ENVSCI 203,Modelling Environmental Systems
+ENVSCI 301,Environmental Science in Practice
+ENVSCI 303,"Environmental Science, Risk and Society"
+ENVSCI 399,Capstone: Environmental Science
+ENVSCI 701,Research Practice in Environmental Science
+ENVSCI 705,Handling Environmental Data
+ENVSCI 706,Special Topic
+ENVSCI 711,Assessing Environmental Effects
+ENVSCI 713,Air Quality and Atmospheric Processes
+ENVSCI 714,Environmental Pollution
+ENVSCI 716,Applied Freshwater Ecology
+ENVSCI 737,Applied Terrestrial Ecology
+ENVSCI 738,Water and Society
+EXERSCI 100G,Exercise and Fitness: Myths and Reality
+EXERSCI 101,Foundations of Exercise and Sport Sciences
+EXERSCI 103,Human Anatomy
+EXERSCI 105,Exercise Prescription
+EXERSCI 201,Exercise Physiology 1
+EXERSCI 203,Biomechanics 1
+EXERSCI 205,Motor Learning
+EXERSCI 206,Exercise Nutrition
+EXERSCI 207,Sport Psychology
+EXERSCI 271,Advanced Exercise Assessment and Prescription
+EXERSCI 301,Exercise Physiology 2
+EXERSCI 303,Biomechanics 2
+EXERSCI 304,Sport Psychology
+EXERSCI 305,Movement Neuroscience
+EXERSCI 307,Psychology of Physical Activity
+EXERSCI 309,Project in Exercise Sciences
+EXERSCI 371,Practicum in Exercise and Sport Sciences
+EXERSCI 399,Capstone: Applying Exercise Sciences
+EXERSCI 702,Projects in the Exercise Sciences
+EXERSCI 704,Advanced Techniques in Biomechanics
+EXERSCI 705,Research in the Exercise Sciences
+EXERSCI 706,Seminar in Advanced Exercise Physiology
+EXERSCI 708,Advanced Seminar in Movement Neuroscience
+EXERSCI 711,Exercise and Performance Psychology
+EXERSCI 714,Special Topics in the Exercise Sciences
+EXERSCI 720,Clinical Exercise Physiology 1
+EXERSCI 721,Clinical Exercise Physiology 2
+EXERSCI 731,Physiotherapy Healthcare
+EXERSCI 732,Exercise for Rehabilitation
+EXERSCI 733,Musculoskeletal Outpatients
+EXERSCI 734,Physiotherapy Practice
+EXERSCI 735,Neurological Rehabilitation
+EXERSCI 736,Acute Care
+EXERSCI 737,Physiotherapy in the Community
+EXERSCI 741,Advanced Physiotherapy Practice
+EXERSCI 775,Seminar in Clinical Exercise Physiology
+EXERSCI 776,Clinical Exercise Practicum 1
+EXERSCI 777,Clinical Exercise Practicum 2
+EXERSCI 778,Clinical Exercise Practicum 3
+EXERSCI 779,Clinical Exercise Practicum 4
+FOODSCI 100,Foundations of Food and Nutrition
+FOODSCI 110,Concepts in Food and Nutrition
+FOODSCI 200,Food Composition and Nutrition
+FOODSCI 202,Food Preservation
+FOODSCI 301,Food Quality Attributes
+FOODSCI 306,Principles of Food Processing
+FOODSCI 310,Theory of Food Product Design
+FOODSCI 399,Capstone: Food and Nutrition
+FOODSCI 706,Food Safety
+FOODSCI 707,Food Science
+FOODSCI 708,Advanced Food Science
+FOODSCI 715,Food Allergens and Intolerants
+FOODSCI 740,Food Analysis
+FOODSCI 750,Advanced Topics in Food Science 1
+FOODSCI 751,Advanced Topics in Food Science 2
+FORENSIC 701,Fundamental Concepts in Forensic Science
+FORENSIC 702,Introduction to Forensic Science
+FORENSIC 703,Statistics and Molecular Biology for Forensic Science
+FORENSIC 704,Techniques and Applications for Forensic Science
+FORENSIC 707A,Project in Forensic Science
+GEOG 101,Earth Surface Processes and Landforms
+GEOG 102,Geography of the Human Environment
+GEOG 103G,Mapping Our World
+GEOG 104,Cities and Urbanism
+GEOG 202,"Cities, Regions and Communities"
+GEOG 250,Geographical Research in Practice
+GEOG 261,Climate and Society
+GEOG 305,"Population, Health and Society"
+GEOG 320,Resources and Environmental Management
+GEOG 325,The Human Dimension of Disasters
+GEOG 327,"Politics, Markets and Economies"
+GEOG 335,Applied Physical Geography
+GEOG 351,Coastal and Marine Studies
+GEOG 399,Capstone: Geography
+GEOG 701,Research in Practice
+GEOG 719,Geographies of Housing and Urban Change
+GEOG 725,"People, Participation and Development"
+GEOG 738,Future Food and Biological Economies
+GEOG 746,Applied Coastal Geomorphology
+GEOG 761,Special Topic: Monitoring Change from Space with Machine Learning
+GEOG 771,Spatial Analysis and Geocomputation
+GEOPHYS 310,Physics of the Earth
+GEOPHYS 311,"Atmosphere, Ocean, and Climate Physics"
+GEOPHYS 399,Capstone: Geophysics
+GISCI 241,Principles of Remote Sensing
+GISCI 242,Principles of GIScience
+GISCI 343,GIScience Programming and Development
+MARINE 100,The Oceans Around Us
+MARINE 202,Principles of Marine Science
+MARINE 302,Dynamics of Marine Systems
+MARINE 303,Freshwater and Estuarine Ecology
+MARINE 305,Practical Skills in Marine Science
+MARINE 399,Capstone: Marine Science
+MARINE 701,Current Issues in Marine Science
+MARINE 702,Field Techniques in Marine Science
+MARINE 703,Marine Protected Areas
+MARINE 705,Ocean Management and Planning
+MARINE 707,Applied Estuarine Ecology
+MATHS 102,Functioning in Mathematics
+MATHS 108,General Mathematics 1
+MATHS 110,Mathematics for Natural Sciences
+MATHS 120,Algebra
+MATHS 130,Calculus
+MATHS 162,Computational Mathematics
+MATHS 190,Great Ideas Shaping our World
+MATHS 199,Advancing in Mathematics
+MATHS 208,General Mathematics 2
+MATHS 250,Algebra and Calculus 2
+MATHS 253,Algebra and Calculus 3
+MATHS 254,Fundamental Concepts of Mathematics
+MATHS 260,Differential Equations
+MATHS 270,Numerical Computation
+MATHS 302,Perspectives in Mathematics Education
+MATHS 315,Mathematical Logic
+MATHS 320,Algebraic Structures
+MATHS 326,Combinatorics
+MATHS 328,Algebra and Applications
+MATHS 332,Real Analysis
+MATHS 333,Analysis in Higher Dimensions
+MATHS 334,Algebraic Geometry
+MATHS 340,Real and Complex Calculus
+MATHS 341,Complex Analysis
+MATHS 361,Partial Differential Equations
+MATHS 362,Methods in Applied Mathematics
+MATHS 363,Advanced Modelling and Computation
+MATHS 399,Capstone: Mathematics
+MATHS 702,Mathematical Processes in the Curriculum
+MATHS 712,Teaching and Learning in Algebra
+MATHS 715,Graph Theory and Combinatorics
+MATHS 720,Group Theory
+MATHS 725,Lie Groups and Lie Algebras
+MATHS 730,Measure Theory and Integration
+MATHS 731,Functional Analysis
+MATHS 734,Algebraic Geometry
+MATHS 740,Complex Analysis
+MATHS 761,Dynamical Systems
+MATHS 762,Nonlinear Partial Differential Equations
+MATHS 763,Advanced Partial Differential Equations
+MATHS 765,Mathematical Modelling
+MATHS 770,Advanced Numerical Analysis
+MATHS 787,Special Topic: Inverse Problems and Stochastic Differential Equations
+PHYSICS 102,Basic Concepts of Physics
+PHYSICS 120,Advancing Physics 1
+PHYSICS 121,Advancing Physics 2
+PHYSICS 140,Digital Fundamentals
+PHYSICS 160,Physics for the Life Sciences
+PHYSICS 201,Classical and Thermal Physics
+PHYSICS 202,Electromagnetism
+PHYSICS 203,Relativity and Quantum Physics
+PHYSICS 244,Electronics and Imaging
+PHYSICS 309,Special Study
+PHYSICS 331,Classical Mechanics and Electrodynamics
+PHYSICS 332,Fluid Mechanics
+PHYSICS 333,Lasers and Electromagnetic Waves
+PHYSICS 334,Statistical Physics and Condensed Matter
+PHYSICS 335,Quantum Mechanics
+PHYSICS 340,Electronics and Signal Processing
+PHYSICS 356,Particle Physics and Astrophysics
+PHYSICS 390,Experimental Physics
+PHYSICS 399,Capstone: Physics
+PHYSICS 624,Mechanics and Electrodynamics
+PHYSICS 625,Lasers and Electromagnetic Waves
+PHYSICS 626,Quantum Physics
+PHYSICS 691B,Postgraduate Diploma Research Project
+PHYSICS 703,Advanced Quantum Mechanics
+PHYSICS 715,Directed Study
+PHYSICS 741,Advanced Classical Mechanics and Electrodynamics
+PHYSICS 742,Advanced Statistical Mechanics and Condensed Matter
+PHYSICS 743,Waves and Potentials
+PHYSICS 746,Relativistic Quantum Mechanics and Field Theory
+PHYSICS 752,Photonics
+PHYSICS 753,The Dynamic Universe
+PHYSICS 754,Condensed Matter Physics
+PHYSICS 757,Quantum Optics and Quantum Information
+PHYSICS 780,Advanced Imaging Technologies
+PSYCH 108,"Individual, Social and Applied Psychology"
+PSYCH 109,"Mind, Brain and Behaviour"
+PSYCH 201,Perception and Cognition
+PSYCH 202,Biopsychology
+PSYCH 203,Learning and Behaviour
+PSYCH 204,Social Psychology
+PSYCH 207,Theories of Personality and Development
+PSYCH 211,Psychology for Society
+PSYCH 300,Applied Psychology
+PSYCH 303,Cognitive Science
+PSYCH 305,Human Neuroscience
+PSYCH 306,Research Methods in Psychology
+PSYCH 308A,Directed Study
+PSYCH 309,Learning
+PSYCH 310,Introduction to Clinical Psychology
+PSYCH 311,Advanced Topics in Social Psychology
+PSYCH 313,Psychology of Communication Disorders
+PSYCH 315,Special Topic
+PSYCH 317,"Evolution, Behaviour and Cognition"
+PSYCH 319,Psychology and Gender
+PSYCH 320,Culture and Psychology
+PSYCH 323,Changes across the Lifespan
+PSYCH 324,The Behaving Brain
+PSYCH 325,Social Processes
+PSYCH 326,Life Span Development
+PSYCH 370A,Research Project
+PSYCH 399,Capstone: Communicating Psychology
+PSYCH 700,Political Psychology
+PSYCH 707,Psychology of Offending
+PSYCH 708A,Clinical Neuropsychology
+PSYCH 714,Cognitive Neuroscience
+PSYCH 715,Psychology and Sustainability
+PSYCH 716,Social Psychology and Interpersonal Processes
+PSYCH 717,Community Psychology
+PSYCH 718,Psychotherapeutic Assessment and Formulation
+PSYCH 721,Consciousness and Cognition
+PSYCH 722,Human Learning and Development
+PSYCH 723,Mental Health Problems: Aetiology and Assessment
+PSYCH 725,Evolution and Human Behaviour
+PSYCH 727,Functional MRI
+PSYCH 730,Professional Psychology Practice in New Zealand
+PSYCH 731,Social Psychology and Intergroup Processes
+PSYCH 741A,ABA: Communicating Behaviourally
+PSYCH 742,Neuroscience of Awareness
+PSYCH 743,Critical Qualitative Research in Aotearoa
+PSYCH 744,Experimental Design and Quantitative Methods for Psychology
+PSYCH 746,"Perception, Cognition, Action"
+PSYCH 749,Applied Behaviour Analysis Ethics
+PSYCH 750A,ABA: Methods and Measurement
+PSYCH 751A,ABA: Concepts and Principles
+PSYCH 754,Developmental and Intellectual Disabilities
+PSYCH 757A,Advanced Applied Behaviour Analysis
+PSYCH 758,"Ethnicity, Identity and Culture"
+PSYCH 759,Advanced Behavioural Psychology
+PSYCH 761,Organisational Psychology
+PSYCH 765,Special Topic: Pacific Psychologies
+PSYCH 766,Occupational Health Psychology
+PSYCH 767,Gender Violence
+PSYCH 770,Behavioural Insights
+PSYCH 775,Special Topic: Visual perception in brains and machines
+PSYCHOL 700,"Special Topic: Wairua, Wellbeing and Cultural Considerations"
+SCIENT 701,Accounting and Finance for Scientists
+SCIENT 702,Marketing for Scientific and Technical Personnel
+SCIENT 703,Frontiers in Biotechnology
+SCIENT 704,Law and Intellectual Property
+SCIENT 705,Research Commercialisation
+SCIENT 706,Commercialisation Project
+SCIENT 721,Product Development and Regulatory Environments
+SCIGEN 101,Communicating in a Knowledge Society
+SCIGEN 201,Innovating in a Knowledge Society
+SCIGEN 399,Capstone: Science
+SCISCHOL 100A,Science in Action
+SCISCHOL 201,Introduction to Science and Innovation
+SCISCHOL 202,Research and Discovery
+SCISCHOL 202A,Research and Discovery
+SCISCHOL 301,Advanced Science and Innovation
+SCISCHOL 302,Science Scholars Project
+SCISCHOL 302A,Science Scholars Project
+SPCHSCI 701,Dysphagia for Speech Language Therapists
+SPCHSCI 711,Introduction to Communication in Children and Adults
+SPCHSCI 712,Linguistics for Speech Language Therapy
+SPCHSCI 713,Anatomy and Physiology for Speech Language Therapy
+SPCHSCI 714,Speech Language Therapy Clinical Practicum 1
+SPCHSCI 721,Dysphagia
+SPCHSCI 722,Communication Difficulties in Children
+SPCHSCI 723,Communication Disorders in Adults
+SPCHSCI 724,Speech Language Therapy Clinical Practicum 2
+SPCHSCI 733,Audiology for Speech Language Therapy
+SPCHSCI 734,Speech Language Therapy Clinical Practicum 3
+SPCHSCI 736,Topics in Communication Disorders in Adults
+SPCHSCI 743,Advanced Study of Speech and Language Therapy in Children
+SPCHSCI 744,Speech Language Therapy Clinical Practicum 4
+SPCHSCI 746,Voice and Fluency
+SPCHSCI 751,Special Topic
+SPCHSCI 790A,Research Project
+STATS 100,Concepts in Statistics
+STATS 101,Introduction to Statistics
+STATS 108,Statistics for Commerce
+STATS 125,Probability and its Applications
+STATS 150,"Lies, Damned Lies, and Statistics"
+STATS 201,Data Analysis
+STATS 208,Data Analysis for Commerce
+STATS 210,Statistical Theory
+STATS 220,Data Technologies
+STATS 225,Probability: Theory and Applications
+STATS 240,Design and Structured Data
+STATS 255,Optimisation and Data-driven Decision Making
+STATS 302,Applied Multivariate Analysis
+STATS 310,Introduction to Statistical Inference
+STATS 320,Applied Stochastic Modelling
+STATS 325,Stochastic Processes
+STATS 326,Applied Time Series Analysis
+STATS 330,Statistical Modelling
+STATS 331,Introduction to Bayesian Statistics
+STATS 369,Data Science Practice
+STATS 370,Financial Mathematics
+STATS 380,Statistical Computing
+STATS 383,The Science and Craft of Data Management
+STATS 399,Capstone: Statistics in Action
+STATS 705,Topics in Official Statistics
+STATS 707,Computational Introduction to Statistics
+STATS 708,Topics in Statistical Education
+STATS 720,Stochastic Processes
+STATS 721,Foundations of Stochastic Processes
+STATS 726,Time Series
+STATS 730,Statistical Inference
+STATS 731,Bayesian Inference
+STATS 732,Foundations of Statistical Inference
+STATS 762,Regression for Data Science
+STATS 763,Advanced Regression Methodology
+STATS 765,Statistical Learning for Data Science
+STATS 766,Multivariate Analysis
+STATS 767,Foundations of Applied Multivariate Analysis
+STATS 768,Longitudinal Data Analysis
+STATS 769,Advanced Data Science Practice
+STATS 770,Introduction to Medical Statistics
+STATS 773,Design and Analysis of Clinical Trials
+STATS 776,Estimating Animal Abundance
+STATS 779,Professional Skills for Statisticians
+STATS 780,Statistical Consulting
+STATS 782,Statistical Computing
+STATS 784,Statistical Data Mining
+STATS 786,Time Series Forecasting for Data Science
+STATS 787,Data Visualisation
+SUSTAIN 100,Sustainability and Us
+SUSTAIN 200,The Sustainable Community
+TFCBIO 91F,Foundation Biology 1
+TFCBIO 92F,Foundation Biology 2
+TFCCHEM 91F,Foundation Chemistry 1
+TFCCHEM 92F,Foundation Chemistry 2
+TFCENV 91F,Environment and Society 1
+TFCMATHS 89F,Mathematics for Arts
+TFCMATHS 91F,Foundation Mathematics 1
+TFCMATHS 92F,Foundation Mathematics 2
+TFCMATHS 93F,Foundation Mathematics 3
+TFCMATHS 94F,Foundation Mathematics 4
+TFCPHYS 91F,Foundation Physics
+TFCPHYS 92F,Foundation Physics 2
+TFCSTATS 92F,Data Analytics
+WINESCI 201,Introduction to Wine Science
+WINESCI 701,Winemaking in a New Zealand Setting
+WINESCI 702,The Science Behind Grape Production
+WINESCI 703,The Science Behind Winemaking
+WINESCI 704,Sensory Evaluation and Statistical Methods
+WINESCI 705,Project in Wine Science
+WINESCI 706,The Business of Wine Production
+WINESCI 707,Topics in Wine Science
+WINESCI 708,Post-fermentation Processes in Winemaking
+ASTRO 100G,"Planets, Stars and Galaxies"
+ASTRO 200G,Astrobiology
+BIOSCI 100G,Antarctica: The Frozen Continent
+BIOSCI 300,Directed Study
+CHEM 100G,Molecules that Changed the World
+CHEM 701,Directed Study
+CHEM 712,Nanomaterials and Nanotechnology
+CHEM 740,Current Topics in Analytical Chemistry
+CHEM 750B,Advanced Topics in Chemistry 1
+CHEM 751B,Advanced Topics in Chemistry 2
+COMPSCI 111G,An Introduction to Practical Computing
+COMPSCI 361,Machine Learning
+COMPSCI 380,Project in Computer Science
+COMPSCI 601,Special Topic
+COMPSCI 691A,Postgraduate Diploma Research Project
+COMPSCI 691B,Postgraduate Diploma Research Project
+COMPSCI 710,Directed Study
+COMPSCI 725,Usable Security and Privacy Engineering
+COMPSCI 727,Cryptographic Management
+EARTHSCI 105G,Earth＊s Natural Hazards
+EARTHSCI 205G,New Zealand: Half a Billion Years on the Edge
+EARTHSCI 262,Geomorphology
+EARTHSCI 720,Geochemistry of our World
+ENVPHYS 100G,"Sun, Sand, Surf: Science of Aotearoa"
+ENVSCI 101G,"Environment, Science and Management"
+ENVSCI 304,Special Topic
+ENVSCI 390,Directed Study
+ENVSCI 707,Directed Study in Environmental Science
+EXERSCI 738,Professional Practice
+EXERSCI 751,Physiotherapy Practicum 1
+EXERSCI 752,Physiotherapy Practicum 2
+EXERSCI 753,Physiotherapy Practicum 3
+EXERSCI 754,Physiotherapy Practicum 4
+EXERSCI 755,Physiotherapy Practicum 5
+FOODSCI 752,Research Proposal
+FORENSIC 707B,Project in Forensic Science
+GEOG 104G,Cities and Urbanism
+GEOG 262,Geomorphology
+GEOG 352,"Landscape, Environment and Heritage"
+GEOG 750,Environment and Landscape
+GEOG 759,Research Topics in Geography
+GISCI 341,Remote Sensing of Surface Processes
+GISCI 399,Capstone: GIScience
+MARINE 100G,The Oceans Around Us
+MARINE 304,Directed Study in Marine Science
+MATHS 190G,Great Ideas Shaping our World
+MATHS 776B,Honours Research Project
+PHYSICS 748,General Relativity
+PSYCH 109G,"Mind, Brain and Behaviour"
+PSYCH 200,Foundations of Developmental Psychology
+PSYCH 308B,Directed Study
+PSYCH 370B,Research Project
+PSYCH 708B,Clinical Neuropsychology
+PSYCH 720B,Research Topic in Psychology
+PSYCH 733,Critical Health Psychology
+PSYCH 741B,ABA: Communicating Behaviourally
+PSYCH 750B,ABA: Methods and Measurement
+PSYCH 751B,ABA: Concepts and Principles
+PSYCH 756,Dynamics of Brain and Behaviour
+PSYCH 757B,Advanced Applied Behaviour Analysis
+REGDEV 701,Regional Futures
+SCIGEN 101G,Communicating in a Knowledge Society
+SCIGEN 201G,Innovating in a Knowledge Society
+SCISCHOL 100B,Science in Action
+SCISCHOL 202B,Research and Discovery
+SCISCHOL 302B,Science Scholars Project
+SPCHSCI 754,Special Topic
+SPCHSCI 790B,Research Project
+STATS 101G,Introduction to Statistics
+STATS 150G,"Lies, Damned Lies, and Statistics"
+SUSTAIN 100G,Sustainability and Us
+SUSTAIN 300,A Sustainable World
+TFCENV 92F,Environment and Society 2
+ACADENG 100,Forms in Academic English
+ACADENG 101,Academic English Writing
+ACADENG 104,Academic English for Business
+ACADENG 210,Writing Research Reports
+ANCIENT 100,Ancient Egyptian History
+ANCIENT 102,Ancient Greek History
+ANCIENT 210,Egyptian Language 1A
+ANCIENT 211,Ancient Greek Language 1
+ANCIENT 214,Special Topic: Ancient Barbarians and Others
+ANCIENT 215,Special Topic: Hellenistic Society
+ANCIENT 216,Sex and Power in Greece and Rome
+ANCIENT 220,Egyptian Language 1
+ANCIENT 221,Ancient Greek Language 2
+ANCIENT 253,Early Egypt
+ANCIENT 310,Egyptian Language 2A
+ANCIENT 311,Ancient Greek Language: Intermediate
+ANCIENT 314,Special Topic: Ancient Barbarians and Others
+ANCIENT 315,Special Topic: Hellenistic Society
+ANCIENT 316,Sex and Power in Greece and Rome
+ANCIENT 353,Early Egypt
+ANCIENT 729A,Egyptian Language (Higher)
+ANCIENT 739A,Greek Language (Higher)
+ANCIENT 741A,Latin Language (Higher)
+ANCIENT 743A,Latin Language (Higher II)
+ANCIENT 745A,Latin Language (Higher III)
+ANCIENT 749A,Themes and Issues in Ancient Culture
+ANCIENT 750A,Sources and Approaches for the Ancient World
+ANTHRO 106,"Global Sound Cultures: Musics, Places and People"
+ANTHRO 107,The Human-made Planet?
+ANTHRO 108,Being Human
+ANTHRO 109,Future Generations Anthropology
+ANTHRO 200,Archaeology: Understanding the Past
+ANTHRO 201,Human Evolution
+ANTHRO 202,Music and Identity in World Music Cultures
+ANTHRO 205,"Primate Behaviour, Ecology and Conservation"
+ANTHRO 207,Archaeological History of Aotearoa New Zealand
+ANTHRO 208,Biosocial Medical Anthropology
+ANTHRO 237,Economy and Culture
+ANTHRO 252,Global Heritage Management
+ANTHRO 301,Contemporary Research in Music and Culture
+ANTHRO 306,Pacific Archaeology
+ANTHRO 317,Field Methods in Archaeology
+ANTHRO 349,"Primate Behaviour, Ecology and Conservation"
+ANTHRO 357,"Gender, Sexuality and Popular Music"
+ANTHRO 372,Biosocial Medical Anthropology
+ANTHRO 374,Economy and Culture
+ANTHRO 399,Capstone: Anthropological Science
+ANTHRO 700A,Method and Theory in Archaeology
+ANTHRO 727A,Ethnographies of Music-making
+ANTHRO 733A,Research in Popular Music Culture
+ANTHRO 747,Special Topic
+ANTHRO 748,Human Osteology
+ANTHRO 756,Anthropology and Intellectual Property
+ANTHRO 762,Theorising Human Evolution
+ANTHRO 763,Emerging Bio-Anthropology
+ARTHIST 114,Understanding Art: Leonardo to Dali
+ARTHIST 115,Global Art Histories
+ARTHIST 217,Contemporary Pacific Art
+ARTHIST 230,Art Crime
+ARTHIST 231,Framing the Viewer: 20th Century Art
+ARTHIST 236,Artists and Patrons in Renaissance Italy
+ARTHIST 246,Global History of Photography
+ARTHIST 317,Contemporary Pacific Art
+ARTHIST 331,Framing the Viewer: 20th Century Art
+ARTHIST 332,Art Crime
+ARTHIST 336,Artists and Patrons in Renaissance Italy
+ARTHIST 346,Global History of Photography
+ARTHIST 730,Exploring Pacific Art
+ARTSCHOL 100A,Arts Scholars 1
+ARTSCHOL 200A,Arts Scholars 2
+ARTSCHOL 300A,Arts Scholars 3
+ARTSGEN 103,Ko Wai T芋tou? Who Are We?
+ARTSGEN 104,Te P芋rekereke
+ASIAN 100,Images of Asia
+ASIAN 140,New Zealand and Asia
+ASIAN 200,Asian Identities
+ASIAN 209,Transnational Asia: Korea and its Neighbours
+ASIAN 303,Asian Identities
+ASIAN 309,Transnational Asia: Korea and its Neighbours
+CAREER 100,Crafting your Career
+CAREER 101,Understanding Your Workplace
+CAREER 300,Internship
+CHINESE 100,Beginning Modern Chinese 1
+CHINESE 101,Beginning Modern Chinese 2
+CHINESE 130,Rethinking China
+CHINESE 200,Intermediate Modern Chinese 1
+CHINESE 201,Intermediate Modern Chinese 2
+CHINESE 203,China on Screen
+CHINESE 300,Advanced Modern Chinese 1
+CHINESE 301,Advanced Modern Chinese 2
+CHINESE 302,Advanced Chinese Reading and Writing
+CHINESE 303,China on Screen
+CHINESE 306,Chinese Translation
+COMMS 100,"Communication, Technology and Culture"
+COMMS 101,Understanding Communication inMaori and Pacific Worlds
+COMMS 102,Communication and Social Change
+COMMS 103,Digital Communication and Practice
+COMMS 104,Advertising and Society
+COMMS 105,Introduction to Communication and Leadership
+COMMS 207,Communication Research Methods
+COMMS 208,Digital Communication Ethics
+COMMS 210,Practicing Communication inMaori and Pacific Worlds
+COMMS 212,Narratives of Social Change
+COMMS 213,Communication and Persuasion
+COMMS 214,Communication and Inclusive Leadership
+COMMS 303,Sports Media
+COMMS 307,Communication Internship
+COMMS 311,Problems and Issues in Contemporary Communication
+COMMS 312,Documentary and Social Change
+COMMS 315,Environmental Communication
+COMMS 316,Decolonising Technology and Data
+COMMS 321,News and Journalism in the Digital Age
+COMPLIT 210,World Literatures 2: Machines and Modernities
+COMPLIT 705,Reading Across Cultures
+COMPLIT 709,Reading Across Cultures
+CRIM 100,Big Ideas in Criminology
+CRIM 202,Contemporary Issues in Punishment
+CRIM 205,"Crime, Media and Society"
+CRIM 207,Criminology: Indigenous and Global
+CRIM 208,Hate Crime
+CRIM 301,Issues in Criminal Justice
+CRIM 303,"Gender, Crime and Justice"
+CRIM 305,Victims and Victimology
+CRIM 307,Doing Time: Incarceration and Punishment
+CRIM 309,Critical Research in Criminology
+CRIM 700,Research in Criminology
+CRIM 702,Advanced Issues in Penology
+CRIM 703,Contemporary Criminology
+CRIM 710,Cybercrime
+DEVELOP 702,Gender and Development
+DEVELOP 709,Theories of International Development
+DEVELOP 710,Development Policies and Institutions
+DEVELOP 712,Research Methods in Development
+DRAMA 100,Presentation and Performance Skills: Taking the Stage
+DRAMA 202A,History and Performance
+DRAMA 203,Drama of Aotearoa New Zealand and the Pacific
+DRAMA 303,Drama of Aotearoa New Zealand and the Pacific
+DRAMA 305,Special Topic: Drama Tools
+DRAMA 306,Production and Management Skills
+DRAMA 718,Playwriting
+DRAMA 730,Studio/Project in Practical Drama
+ENGLISH 101,Literature and the Contemporary
+ENGLISH 102,Great Books: Seduction and Betrayal
+ENGLISH 121,Reading/Writing/Text
+ENGLISH 214,Early Texts: Modern Inventions
+ENGLISH 217,Postcolonial Memory: Ireland
+ENGLISH 221,New Zealand Literature
+ENGLISH 252,Creative Writing: Four Genres
+ENGLISH 265,Shakespeare: Comedies and Tragicomedies
+ENGLISH 310,Shakespeare: Comedies and Tragicomedies
+ENGLISH 316,Postcolonial Memory: Ireland
+ENGLISH 324,Creative Writing: Four Genres
+ENGLISH 330,"Early Texts, Modern Inventions"
+ENGLISH 340,Arthurian Literature
+ENGLISH 355,New Zealand Literature
+ENGLISH 700,Pacific Poetry
+ENGLISH 705,Modernism and the Contemporary
+ENGLISH 787,Literature USA: from the American Renaissance to the Jazz Age
+ENGWRIT 101,English Writing for Academic Purposes
+EUROPEAN 100,Europe and the World
+EUROPEAN 206,European Integration
+EUROPEAN 207,European Drama: Greatest Hits
+EUROPEAN 222,European Cinema and The City
+EUROPEAN 302,European Integration
+EUROPEAN 307,European Drama: Greatest Hits
+EUROPEAN 322,European Cinema and The City
+FRENCH 101,Introductory French Language 1
+FRENCH 102,Introductory French Language 2
+FRENCH 203,Intermediate French Language 1
+FRENCH 204,Intermediate French Language 2
+FRENCH 241,Reading French Literature
+FRENCH 269,French Language and Culture in Film and Literature
+FRENCH 304,Advanced French Language 1
+FRENCH 305,Advanced French Language 2
+FRENCH 379,Special Topic: Reading French Literature
+FRENCH 705,Advanced Language
+GENDER 101,Gender: Global and Local
+GENDER 208,Thinking Gender
+GENDER 306,Gender and Change: Making Waves
+GENDER 700,Critical Theories and Methods in Gender Studies
+GERMAN 101,German Language Introductory 1
+GERMAN 102,German Language Introductory 2
+GERMAN 200,German Language Intermediate 1
+GERMAN 201,German Language Intermediate 2
+GERMAN 202,Special Topic: Topics in German Culture and Language
+GERMAN 301,German Language Advanced 1
+GERMAN 392,Special Topic: Topics in German Culture and Language
+GLOBAL 102,Introduction to Global Studies
+GLOBAL 200,Global Challenges
+GLOBAL 300,Research Project
+GLOBAL 700,Themes in Global Studies
+GLOBAL 701,Contemporary Issues in Global Studies
+GLOBAL 702,Global Studies Research Design
+HISTORY 103,Global History
+HISTORY 104,Pacific History: An Introduction
+HISTORY 107,Titiro Whakamuri
+HISTORY 108,Rise and Fall of the USA
+HISTORY 210,"Health, Medicine and Society"
+HISTORY 217,Nazi Germany and its Legacies
+HISTORY 227,Waitangi: Treaty to Tribunal
+HISTORY 233,Australian History Since 1788
+HISTORY 243,Body and Blood: Religious Cultures and Conflicts c. 50-1650
+HISTORY 257,Making Modern America 1865-1919
+HISTORY 271,Atlantic Revolutions
+HISTORY 300,Thinking History: Approaches to the Past
+HISTORY 317,Nazi Germany and its Legacies
+HISTORY 327,Waitangi: Treaty to Tribunal
+HISTORY 333,Australian History Since 1788
+HISTORY 356,Body and Blood: Religious Cultures and Conflicts c.50-1650
+HISTORY 357,Making Modern America 1865-1919
+HISTORY 367,"Health, Medicine and Society"
+HISTORY 371,Atlantic Revolutions
+HISTORY 705A,Writing New Zealand
+HISTORY 706A,Topics in European Cultural History
+HISTORY 711A,Texts and Contexts
+HISTORY 715A,Topics in the History of War and Peace
+HISTORY 716,Topics in the History of War and Peace
+HISTORY 737A,Rethinking History
+HLTHSOC 201,"Medicine, Power and Politics"
+INDIGEN 700,Indigenous Theories
+INDIGEN 711,Indigenous Environmental Politics
+ITALIAN 100,Introductory Italian Language
+ITALIAN 107,Italian Language for Beginners 2
+ITALIAN 201,Intermediate Italian Language 2
+ITALIAN 300,Advanced Italian Language
+JAPANESE 130,Japanese Language 1A
+JAPANESE 131,Japanese Language 1
+JAPANESE 150,Exploring Japan
+JAPANESE 231,Japanese Language 2A
+JAPANESE 232,Japanese Language 2
+JAPANESE 241,Japanese Popular Culture since 1945
+JAPANESE 308,Religion in Modern Japanese Society
+JAPANESE 331,Japanese Language 3A
+JAPANESE 332,Japanese Language 3
+JAPANESE 706,Advanced Japanese Language Acquisition 1
+JAPANESE 707,Advanced Japanese Language Acquisition 2
+KOREAN 110,Korean for Beginners 1
+KOREAN 111,Korean for Beginners 2
+KOREAN 120,Korean Society and Culture
+KOREAN 200,Intermediate Korean 1
+KOREAN 201,Intermediate Korean 2
+KOREAN 205,Korea through TV Drama and Film
+KOREAN 300,Advanced Korean 1
+KOREAN 301,Advanced Korean 2
+KOREAN 305,Korea through TV Drama and Film
+LANGTCHG 101,Introduction to Language Teaching
+LANGTCHG 205,Developing Literacy in a Second Language
+LANGTCHG 207,Instructed Language Learning
+LANGTCHG 301,The Second Language Curriculum
+LANGTCHG 302,Practical Language Teaching
+LANGTCHG 304,The Young Second Language Learner
+LANGTCHG 311,Language and Technology
+LANGTCHG 701,Multilingual Lives
+LANGTCHG 710,Task-based Language Teaching
+LANGTCHG 715,Developing Academic Literacy
+LANGTCHG 746,Materials Development and Evaluation
+LANGTCHG 751,Corpus Studies in Applied Linguistics
+LANGTCHG 752,Computer Assisted Language Learning
+LANGTCHG 754,English for Specific Purposes
+LANGTCHG 757,Conducting Research in Applied Language Studies
+LANGTCHG 760,Curriculum Design
+LANGTCHG 762,Second Language Acquisition
+LANGTCHG 764,Creativity: Research and Practice
+LATIN 100,Introduction to Latin Language 1
+LATIN 101,Introduction to Latin Language 2
+LATIN 200,Latin Language Acquisition: Intermediate
+LATIN 201,Latin Literary Texts 2A
+LATIN 203,Latin Literary Texts 2C
+LATIN 301,Latin Literary Texts 3A
+LATINAM 201,Latin American History and Culture Through Film
+LATINAM 303,Latin American History and Culture through Film
+LINGUIST 100,Introduction to Linguistics
+LINGUIST 101,"Language, Mind and Society"
+LINGUIST 200,Syntax
+LINGUIST 201,Phonetics and Phonology
+LINGUIST 203,Applied English Grammar
+LINGUIST 207,English Language to 1900
+LINGUIST 300,Advanced Syntax
+LINGUIST 301,Advanced Phonology
+LINGUIST 322,Middle English: Language and Change
+LINGUIST 705,Field Methods: Phonetics and Phonology
+LINGUIST 706,Field Methods: Morpho-syntax
+LINGUIST 709,Linguistic Research
+LINGUIST 721,Formal Syntax
+LINGUIST 722,Phonology
+LOGICOMP 301,Philosophy and Computation
+MAORI 101,Introduction to WrittenMaori
+MAORI 103,Introduction to SpokenMaori
+MAORI 130,Te AoMaori: TheMaori World
+MAORI 131,Te Taumata Ngaio: Te Reo 1
+MAORI 190,Kapa Haka 1
+MAORI 200,Kaupapa H身u: Special Topic:Maori Health and Wellbeing
+MAORI 201,Whakatakoto Reo Tuarua / Intermediate WrittenMaori
+MAORI 203,Intermediate SpokenMaori
+MAORI 230,Te Ao Hurihuri / Te Tiriti o Waitangi
+MAORI 233,Tikanga Ancestral Ways
+MAORI 292,Kapa Haka 2
+MAORI 301,ReoMaori Tuhituhi
+MAORI 302,ReoMaori K身rero
+MAORI 335,Mana Taketake / Indigenous Sovereignty and Public Policy
+MAORI 393,Kapa Haka 3
+MAORI 396,Tikanga: Ancestral Ways
+MAORI 732,Rangatiratanga
+MAORI 743,T身rangap迂  / Issues inMaori Politics and Policy
+MEDIA 101,Film Studies
+MEDIA 102,Media and Culture
+MEDIA 218,Popular Music on Screens
+MEDIA 221,Action Films
+MEDIA 222,Comics and Visual Narrative
+MEDIA 231,Eco/media
+MEDIA 236,Horror Media
+MEDIA 237,Visualising Screen Stories
+MEDIA 238,"Creating Advertising: Text, Image, Story"
+MEDIA 315,Action Films
+MEDIA 323,Popular Music on Screens
+MEDIA 327,Comics and Visual Narrative
+MEDIA 332,Eco/media
+MEDIA 336,Horror Media
+MEDIA 337,Visualising Screen Stories
+MEDIA 338,"Creating Advertising: Text, Image, Story"
+MEDIA 340,Filmmaking
+MEDIA 713,"Media, Sound and Music"
+MEDIA 715,Visualising Difference
+MEDIA 717,Ubiquitous Media
+MEDIA 741,Time and the Moving Image
+MEDIA 746,Special Topic: ?i?ek  Through Hitchcock
+MUSEUMS 700,Exhibiting Cultures: International
+MUSEUMS 702,Inside the Museum
+MUSEUMS 704A,Exhibiting Cultures
+MUSEUMS 705,Exhibiting Cultures:Maori and Indigenous
+MUSEUMS 761,Directed Study
+PACIFIC 100,Te Moana-nui-a-Kiwa/Pacific Worlds
+PACIFIC 105,The Contemporary Pacific
+PACIFIC 110,Pacific Music and Dance
+PACIFIC 200,Theorising Pacific Studies
+PACIFIC 205,Pacific Innovation and Sustainability
+PACIFIC 210,Pacific Music and Dance 2
+PACIFIC 213,Pacific Wellbeing: Empowering Dimensions
+PACIFIC 214,Pacific History: New Zealand in the Pacific from 1900
+PACIFIC 304,Advanced Pacific Studies
+PACIFIC 305,Pacific Innovation and Sustainability
+PACIFIC 310,Koneseti
+PACIFIC 313,Pacific Wellbeing: Empowering Dimensions
+PACIFIC 314,Pacific History: New Zealand in the Pacific from 1900
+PACIFIC 700,The Pacific: Interdisciplinary Studies
+PACIFIC 714,Pacific Research Methodologies and Practices
+PHIL 100,"Mind, Knowledge, and Reality"
+PHIL 101,Introduction to Logic
+PHIL 104,Ethics and Justice
+PHIL 105,Critical Thinking
+PHIL 204,Greek Philosophy
+PHIL 209,19th-Century European Philosophy
+PHIL 216,Modal Logic
+PHIL 225,"Power, Critique and Emancipation"
+PHIL 250,Philosophy and the Environment
+PHIL 260,Philosophy of Science
+PHIL 300,Directed Study
+PHIL 302,Medieval Philosophy
+PHIL 306,"Language, Truth and Meaning"
+PHIL 345,"Power, Critique and Emancipation"
+PHIL 351,Philosophy and the Environment
+PHIL 360,Philosophy of Science
+PHIL 727,Ethics 2
+PHIL 736,Logic 1
+PHIL 743,Philosophy of Religion 2
+PHIL 750,Philosophy of Science 2
+PHIL 753,Ancient/Medieval Philosophy 2
+PHIL 759,European Continental Philosophy 3
+POLICY 701,Policy Analysis and Evaluation
+POLICY 702,Economics of Policy
+POLICY 742,Statistics and Data Analysis for Policy
+POLICY 743,"Economics, Budgets and Bureaucrats"
+POLITICS 106,Global Politics
+POLITICS 107,New Zealand Politics
+POLITICS 109,Foundations of Western Politics and Law
+POLITICS 202,Democrats and Dictators
+POLITICS 209,Modern Political Thought
+POLITICS 211,Politics of China
+POLITICS 218,American Politics and Public Policy
+POLITICS 222,"Public Policy: Actors, Processes and Politics"
+POLITICS 233,"Politics, Media and Public Sphere"
+POLITICS 301,Toleration and Censorship
+POLITICS 313,Governing Planet Earth
+POLITICS 314,Democracy in Theory and Practice
+POLITICS 320,Social Justice
+POLITICS 345,Political Marketing
+POLITICS 346,Terrorism
+POLITICS 347,Special Topic: American Politics and Public Policy
+POLITICS 356,Ethno-Political Violence: Hate Crimes to Genocide
+POLITICS 701,Research Design in Empirical Political Inquiry
+POLITICS 702,Transitional Justice: From Retribution to Reconciliation
+POLITICS 704,Political Management in Government
+POLITICS 709,Political Extremism
+POLITICS 731,Special Topic: The Engendering of Global Conflict
+POLITICS 740,"Revolutions, Ideas and Media"
+POLITICS 741,Ethics and Health Policy
+POLITICS 757,Comparative Public Policy
+POLITICS 770,Ethnic Conflict and Civil War
+POLITICS 773,From Dresden to Drones: The Ethics of War
+POLITICS 774,Politics-Policy Internship
+SAMOAN 101,Samoan Language 1
+SAMOAN 201,Samoan Language 2
+SAMOAN 301,Samoan Language 3
+SCREEN 700,Screenwriting Project
+SCREEN 701,Introduction to Directing
+SCREEN 712,Advanced Drama Directing
+SCREEN 714,Screenplay Writing and Development
+SOCIOL 100,Issues and Themes in Sociology
+SOCIOL 101,Understanding Aotearoa New Zealand
+SOCIOL 103,New Zealand Social Policy and Social Justice
+SOCIOL 105,Cultural Studies and Society
+SOCIOL 200,Sociological Theory
+SOCIOL 207,Sociology of Gender and Families
+SOCIOL 208,Economy and Society
+SOCIOL 211,Sociology of Popular Culture
+SOCIOL 229,Environmental Sociology
+SOCIOL 300,Sociology of Science and Technology
+SOCIOL 301,Critical Theory and Society
+SOCIOL 307,The Pacific in the World
+SOCIOL 310,Researching Social Problems
+SOCIOL 315,"Law, Inequality and the State"
+SOCIOL 322,A Sociology of Relational Life
+SOCIOL 333,"Sociology of Health, Illness, and Medicine"
+SOCIOL 703,Sociology of Mental Health
+SOCIOL 709,Special Topic: Sociology of Universities
+SOCIOL 718,Research Projects: Design and Practice
+SOCIOL 735,Current Debates in Gender and Sexuality
+SPANISH 104,"b""Beginners Spanish 1"""
+SPANISH 105,"b""Beginners Spanish 2"""
+SPANISH 200,Intermediate Spanish 1
+SPANISH 201,Intermediate Spanish 2
+SPANISH 207,Transnational Movements in Hispanic Culture
+SPANISH 307,Transnational Movements in Hispanic Culture
+SPANISH 319,Advanced Spanish 1
+SPANISH 321,Advanced Spanish 2
+TFCACENG 93F,Foundation Academic English
+TFCARTS 92F,Introduction to Arts and Humanities
+TFCENG 91F,Academic Literacy 1
+TFCENG 92F,Academic Literacy 2
+TFCEWRIT 94F,Foundation English Writing
+TFCHIST 91F,Foundation History
+TFCPAC 91F,Foundation Pacific Studies
+TFCSOCIO 91F,Foundation Sociology 1
+TFCSOCIO 92F,Foundation Sociology 2
+THEOREL 101,The Bible and Popular Culture
+THEOREL 106,Islam and the Contemporary World
+THEOREL 201,Religions in New Zealand
+THEOREL 206,Religion in Film and Television
+THEOREL 210,"Special Topic: Religion, Trauma and Suffering"
+THEOREL 216,Early Christianity
+THEOREL 306,Religion in Film and Television
+THEOREL 316,Early Christianity
+THEOREL 318,"Special Topic: Religion, Trauma and Suffering"
+THEOREL 320,Religion in New Zealand
+TONGAN 101,Tongan Language 1
+TONGAN 201,Tongan Language 2
+TONGAN 301,Tongan Language 3
+ANCIENT 729B,Egyptian Language (Higher)
+ANCIENT 739B,Greek Language (Higher)
+ANCIENT 741B,Latin Language (Higher)
+ANCIENT 743B,Latin Language (Higher II)
+ANCIENT 745B,Latin Language (Higher III)
+ANCIENT 749B,Themes and Issues in Ancient Culture
+ANCIENT 750B,Sources and Approaches for the Ancient World
+ANTHRO 106G,"Global Sound Cultures: Musics, Places and People"
+ANTHRO 234,Popular Musics of the Pacific
+ANTHRO 700B,Method and Theory in Archaeology
+ANTHRO 727,Ethnographies of Music-making
+ANTHRO 727B,Ethnographies of Music-making
+ANTHRO 733B,Research in Popular Music Culture
+ANTHRO 746,Special Topic: The Archaeology of the Anthroprocene
+ANTHRO 753,Ethnographic Research
+ANTHRO 760,Anthropological Theory and the Contemporary World
+ARTHIST 114G,Understanding Art: Leonardo to Dali
+ARTHIST 115G,Global Art Histories
+ARTSCHOL 100B,Arts Scholars 1
+ARTSCHOL 200B,Arts Scholars 2
+ARTSCHOL 300B,Arts Scholars 3
+ASIAN 140G,New Zealand and Asia
+ASIAN 756,Directed Study
+ASIAN 758,Research Essay
+ASIAN 759,Research Essay
+CAREER 100G,Crafting your Career
+CHINESE 100G,Beginning Modern Chinese 1
+COMMS 104G,Advertising and Society
+CREWRIT 797B,Creative Writing
+CRIM 204,Critical Studies in Policing
+DEVELOP 701,Development Praxis
+DEVELOP 703,Independent Research
+DEVELOP 715,Independent Research
+DRAMA 100G,Presentation and Performance Skills: Taking the Stage
+DRAMA 202B,History and Performance
+ENGLISH 102G,Great Books: Seduction and Betrayal
+ENGLISH 121G,Reading/Writing/Text
+ENGLISH 732,"Popular Fiction: Mystery, Romance and Fantasy"
+EUROPEAN 100G,Europe and the World
+FRENCH 101G,Introductory French Language 1
+FRENCH 752A,Special Study
+FRENCH 752B,Special Study
+GENDER 101G,Gender: Global and Local
+GERMAN 101G,German Language Introductory 1
+GERMAN 751,Special Study
+GLOBAL 204,Global Issues Through the European Arts
+GLOBAL 252,Asian Cities: Growth and Transition
+GLOBAL 304,Global Issues Through the European Arts
+GLOBAL 352,Asian Cities: Growth and Transition
+HISTORY 103G,Global History
+HISTORY 705B,Writing New Zealand
+HISTORY 706B,Topics in European Cultural History
+HISTORY 711B,Texts and Contexts
+HISTORY 715B,Topics in the History of War and Peace
+HISTORY 737B,Rethinking History
+INDIGEN 710,Indigenous Methodologies
+INDIGEN 712,Indigenous Psychologies
+ITALIAN 100G,Introductory Italian Language
+JAPANESE 130G,Japanese Language 1A
+KOREAN 110G,Korean for Beginners 1
+LATIN 100G,Introduction to Latin Language 1
+LATINAM 202,Study Abroad (Latin America)
+LINGUIST 101G,"Language, Mind and Society"
+LINGUIST 310,Linguistics Essays Course
+LINGUIST 724,Semantics and Pragmatics
+MAORI 101G,Introduction to WrittenMaori
+MAORI 103G,Introduction to SpokenMaori
+MAORI 130G,Te AoMaori: TheMaori World
+MUSEUMS 704B,Exhibiting Cultures
+MUSEUMS 761A,Directed Study
+MUSEUMS 761B,Directed Study
+PACIFIC 100G,Introduction to Pacific Studies
+PACIFIC 712,Pacific Indigenous Thought
+PACIFIC 716,The Pacific: Interdisciplinary Studies
+PHIL 105G,Critical Thinking
+PHIL 222,Intermediate Logic
+PHIL 315,Topics in Applied Logic
+PHIL 720,Special Studies
+PHIL 768,Special Studies
+PHIL 769,Special Studies
+POLICY 740,"Policy Design, Analysis and Implementation"
+POLICY 741,Government and Policy: New Zealand Compared
+POLICY 744,Policy in Practice
+POLITICS 107G,New Zealand Politics
+POLITICS 201,Globalisation and International Organisations
+POLITICS 256,Special Topic: Critical Security Studies
+POLITICS 737,Directed Research
+POLITICS 777,Special Topic: Politics of Terrorism
+SAMOAN 101G,Samoan Language 1
+SOCIOL 101G,Understanding Aotearoa New Zealand
+SOCIOL 707,Special Topic: Governing Population and Society
+SPANISH 104G,"b""Beginners Spanish 1"""
+THEOREL 101G,The Bible and Popular Culture
+THEOREL 106G,Islam and the Contemporary World
+TONGAN 101G,Tongan Language 1
+ACCTG 722,Research in Revenue and Cost Management
+ACCTG 771,Accounting Information and Capital Markets
+ACCTG 780,Special Topic: Sustainability Accounting and Integrated Reporting
+BUSACT 701,Commercial and Corporate Law
+BUSACT 702,Accounting Information Systems
+BUSAN 100G,Digital Information Literacy
+BUSAN 200,Business Analytics
+BUSAN 201,Data Management
+BUSAN 300,Data Wrangling
+BUSAN 301,Data Visualisation
+BUSAN 305,Simulation Modelling
+BUSAN 307,Professional Business Analytics
+BUSDEV 711,Business in a Changing World
+BUSDEV 712,Financial Management
+BUSDEV 713,Sustainable Value Chains
+BUSDEV 715,Contemporary Marketing
+BUSDEV 721,Innovation Management and Strategy
+BUSDEV 722,Product Management
+BUSDEV 723,New Product Development Processes
+BUSDEV 724,Designing for Sustainability
+BUSDEV 780,Personal and Team Leadership
+BUSDEV 781,Managing Collaborative Projects
+BUSDEV 782A,Capstone Project
+BUSDEV 782B,Capstone Project
+BUSINESS 111,Understanding Business
+BUSINESS 112,Managing Sustainable Growth 1
+BUSINESS 114,Accounting for Decision Making
+BUSINESS 115,"Economics, Markets and Law"
+BUSINESS 202,Business Consulting
+BUSINESS 350,Business Simulation
+BUSINESS 351,Industry Case
+BUSINESS 704,Quantitative Research Methods
+BUSINESS 705,Qualitative Research Methods
+BUSINESS 710,Conducting Research
+BUSINESS 711,Advanced Quantitative Research Methods
+BUSINESS 712,Advanced Qualitative Research Methods
+BUSINFO 700,Analysis of Business Problems
+BUSINFO 701,Business Analytics Tools
+BUSINFO 702,Information Management
+BUSINFO 703,Data Visualisation for Business
+BUSINFO 704,Predictive Business Analytics
+BUSINFO 705,Decision Analytics
+BUSINFO 706,Customer and Market Insights
+BUSINFO 707,Digital Machine Learning
+BUSINFO 710,Advanced Project Management
+BUSINFO 711,Consultancy Practice
+BUSINFO 712,Marketing Analytics Industry Project
+BUSINFO 714,Marketing Analytics Project
+BUSINFO 716,Business Analytics for FinTech
+BUSINFO 717,FinTech and Financial Intermediation
+BUSINFO 718,FinTech Analytics Industry Project
+BUSINFO 719,FinTech Analytics Project
+BUSMAN 701,Managing People and Organisations
+BUSMAN 702,Contemporary Marketing
+BUSMAN 703,Financial Decision-making
+BUSMAN 704,Supply Chain Management
+BUSMAN 705,Strategic Human Resource Management
+BUSMAN 706,Strategic Management
+BUSMAN 708,Innovation in Practice
+BUSMAN 709,Global Management
+BUSMAN 710,Consultancy Practice
+BUSMAN 720,Digital Marketing Strategies
+BUSMAN 721,Customer Insights
+BUSMAN 723,Advanced Marketing Strategy
+BUSMAN 731,Employment Law
+BUSMAN 732,Human Resource Analytics
+BUSMAN 750,Consultancy Project in Strategic Management
+BUSMAN 751,Consultancy Project in Digital Marketing
+BUSMAN 771,Business in Society
+BUSMAN 772,Organisations and Culture
+BUSMAN 773,Effective Decision Making
+BUSMAN 774,The Global Economy and New Zealand
+BUSMBA 700,Coaching for Leadership
+BUSMBA 701,"Financial Return, Risk and Valuation"
+BUSMBA 702,Managing Capacity and Inventory
+BUSMBA 703,Globalising Mindsets
+BUSMBA 704,Managing Talent in the 21st Century
+BUSMBA 705,Approaches to Growth
+BUSMBA 706,Innovating New Products and Services
+BUSMBA 707,Engaging Innovation Ecosystems
+BUSMBA 708,Leading and Managing Change
+BUSMBA 709,Market Making and Market Shaping
+BUSMBA 713,Special Topic
+BUSMBA 750,Navigating the Business Environment
+BUSMBA 751,Financial Management and Control
+BUSMBA 752,Building Capabilities for Performance
+BUSMBA 753,"Designing, Managing, and Improving Business Processes"
+BUSMBA 760,Making Evidence-based Decisions under Uncertainty
+BUSMBA 770,Managing Entrepreneurial Growth Project
+BUSMGT 707,Professional Development
+BUSMGT 708,Communicating Business Insights
+BUSMGT 711,Managing People and Organisations
+BUSMGT 712,Principles of Business Analytics
+BUSMGT 713,Financial Reporting and Control
+BUSMGT 714,Economics for Managers
+BUSMGT 716,Strategy Capstone
+BUSMGT 717,Strategic Management
+BUSMGT 731,Financial Reporting and Accounting
+BUSMGT 732,Business Finance
+BUSMGT 733,Analysing Financial Statements
+BUSMGT 734,Strategic Management Accounting
+BUSMGT 735,Management Accounting
+BUSMGT 741,International Business Environment
+BUSMGT 742,International Trade and Finance
+BUSMGT 743,Competing in Asia
+BUSMGT 745,International Business Strategy
+BUSMGT 751,Marketing Management
+BUSMGT 752,Understanding Consumers
+BUSMGT 755,Strategic Digital Marketing
+BUSMGT 756,Branding Strategy
+COMLAW 101,Law in a Business Environment
+COMLAW 201,Commercial Contracts
+COMLAW 203,Company Law
+COMLAW 301,Taxation
+COMLAW 303,Receiverships and Reconstructions
+COMLAW 304,Business Structures for Enterprises
+COMLAW 305,Financial Markets Law
+COMLAW 306,Marketing Law
+COMLAW 311,Advanced Taxation
+COMLAW 320,Innovation and the Law
+ECON 151,Understanding the Global Economy
+ECON 152,Principles of Economics
+ECON 211,Macroeconomics
+ECON 212,Game Theory
+ECON 221,Introduction to Econometrics
+ECON 271,Behavioural Economics
+ECON 301,Advanced Microeconomics
+ECON 302,Economics of Labour Markets
+ECON 304,Firms and Markets
+ECON 305,Economic Policy Analysis
+ECON 321,Advanced Econometrics
+ECON 341,International Trade
+ECON 352,International Finance
+ECON 361,Public Economics
+ECON 701,Microeconomic Theory
+ECON 702,Industrial Organisation
+ECON 721,Econometrics 1
+ECON 771,Economics of Development
+ECON 784,Special Topic: Health Economics
+FINANCE 251,Financial Management
+FINANCE 261,Introduction to Investments
+FINANCE 351,Advanced Financial Management
+FINANCE 361,Modern Investment Theory and Management
+FINANCE 383,Banking and Financial Institutions
+FINANCE 701,Research Methods in Finance
+FINANCE 702,Governance Issues in Finance
+FINANCE 705,Empirical Finance
+FINANCE 751,Modern Corporate Finance
+FINANCE 761,Portfolio Theory and Investment Analysis
+FINANCE 762,Risk Management
+FINANCE 781,Special Topic: Financial Machine Learning
+GLMI 701,Competing Internationally
+GLMI 702,International Management
+GLMI 703,Global Strategy
+GLMI 704,Challenges of Globalisation
+GLMI 705,"People, Performance and Well-being"
+GLMI 706,Working in an Age of Uncertainty
+GLMI 707,Responsible Business and Sustainability
+GLMI 709,Creating Global Ventures
+GLMI 710,Innovation and Knowledge Management
+GLMI 711,Strategic Entrepreneurship and Innovation
+INFOGOV 700,Environment of Information Governance
+INFOGOV 704,Artificial Intelligence Regulation
+INFOGOV 705,Information Privacy: Theory and Application
+INFOGOV 706,Cybersecurity Techniques and Regulation
+INFOGOV 707,Dispute Resolution Techniques
+INFOGOV 709,Access to Information
+INFOSYS 110,Digital Systems
+INFOSYS 220,Business Systems Analysis
+INFOSYS 222,Database Systems
+INFOSYS 300,Robotic Process Automation
+INFOSYS 303,Solutions Architecture
+INFOSYS 304,IT Infrastructure
+INFOSYS 305,Digital Strategy and Transformation
+INFOSYS 306,Digital Business and Innovation
+INFOSYS 310A,Business Project
+INFOSYS 321,Enterprise Systems
+INFOSYS 341,Information Security in Business
+INFOSYS 700,Digital Innovation
+INFOSYS 703,Managing with Artificial Intelligence
+INFOSYS 720,Information Systems Research
+INFOSYS 722,Data Mining and Big Data
+INFOSYS 727,Advanced Information Security
+INFOSYS 730,Telecommunications Management
+INFOSYS 735,Cloud Computing Architecture
+INFOSYS 737,Adaptive Enterprise Systems
+INFOSYS 740,System Dynamics and Complex Modelling
+INFOSYS 750,Research Methods 每 Quantitative
+INFOSYS 751,Research Methods 每 Qualitative
+INNOVENT 203,The Entrepreneurial Mindset
+INNOVENT 204,Understanding Entrepreneurial Opportunities
+INNOVENT 307,Ecosystems for Innovation and Entrepreneurship
+INNOVENT 308,Advanced Entrepreneurship
+INNOVENT 309,Responsible Innovation
+INNOVENT 310,Women in Entrepreneurship
+INTBUS 151,Business across Borders
+INTBUS 201,Foundations of International Business
+INTBUS 202,Foundations of Strategy
+INTBUS 300,Firms across Frontiers
+INTBUS 305,Governing International Business
+INTBUS 307,International Management and Strategy
+MAORIDEV 731,Te WhakamanaR身p迂 Maori: Governance and Management
+MAORIDEV 738,Tikanga M芋here i te AoMaori: Strategy
+MGMT 211,Understanding Organisations
+MGMT 223,Understanding Work and People
+MGMT 300,Management in Dynamic Contexts
+MGMT 302,Strategic Management
+MGMT 304,Managing People
+MGMT 309,Organisational Ethics and Sustainability
+MGMT 314,Critical Issues in Organisations
+MKTG 151,Essential Marketing
+MKTG 202,Marketing Research
+MKTG 203,Strategic Marketing
+MKTG 301,Advanced Marketing Strategy
+MKTG 302,Advanced Marketing Research
+MKTG 303,Consumer Behaviour
+MKTG 304,Digital Marketing
+MKTG 306,Advertising and Branding
+MKTG 309,Social and Sustainable Marketing
+MKTG 701,Marketing Theory and Practice
+MKTG 702,Contemporary Marketing Issues
+MKTG 705,Advanced Consumer Research
+MKTG 710,Advertising and Social Media
+OPSMGT 255,Introduction to Operations and Supply Chain Management
+OPSMGT 258,Business Process Design
+OPSMGT 357,Project Management
+OPSMGT 370,Operations and Supply Chain Strategy
+OPSMGT 371,Business Logistics
+OPSMGT 376,Strategic Procurement
+OPSMGT 752,Research Methods 每 Modelling
+OPSMGT 757,Project Management
+OPSMGT 766,Fundamentals of Supply Chain Coordination
+PROPERTY 102,Introduction to Property
+PROPERTY 103,Property Analytics
+PROPERTY 211,Property Valuation
+PROPERTY 221,Property Marketing
+PROPERTY 231,Property Management
+PROPERTY 241,Land-use Planning and Controls
+PROPERTY 251,Property Finance and Investment
+PROPERTY 261,Property Economics
+PROPERTY 271,Property Law
+PROPERTY 281,Building Construction
+PROPERTY 311,Advanced Valuation
+PROPERTY 331,Advanced Property Management
+PROPERTY 342,Property Development
+PROPERTY 351,Advanced Property Finance and Investment
+PROPERTY 361,Property Industry Case
+PROPERTY 362,Property Industry Project
+PROPERTY 370,Building Surveying
+PROPERTY 382,M芋ori  Land Issues
+PROPERTY 384,Property Technology
+PROPPRAC 700,Management and Marketing
+PROPPRAC 701,Sustainable Construction
+PROPPRAC 702,Planning and Development
+PROPPRAC 703,Law and Governance
+PROPPRAC 704,Property Market Dynamics
+PROPPRAC 705,Investment and Finance
+PROPPRAC 707,Property Technology
+PROPPRAC 708,Professional Practice
+TFCBUS 92F,Foundation Business
+BUSAN 302,Big Data and Machine Learning
+BUSFIN 700,Business Accounting and Finance
+BUSFIN 701,Economics for Financial Analysts
+BUSINESS 151G,Communication in a Multicultural Society
+BUSINESS 301,Special Topic: Future17
+BUSMAN 707,Business Analytics
+BUSMAN 752,Consultancy Project in HRM
+COMLAW 314,Employment Law
+ECON 151G,Understanding the Global Economy
+ECON 201,Microeconomics
+ECON 303,Law and Economics
+ECON 311,Advanced Macroeconomics
+ECON 372,Energy and Environmental Economics
+ECON 374,Special Topic: Urban Economics
+ECON 711,Macroeconomic Theory and Policy
+ECON 712,"Topics in Money, Banking and Finance"
+ECON 723,Econometrics 2
+ECON 783,Energy Economics
+FINANCE 362,Risk Management
+INFOGOV 701,Information Research in Practice
+INFOGOV 702,Information Ethics
+INFOGOV 703,Technologies and Compliance
+INFOGOV 720,Information Governance Project
+INFOMGMT 192,Information Tools for Business
+INFOMGMT 399,Capstone: Information Management
+INFOSYS 310B,Business Project
+INFOSYS 702,Special Topic: Block Chain
+INNOVATE 100G,Innovation through Design
+INNOVENT 203G,The Entrepreneurial Mindset
+INTBUS 151G,Business across Borders
+INTBUS 306,Global and Regional Business
+LDGOV 701,21st Century Governance
+MAORIDEV 720,Whai Rawa:Maori Economies
+MAORIDEV 732,Whakatairanga HuangaMaori: Marketing
+MKTG 151G,Essential Marketing
+OPSMGT 760,Advanced Operations Systems
+PROPPRAC 706,Valuation
+PROPPRAC 709,Advanced Property Analytics
+PROPPRAC 778A,Capstone Project
+PROPPRAC 778B,Capstone Project
+ARCHDRC 702,Special Topic: Architectural Drawing
+ARCHGEN 702,Research Process
+ARCHGEN 703,Design as Research
+ARCHGEN 733,Public Urban Space in the Contemporary City
+ARCHHTC 102,Modern Architecture and Urbanism
+ARCHHTC 341,Worlds of Architecture
+ARCHHTC 700,Pacific Architecture
+ARCHHTC 701,Architecture and Political Philosophy
+ARCHHTC 702,History of Housing in Aotearoa New Zealand
+ARCHPRM 305,Project Management
+ARCHPRM 700,Project Management
+ARCHPRM 701,Practice Management
+ARCHPRM 703,Transnational Professional Practice
+ARCHTECH 108,Introduction to Technology and Sustainability
+ARCHTECH 207,Design Technology 1
+ARCHTECH 210,Environmental Design 1
+ARCHTECH 314,Environmental Design 2
+ARCHTECH 315,Design Technology 2
+ARCHTECH 706,Building Materials and Technologies
+ARCHTECH 707,Designing with Resilience Thinking
+ARCHTECH 708,Advanced Building Technologies
+ARCHTECH 709,Sustainable and Healthy Housing
+DANCE 101,Introduction to Dance and Creative Processes
+DANCE 107,Dance History and Contexts
+DANCE 110,Contemporary Dance and Choreography 1
+DANCE 112,Dance Kinesiology
+DANCE 120,Dance Vocabulary I
+DANCE 121,Dance Technique
+DANCE 131,Dance Education
+DANCE 200,Dance and Culture
+DANCE 201,Dance and Interdisciplinarity
+DANCE 210,Contemporary Dance and Choreography 2
+DANCE 212,New Zealand Dance Contexts and History
+DANCE 215,Special Topic: Styles and Techniques: Street Dance and Jazz
+DANCE 220,Dance Vocabulary II
+DANCE 222,Safe Dance Practices
+DANCE 231,Community Dance
+DANCE 302,Dance in Aotearoa New Zealand
+DANCE 310,Contemporary Dance and Choreography 3
+DANCE 314,Dance and Technology
+DANCE 320,Dance Vocabulary III
+DANCE 322,Professional Practices
+DANCE 331,Dance Education Research
+DANCE 350,Special Topic: Indigenous Contemporary Dance o te Moana Nui a Kiwa
+DANCE 351,Special Topic: Advanced Performance
+DANCE 720,Choreography and Performance Research
+DANCE 722,Dance in Community and Education Research
+DANCE 724,Research Methods and Critical Analysis in Dance Studies
+DANCE 730,Dance Intensive
+DANCE 770,Dance Project
+DANCE 772,"Dance Therapy, Theory and Practice I"
+DANCE 773,"Dance Therapy, Theory and Practice II"
+DANCE 774,Psychology in Dance Movement Therapy
+DESIGN 100,Design Methods and Processes 1
+DESIGN 101,Design Theory and Fundamentals
+DESIGN 102G,Design for Sustainable Futures
+DESIGN 200,Design Methods and Processes 2
+DESIGN 201,Creative Communities
+DESIGN 210,"Identity, Indigeneity and Place"
+DESIGN 211,Aotearoa New Zealand Narratives
+DESIGN 212,Local Making
+DESIGN 213,Special Topic: Food Design
+DESIGN 220,Design Innovation
+DESIGN 221,Professional Design Practice
+DESIGN 223,Special Topic: Game Design
+DESIGN 230,"Design, Wellbeing and Communities"
+DESIGN 231,The Future of Work and Play
+DESIGN 232,Smart Homes and Cities
+DESIGN 233,Design for the Natural Environment
+DESIGN 240,Designing with Data
+DESIGN 241,Designing Mixed Realities
+DESIGN 242,Design and Autonomous Technology
+DESIGN 243,Design and Assistive Technologies
+DESIGN 300,Design Research Methodologies
+DESIGN 301,Advanced Design Methods Capstone
+DESIGN 302,Critical-Technical Positioning
+DESIGN 700,Design Research Methodologies
+DESIGN 701,Design Practices
+DESIGN 702,Design Technologies
+DESIGN 703,Project Design
+DESIGN 704,Design Impacts
+DESIGN 705,Design Futures
+DESIGN 708,Capstone Project
+DESIGN 708A,Capstone Project
+DESIGN 793A,Thesis part-time
+DESIGN 793B,Thesis part-time
+DESIGN 794A,Thesis
+DESIGN 795A,Research Portfolio
+FINEARTS 109G,Introduction to Photographic Practice
+FINEARTS 110,Introduction to Fine Arts Technologies
+FINEARTS 111,Fine Arts Studio 1
+FINEARTS 112,Fine Arts Studio 2
+FINEARTS 113,Ideas and Contexts for Creative Practice
+FINEARTS 210G,Understanding Contemporary Visual Arts Practice
+FINEARTS 220,Nga Toi Taketake: Fibre and Textile
+FINEARTS 221,Nga Toi Taketake: K身hatu  / Stone
+FINEARTS 222,Printed Matter: Printmaking
+FINEARTS 223,Printed Matter: Publication
+FINEARTS 224,Time-Based: Moving Image
+FINEARTS 225,Time-Based: Action and Documentation
+FINEARTS 226,Photography: Digital Photography
+FINEARTS 227,Photography: Analogue Photography
+FINEARTS 228,Painting: Materiality and Process
+FINEARTS 229,Painting: Painted Images
+FINEARTS 230,Sculpture: Constructing and Fabricating
+FINEARTS 231,Sculpture: Shaping and Casting
+FINEARTS 235,Creative Careers: Making Exhibitions
+FINEARTS 241,Indigeneity and Culture: Power and Place
+FINEARTS 242,"Image, Object and Materiality: What is an Image?"
+FINEARTS 245,"Embodiment, Identity and Agency: Art and the Self"
+FINEARTS 246,"Systems, Ecologies and Environments: Art in the Anthropocene"
+FINEARTS 247,"Systems, Ecologies and Environments: Embodied Nature"
+FINEARTS 249,Technology and Material Futures: World-making
+FINEARTS 320,Creative Practice Research Methodologies
+FINEARTS 321,Fine Arts Studio 3: Capstone Project
+FINEARTS 322,Research Essay: Making Sense of Practice
+FINEARTS 759,Studio
+FINEARTS 759A,Studio
+FINEARTS 761,Contemporary Practice 1
+FINEARTS 763,Theories of Practice 1
+FINEARTS 764,Contemporary Practice 2
+FINEARTS 765,Creative Technology 2
+FINEARTS 766,Theories of Practice 2
+FINEARTS 770,Research Methodologies
+HERCONS 700,Heritage Processes
+HERCONS 701,Heritage Assessment and Conservation Planning
+HERCONS 702,Conservation of Materials
+HERCONS 703,Diagnosis and Adaptation
+MUS 103,Music Fundamentals
+MUS 104,Music Literacies
+MUS 106,Ensemble Communication and Direction
+MUS 110,Composition 1
+MUS 111,Composition 2
+MUS 120,Performance 1
+MUS 121,Performance 2
+MUS 130,Introduction to Music Technology
+MUS 143,Contemporary Music Culture
+MUS 144G,Turning-points in Western Music
+MUS 145,Western Music Across the Centuries
+MUS 149,Rock to Reggae: Tracking Popular Music in New Zealand
+MUS 162,Introduction to Music Teaching and Learning
+MUS 170,Jazz Performance 1
+MUS 171,Jazz Performance 2
+MUS 180,Creative Practice in Popular Music 1
+MUS 181,Creative Practice in Popular Music 2
+MUS 190,Auxiliary Performance Study 1
+MUS 191,Classical Ensembles 1
+MUS 191A,Classical Ensembles 1
+MUS 192A,Performance Skills for Instrumentalists 1
+MUS 193A,Performance Skills for Singers 1
+MUS 196A,Popular Music Performance 1
+MUS 197A,Jazz Ensembles 1
+MUS 203,Classical Theory and Musicianship 1
+MUS 204,Classical Theory and Musicianship 2
+MUS 205,Classical Theory and Musicianship 3
+MUS 206,Conducting 1
+MUS 207,Conducting 2
+MUS 210,Composition 3
+MUS 211,Composition 4
+MUS 214,Instrumentation
+MUS 220,Performance 3
+MUS 221,Performance 4
+MUS 224,Interpreting Music
+MUS 230,Music Production 1
+MUS 231,Music Production 2
+MUS 243,Music in Society
+MUS 245,"History, Music and Ideas: Rethinking the Classical Canon"
+MUS 246,Experimental Music in the 20th and 21st Centuries
+MUS 258,Composing with Computers
+MUS 262,Music Psychology and Development
+MUS 270,Jazz Performance 3
+MUS 271,Jazz Performance 4
+MUS 274,Jazz Theory and Musicianship
+MUS 275,Jazz Composition and Arranging 1
+MUS 276,Jazz History
+MUS 280,Creative Practice in Popular Music 3
+MUS 281,Creative Practice in Popular Music 4
+MUS 282,Popular Music Vocal Performance
+MUS 283,Popular Music Performance 2
+MUS 284,Popular Music Theory and Musicianship 1
+MUS 287,Popular Music Theory and Musicianship 2
+MUS 290,Auxiliary Performance Study 2
+MUS 290A,Auxiliary Performance Study 2
+MUS 292A,Performance Skills for Instrumentalists 2
+MUS 293A,Performance Skills for Singers 2
+MUS 297A,Jazz Ensembles 2
+MUS 306,Conducting 3
+MUS 310,Composition 5
+MUS 311,Composition 6
+MUS 314,Orchestration
+MUS 315,Sonic Arts
+MUS 320,Performance 5
+MUS 321,Performance 6
+MUS 330,Music Production 3
+MUS 331,Music Production 4
+MUS 333,Music Production Project 2
+MUS 334,Sound Design for Film and Video Games
+MUS 340,"Sound, Style and Syntax"
+MUS 343,Music in Aotearoa New Zealand
+MUS 345,"History, Music and Ideas: Rethinking the Classical Canon"
+MUS 346,Experimental Music in the 20th and 21st Centuries
+MUS 356,Special Topic: Ragas of India
+MUS 362,Pedagogical Approaches for the School and Studio
+MUS 363,Music and Community Engagement
+MUS 365,Music Industry and Business
+MUS 370,Jazz Performance 5
+MUS 371,Jazz Performance 6
+MUS 375,Jazz Composition and Arranging 2
+MUS 376,Jazz Research
+MUS 377,Jazz Project
+MUS 380,Creative Practice in Popular Music 5
+MUS 381,Creative Practice in Popular Music 6
+MUS 382,Popular Music Performance 3
+MUS 383,Popular Music Recording and Production
+MUS 390,Auxiliary Performance Study 3
+MUS 390A,Auxiliary Performance Study 3
+MUS 391A,Classical Ensembles 3
+MUS 392A,Performance Skills for Instrumentalists 3
+MUS 393A,Performance Skills for Singers 3
+MUS 396,Popular Music Performance Repertoire 2
+MUS 397A,Jazz Ensembles 3
+MUS 701,Advanced Analysis
+MUS 702,Music Internship
+MUS 707,Research and Practice in Conducting
+MUS 710,Composition Research Portfolio
+MUS 711,Composition Research Project
+MUS 714,Advanced Orchestration
+MUS 715,Advanced Sonic Arts
+MUS 720,Classical Performance Research
+MUS 722,Advanced Ensemble Performance 1
+MUS 723,Advanced Ensemble Performance 2
+MUS 724,Studio Pedagogy Research and Practice
+MUS 727,Advanced Auxiliary Performance
+MUS 729,Music Performance Research Project
+MUS 736,Creative Studies in Music Production
+MUS 737,Music Technology Research
+MUS 738,Creative Practice Research Project
+MUS 742,Research Project
+MUS 743,Advanced Music Research
+MUS 744,Musicians' Health and Well-being
+MUS 747,Research in Musicology
+MUS 748,Conducting Repertoire and Pedagogy
+MUS 749,Topic in World Music
+MUS 750,Performance Research Project
+MUS 759,Special Topic: Critical Theory and Music Technology
+MUS 760,Themes in Music Education Research
+MUS 762,Approaches to Music Education 1
+MUS 763,Approaches to Music Education 2
+MUS 767,Music Education Research and Practice
+MUS 768,Community Music Research Project
+MUS 770,Jazz Performance Research
+MUS 773,Jazz Composition and Arranging II
+MUS 785A,Research Portfolio
+MUS 786A,Thesis
+MUS 796A,Thesis
+TFCCAI 92F,Foundation Creative Arts
+URBDES 702,Urban Design Theory and Practice
+URBDES 703,Directed Study
+URBDES 705,Urban Design Site Analysis
+URBDES 710,Urban Design Studio 1
+URBDES 720,Urban Design Studio 2
+URBDES 730,Urban Design Research Project
+URBPLAN 101,Introduction to Urban Planning
+URBPLAN 122,"Introduction to Society, Civics and Governance Issues for Urban Planning"
+URBPLAN 123,Urban Planning Economics
+URBPLAN 124,Urban Environmental Issues
+URBPLAN 125,Urban Planning Studio 1
+URBPLAN 126,Urban Planning Studio 2
+URBPLAN 221,Social Issues for Urban Planning
+URBPLAN 222,Urban Economics
+URBPLAN 223,Urban Planning Law
+URBPLAN 225,Urban Planning Studio 3
+URBPLAN 226,Urban Planning Studio 4
+URBPLAN 321,"Urban Policy Analysis, Development and Research Skills"
+URBPLAN 322,Urban Infrastructure
+URBPLAN 323,M芋ori  Planning Issues
+URBPLAN 325,Urban Planning Studio 5
+URBPLAN 326,Urban Planning Studio 6
+URBPLAN 701,Urban Planning Contexts
+URBPLAN 702,Urban Planning Law
+URBPLAN 703,Urban Planning and the Environment
+URBPLAN 704,"People, Communities and Urban Planning"
+URBPLAN 705,Sustainable Infrastructure Planning
+URBPLAN 706,M芋ori  Planning Issues
+URBPLAN 707,Urban Economic Development
+URBPLAN 708,Urban Design Studio
+URBPLAN 711,Urban Planning Theory
+URBPLAN 712,Sustainable Urbanism
+URBPLAN 713,Shelter
+URBPLAN 714,Urban Planning Methods and Plan Making Studio
+URBPLAN 715,Urban Planning Research Dissertation
+URBPLAN 734,Urban Planning and Governance
+URBPLAN 735,"Resource Consents and Implementation, Evaluation"
+URBPLAN 757,Research Project
+ARCHDES 796B,Thesis
+ARCHDES 797B,Thesis
+ARCHDES 798A,Thesis
+ARCHDES 798B,Thesis
+ARCHDES 799B,Thesis part-time
+ARCHHTC 102G,Modern Architecture and Urbanism
+ARCHHTC 237,Postmodern and Contemporary Architecture and Urbanism
+DANCE 101G,Introduction to Dance and Creative Processes
+DANCE 200G,Dance and Culture
+DESIGN 708B,Capstone Project
+DESIGN 794B,Thesis
+FINEARTS 758,Creative Practice Methodologies
+FINEARTS 759B,Studio
+MUS 149G,Rock to Reggae: Tracking Popular Music in New Zealand
+MUS 191B,Classical Ensembles 1
+MUS 192B,Performance Skills for Instrumentalists 1
+MUS 193B,Performance Skills for Singers 1
+MUS 196B,Popular Music Performance 1
+MUS 197B,Jazz Ensembles 1
+MUS 290B,Auxiliary Performance Study 2
+MUS 292B,Performance Skills for Instrumentalists 2
+MUS 293B,Performance Skills for Singers 2
+MUS 297B,Jazz Ensembles 2
+MUS 359,Special Topic
+MUS 390B,Auxiliary Performance Study 3
+MUS 391,Classical Ensembles 3
+MUS 391B,Classical Ensembles 3
+MUS 392B,Performance Skills for Instrumentalists 3
+MUS 393B,Performance Skills for Singers 3
+MUS 397B,Jazz Ensembles 3
+MUS 726,Aspects of Performance Practice
+MUS 752,Research Project
+MUS 780,Popular Music Research
+MUS 785B,Research Portfolio
+MUS 786B,Thesis
+MUS 790B,Research Project
+MUS 796B,Thesis
+URBPLAN 101G,Introduction to Urban Planning
+CHEMMAT 306,Process Design 2
+CHEMMAT 712,Directed Study in Chemical Engineering
+CHEMMAT 713,Advanced Chemical Engineering
+CHEMMAT 720,Materials Design and Processing
+CHEMMAT 722,Directed Study in Materials
+CHEMMAT 723,Industrial Materials Engineering
+CHEMMAT 724,Advanced Materials Characterisation
+CHEMMAT 725,Advanced Functional Materials
+CHEMMAT 750A,Design Project
+CHEMMAT 751A,Research Project
+CHEMMAT 752,Process Dynamics and Control
+CHEMMAT 753,Biological Materials and Biomaterials
+CHEMMAT 756,Food Process Engineering
+CHEMMAT 757,Engineering Biotechnology
+CHEMMAT 758,Resource Recovery Technologies
+CHEMMAT 759,Industry 4.0 for Chemical Engineering
+CHEMMAT 760,Advanced Microbial Technology in Bioprocess Engineering
+CHEMMAT 763,Waste Reduction and Recycling Technologies
+CHEMMAT 772,Advanced Food Process Engineering
+CHEMMAT 773,Food Process Systems Engineering
+CHEMMAT 774A,Dissertation in Food Process Engineering
+CHEMMAT 778,Dairy Process Engineering
+CIVIL 200,Introduction to Geotechnical Engineering
+CIVIL 202,Fluid Mechanics and Pipe Flow
+CIVIL 203,Transport Design and Geomatics
+CIVIL 299,Workshop Practice
+CIVIL 300,Geotechnical Engineering
+CIVIL 301,Foundation Engineering
+CIVIL 302,Hydrology and Open Channel Flow
+CIVIL 303,Transport Operations and Pavements
+CIVIL 304,Climate Adaptation Design
+CIVIL 305,Construction Informatics
+CIVIL 312,Structures and Design 2
+CIVIL 313,Structures and Design 3
+CIVIL 314,Structural Dynamics
+CIVIL 322,Geomechanics 2
+CIVIL 324,Geomechanics 3
+CIVIL 331,Hydraulic Engineering
+CIVIL 332,Fluid Mechanics 2
+CIVIL 360,Transportation Engineering 1
+CIVIL 361,Transportation Engineering 2
+CIVIL 700,Geotechnical Analysis
+CIVIL 702,Design of Earthquake Resistant Foundations
+CIVIL 705A,Research Project
+CIVIL 707,Construction Supply Chain Management
+CIVIL 715,Advanced Structural Concrete
+CIVIL 717,Advanced Structural Timber
+CIVIL 719,Matrix Structural Analysis
+CIVIL 720,Earthquake Engineering
+CIVIL 722,Slope Engineering
+CIVIL 725,Geotechnical Earthquake Engineering
+CIVIL 726,Engineering Geology
+CIVIL 727,Dynamics of Structures in Earthquakes
+CIVIL 729,Humanitarian Engineering
+CIVIL 731,Water Resources Modelling
+CIVIL 733,Coastal Engineering Dynamics
+CIVIL 735,Transport Modelling and Design
+CIVIL 736,Transport Safety and Mobility
+CIVIL 738,Construction Technology and Innovation
+CIVIL 741,Ground Improvements and Geosynthetics Engineering
+CIVIL 743,Special Topic: Building Information Modelling
+CIVIL 745,Seismic Assessment of Existing Buildings
+CIVIL 746,Nonlinear Structural Analysis
+CIVIL 750,Timber Engineering
+CIVIL 756,Capstone Project
+CIVIL 761,Planning and Design of Transport Facilities
+CIVIL 763,Smart Infrastructure Analytics
+CIVIL 764,Highway Safety and Operations
+CIVIL 765,Infrastructure Asset Management
+CIVIL 766,Road Asset Management
+CIVIL 770,Transport Systems Economics
+CIVIL 771,Planning and Managing Transport
+CIVIL 781,Construction Planning and Execution
+CIVIL 782,Water Resources Engineering
+CIVIL 790,Civil Engineering Administration
+CIVIL 791,Construction Management
+COMPSYS 201,Fundamentals of Computer Engineering
+COMPSYS 299,Workshop Practice
+COMPSYS 301,Design: Hardware Software Systems
+COMPSYS 302,Design: Software Practice
+COMPSYS 303,Microcomputers and Embedded Systems
+COMPSYS 304,Computer Architecture
+COMPSYS 305,Digital Systems Design
+COMPSYS 306,Artificial Intelligence and Machine Learning
+COMPSYS 700A,Research Project
+COMPSYS 701,Advanced Digital Systems Design
+COMPSYS 704,Advanced Embedded Systems
+COMPSYS 705,Formal Methods for Safety Critical Software
+COMPSYS 723,Embedded Systems Design
+COMPSYS 725,Distributed Cyber-Physical Systems Design
+COMPSYS 726,Robotics and Intelligent Systems
+COMPSYS 730,Robotics and Society
+COMPSYS 731,Human-Robot Interaction
+COMPSYS 732,Mobile Autonomous Robotics
+COMPSYS 770,Capstone Project
+DISMGT 701,Disaster Risk Management
+DISMGT 703,Disaster Management and Resilience
+DISMGT 704,Research Project
+DISMGT 704A,Research Project
+ELECTENG 204,Engineering Electromagnetics
+ELECTENG 299,Workshop Practice
+ELECTENG 307,Fields and Waves
+ELECTENG 309,Power Apparatus and Systems
+ELECTENG 310,Electrical Engineering Design 1
+ELECTENG 331,Signals and Systems
+ELECTENG 332,Control Systems
+ELECTENG 700A,Research Project
+ELECTENG 703,Advanced Power Systems
+ELECTENG 721,Radio Engineering
+ELECTENG 726,Digital Communications
+ELECTENG 731,Power Systems
+ELECTENG 734,Power Electronics
+ELECTENG 737,Advanced Radio Engineering
+ELECTENG 738,Selected Topics in Advanced Power Systems
+ELECTENG 741,Advanced Digital Communications
+ELECTENG 770,Capstone Project
+ENERGY 721,Energy Resources
+ENERGY 722,Energy Technology
+ENGGEN 101G,"Software, Data and Intelligent Automation"
+ENGGEN 115,Principles of Engineering Design
+ENGGEN 121,Engineering Mechanics
+ENGGEN 131,Introduction to Engineering Computation and Software Development
+ENGGEN 140,Fundamentals of Engineering in Society
+ENGGEN 199,English Language Competency
+ENGGEN 204,Professional Skills and Communication
+ENGGEN 303,Managing Projects and Innovation
+ENGGEN 403,Managing a Business
+ENGGEN 499,Practical Work
+ENGGEN 701,Professional Project
+ENGGEN 705,Engineering Product Development
+ENGGEN 726,Climate Adaptation of Infrastructure
+ENGGEN 730,Management Skills for Project Professionals
+ENGGEN 731,Agile and Lean Project Management
+ENGGEN 732,Systems Thinking and Project Business Case
+ENGGEN 734,Engineering Contracts for Project Managers
+ENGGEN 736,Research Implementation and Dissemination
+ENGGEN 737,Engineering Risk Management
+ENGGEN 740,Project Management Bodies of Knowledge
+ENGGEN 741,"Project, Programme and Portfolio Management"
+ENGGEN 742,Project Management
+ENGGEN 743,Applied Creative Thinking
+ENGGEN 769,Research Methods for Engineers
+ENGGEN 770,Medical Device and Technology Development
+ENGGEN 771,Medical Device Industry Practice
+ENGSCI 111,Mathematical Modelling 1
+ENGSCI 211,Mathematical Modelling 2
+ENGSCI 233,Computational Techniques and Computer Systems
+ENGSCI 255,Modelling and Analytics in Operations Research
+ENGSCI 263,Engineering Science Design I
+ENGSCI 299,Workshop Practice
+ENGSCI 311,Mathematical Modelling 3
+ENGSCI 313,Mathematical Modelling 3ECE
+ENGSCI 314,Mathematical Modelling 3ES
+ENGSCI 331,Computational Techniques 2
+ENGSCI 343,Mathematical and Computational Modelling in Mechanics
+ENGSCI 344,Computational Design for Physical Systems
+ENGSCI 355,Simulation Modelling for Process Design
+ENGSCI 391,Optimisation in Operations Research
+ENGSCI 700A,Research Project
+ENGSCI 712,Computational Algorithms for Signal Processing
+ENGSCI 713,Mathematical Modelling for Professional Engineers
+ENGSCI 721,Data-centric Engineering for Physical Systems
+ENGSCI 740,Computational Engineering for Physical Systems
+ENGSCI 755,Decision Making in Engineering
+ENGSCI 760,Algorithms for Optimisation
+ENGSCI 761,Integer and Multi-objective Optimisation
+ENGSCI 768,Advanced Operations Research and Analytics
+ENVENG 200,Fundamentals of Environmental Engineering
+ENVENG 300,Natural and Built Environment Processes
+ENVENG 331,Three Waters: Quality and Treatment
+ENVENG 333,Engineering Hydrology
+ENVENG 342,Environmental Engineering Design
+ENVENG 702,Engineering Decision Making in Aotearoa
+ENVENG 705,Special Topic
+ENVENG 707,Advanced Water Treatment and Reuse
+ENVENG 708,Environmental Engineering for Sustainable Futures
+ENVENG 740,Water and Wastewater Engineering
+ENVENG 747,Environmental Fate of Chemicals and Mitigation
+GEOTHERM 601,Geothermal Resources and their Use
+GEOTHERM 602,Geothermal Energy Technology
+GEOTHERM 603,Geothermal Exploration
+GEOTHERM 620,Geothermal Engineering
+GEOTHERM 785,Geothermal and Reservoir Engineering
+GLOBAL 101,"Global Issues, Sustainable Futures"
+MECHENG 201,Introduction to Mechatronics
+MECHENG 211,Thermofluids
+MECHENG 222,Dynamics
+MECHENG 235,Design and Manufacture 1
+MECHENG 236,Design and Manufacture 2
+MECHENG 242,Mechanics of Materials 1
+MECHENG 270,Software Design
+MECHENG 306,Design of Sensing and Actuating Systems
+MECHENG 311,Thermal Engineering
+MECHENG 313,Design of Real-Time Software
+MECHENG 322,Control Systems
+MECHENG 325,Dynamics of Fluids and Structures
+MECHENG 334,Design and Manufacture 3
+MECHENG 340,Mechanics of Materials 2
+MECHENG 352,Manufacturing Systems
+MECHENG 370,Electronics and Signal Processing
+MECHENG 371,Digital Circuit Design
+MECHENG 700A,Research Project
+MECHENG 705,Mechatronics Systems
+MECHENG 706,Mechatronics Design Projects
+MECHENG 707,Special Topic
+MECHENG 709,Industrial Automation
+MECHENG 710,Advanced Industrial Automation
+MECHENG 711,Advanced Computational Fluid Dynamics
+MECHENG 712,Aerohydrodynamics
+MECHENG 713,Energy Technology
+MECHENG 715,Building Services
+MECHENG 718,Computational Fluid Dynamics
+MECHENG 719,Advanced Engineering Vibrations
+MECHENG 722,Engineering Vibrations
+MECHENG 724,Multivariable Control Systems
+MECHENG 726,Acoustics for Engineers
+MECHENG 728,Advanced MEMS and Microsystems
+MECHENG 730,Advanced Biomechatronic Systems
+MECHENG 731,Mechanical Design Projects
+MECHENG 735,MEMS and Microsystems
+MECHENG 736,Biomechatronic Systems
+MECHENG 743,Composite Materials
+MECHENG 747,Manufacturing and Industrial Processes
+MECHENG 753,Advanced Industry 4.0 Smart Manufacturing
+MECHENG 754,Industry 4.0 Smart Manufacturing
+SOFTENG 206,Software Engineering Design 1
+SOFTENG 281,Object-Oriented Programming
+SOFTENG 282,Software Engineering Theory
+SOFTENG 283,Software Quality Assurance
+SOFTENG 284,Data Structures and Algorithms
+SOFTENG 299,Workshop Practice
+SOFTENG 306,Software Engineering Design 2
+SOFTENG 310,Software Evolution and Maintenance
+SOFTENG 325,Software Architecture
+SOFTENG 350,Human Computer Interaction
+SOFTENG 351,Fundamentals of Database Systems
+SOFTENG 364,Networks and Security
+SOFTENG 370,Operating Systems
+SOFTENG 700A,Research Project
+SOFTENG 702,Advanced Human Computer Interaction
+SOFTENG 750,Software Development Methodologies
+SOFTENG 751,High Performance Computing
+SOFTENG 752,Formal Specification and Design
+SOFTENG 754,Advanced Software Requirements Engineering
+SOFTENG 761,Advanced Agile and Lean Software Development
+SOFTENG 762,Robotics Process Automation
+SOFTENG 770,Capstone Project
+STRCTENG 200,Introductory Structural Mechanics
+STRCTENG 201,Civil Engineering Materials and Design
+STRCTENG 299,Workshop Practice
+STRCTENG 300,Design Loads and Dynamic Response of Structures
+STRCTENG 301,Timber Structures Design
+STRCTENG 302,Steel Structures Design
+STRCTENG 303,Concrete Structures Design
+STRCTENG 304,Structural Design for Civil Engineers
+STRCTENG 710,Low Rise Structures Design
+STRCTENG 711,Multistorey Structures Design
+STRCTENG 760,Forensic Structural Engineering
+BIOMENG 299,Workshop Practice
+CHEMMAT 750B,Design Project
+CHEMMAT 751B,Research Project
+CHEMMAT 774B,Dissertation in Food Process Engineering
+CHEMMAT 777B,Research Portfolio
+CHEMMAT 780B,Research Project
+CHEMMAT 795B,Research Project
+CHEMMAT 796B,ME Thesis (Chemical and Materials)
+CIVIL 705B,Research Project
+COMPSYS 209,Computer Systems Design
+COMPSYS 700B,Research Project
+DISMGT 704B,Research Project
+ELECTENG 101,Electrical and Digital Systems
+ELECTENG 209,Analogue and Digital Design
+ELECTENG 291,Fundamentals of Electrical Engineering
+ELECTENG 292,Electronics
+ELECTENG 305,Applied Electronics
+ELECTENG 311,Electrical Engineering Design 2
+ELECTENG 700B,Research Project
+ELECTENG 704,Advanced Control Systems
+ELECTENG 722,Modern Control Systems
+ELECTENG 733,Digital Signal Processing
+ENGGEN 299,Workshop Practice
+ENGGEN 738,Work Based Learning
+ENGGEN 739,Cost Engineering
+ENGGEN 794B,Research Project
+ENGSCI 700B,Research Project
+ENGSCI 711,Advanced Mathematical Modelling
+ENGSCI 746,Advanced Modelling and Simulation in Computational Mechanics
+ENGSCI 765,Advanced Optimisation in Operations Research
+ENGSCI 773,Capstone Project
+ENVENG 701,Urban Stormwater Management
+ENVENG 746,Surface Water Quality Modelling
+ENVENG 752,Sustainability and Life Cycle Assessment
+GLOBAL 101G,"Global Issues, Sustainable Futures"
+MECHENG 299,Workshop Practice
+MECHENG 700B,Research Project
+MECHTRON 299,Workshop Practice
+SOFTENG 700B,Research Project
+SOFTENG 701,Advanced Software Engineering Development Methods
+LAW 498,"Advanced Legal Research, Writing and Communication"
+LAW 700,Legal Research Methodology and Advanced Writing
+LAW 701,"The Legal System: Sources, Structure and Method"
+LAW 760,Directed Study
+LAWCOMM 400,Contemporary Commercial and Private Law Litigation
+LAWCOMM 403,Tax Law
+LAWCOMM 412,Restitution
+LAWCOMM 413,Conflict of Laws
+LAWCOMM 420,Advanced Tax Law
+LAWCOMM 422,Competition Law
+LAWCOMM 428,Maritime Law
+LAWCOMM 433,Copyright and Design
+LAWCOMM 442,Law of Personal Property
+LAWCOMM 444,Financial Markets Law
+LAWCOMM 451,Construction Law
+LAWCOMM 458,Intellectual Property
+LAWCOMM 463,Trade Marks and Related Rights
+LAWCOMM 464,Company Law
+LAWCOMM 702,International Arbitration
+LAWCOMM 768,Special Topic: Economic Analysis of the Law
+LAWCOMM 775A,International Taxation
+LAWCOMM 777,Special Topic: Regulation of International Trade
+LAWCOMM 782,Trade Mark Practice
+LAWCOMM 783,Avoidance Provisions
+LAWCOMM 788,Special Topic: Current Issues in Tax
+LAWCOMM 793,Patents and Related Rights
+LAWCOMM 795,Copyright and Design
+LAWCOMM 796,Trade Marks and Related Rights
+LAWENVIR 420,Global Environmental Law
+LAWENVIR 433,Resource Management Law
+LAWENVIR 723,Climate Change Law
+LAWENVIR 737,Special Topic: Global Environmental Law
+LAWGENRL 401,Evidence
+LAWGENRL 405,Community Law Internship
+LAWGENRL 421,Civil Procedure
+LAWGENRL 423,Legal History
+LAWGENRL 425,Psychiatry and the Law
+LAWGENRL 427,Equitable Remedies
+LAWGENRL 428,South Pacific Legal Studies
+LAWGENRL 432,Healthcare Law
+LAWGENRL 433,Family Law
+LAWGENRL 434,Trial Advocacy
+LAWGENRL 442,Animals and the Law
+LAWGENRL 443,Introduction to Common Law
+LAWGENRL 447,Community Law Project
+LAWGENRL 455,Economic Analysis of Public and Private Law
+LAWGENRL 456,"""Justice"" in Sentencing"
+LAWGENRL 459,Special Topic: Race and the Law
+LAWGENRL 713,Special Topic: Selected Issues in Family Law
+LAWGENRL 714,Special Topic: Restorative and Therapeutic Justice
+LAWGENRL 723,Special Topic: Selected Topics in Law of Evidence and Criminal Procedure
+LAWGENRL 724,Special Topic: Miscarriage of Justice
+LAWHONS 722A,Medico-legal Problems
+LAWHONS 744A,Special Topic: Privacy Law
+LAWHONS 746A,Concepts in Law and Security
+LAWHONS 748A,Special Topic: International Taxation
+LAWHONS 753A,Special Topic: Restorative and Therapeutic Justice
+LAWHONS 754A,Special Topic: Regulation of International Trade
+LAWHONS 755A,M芋tauranga Maori and Taonga
+LAWPUBL 400,Social Justice Lawyering
+LAWPUBL 407,Special Topic: Advanced Employment Law
+LAWPUBL 409A,"Social Welfare Law, Policy and Action"
+LAWPUBL 410,Special Topic: International Law
+LAWPUBL 425,Employment Law
+LAWPUBL 427,M芋ori  Land Law
+LAWPUBL 430,Criminal Procedure
+LAWPUBL 434,International Criminal Law
+LAWPUBL 441,Nga TikangaMaori
+LAWPUBL 445,European Union Law
+LAWPUBL 467,Anti-corruption Law and Democracy
+LAWPUBL 471,Special Topic: Local Government Law
+LAWPUBL 741,Special Topic: International Peace and Security
+LAWPUBL 754,Special Topic: Comparative Human Rights Law
+COMLAW 740B,The Tax Base
+LAW 201B,Criminal Law
+LAW 211B,Public Law
+LAW 231B,Law of Torts
+LAW 241B,Law of Contract
+LAW 298B,"Legal Research, Writing and Communication"
+LAW 301B,Land Law
+LAW 306B,Equity
+LAWCOMM 732,Special Topic: Financial Markets Regulation
+LAWCOMM 733,Special Topic: Comparative Corporate Governance
+LAWCOMM 736,Special Topic: The Corporation as a Social Actor
+LAWCOMM 767,Special Topic: Transfer Pricing
+LAWCOMM 775B,International Taxation
+LAWHONS 722B,Medico-legal Problems
+LAWHONS 744B,Special Topic: Privacy Law
+LAWHONS 746B,Concepts in Law and Security
+LAWHONS 748B,Special Topic: International Taxation
+LAWHONS 753B,Special Topic: Restorative and Therapeutic Justice
+LAWHONS 754B,Special Topic: Regulation of International Trade
+LAWHONS 755B,M芋tauranga Maori and Taonga
+LAWHONS 789,Dissertation
+LAWPUBL 406,Advanced Criminal Law
+LAWPUBL 409B,"Social Welfare Law, Policy and Action"
+LAWPUBL 461,Indigenous Rights Legal Clinic
+LAWPUBL 755,Special Topic: Comparative Criminology
+LAWPUBL 779,Special Topic: International Dispute Settlement
+CLINIMAG 710,MRI Clinical Applications 1
+CLINIMAG 711,MRI Clinical Applications 2
+CLINIMAG 712,MRI Clinical Practice
+CLINIMAG 713,Ultrasound in Women's Health
+CLINIMAG 715,Ultrasound Clinical Practice
+CLINIMAG 716,Nuclear Medicine Clinical Practice
+CLINIMAG 719,Ultrasound Abdominal Clinical Applications
+CLINIMAG 720,Ultrasound Specialised Clinical Applications
+CLINIMAG 721,Mammographic Practice
+CLINIMAG 722,Extended Mammographic Practice
+DIETETIC 703,Clinical Nutrition: Disease Pathophysiology and Management
+DIETETIC 707,Professional Skills 1
+DIETETIC 708,Professional Skills 2
+DIETETIC 709A,Professional Skills 3
+DIETETIC 710,Research Methods in Human Nutrition
+DIGIHLTH 701,Principles of Digital Health
+DIGIHLTH 702,Health Knowledge Management
+DIGIHLTH 703,New Zealand Health Data Landscape
+DIGIHLTH 704,Healthcare Decision Support Systems
+DIGIHLTH 705,Digital Health Design and Evaluation
+DIGIHLTH 706,Health Data Analytics
+HLTHMGT 721,Health Management
+HLTHMGT 729,Strategic Health Management
+HLTHMGT 754,Health Leadership
+HLTHMGT 755,Project in Health Leadership
+HLTHMGT 755A,Project in Health Leadership
+HLTHSCI 700,Working with People with Long-term Conditions
+HLTHSCI 701,Self-management for People Living with Long-term Conditions
+HLTHSCI 703,Psychological Interventions in Health Care
+HLTHSCI 705,Mental Health and Addiction for Health Professionals
+HLTHSCI 710,Acute Stroke Care
+HLTHSCI 800,Research in Action
+MAORIHTH 201,Introduction toMaori Health
+MAORIHTH 21H,Introduction to Biology
+MAORIHTH 22H,Introduction to Anatomy and Physiology
+MAORIHTH 23H,Introduction to Chemistry 1
+MAORIHTH 24H,Introduction to Chemistry 2
+MAORIHTH 25H,Introduction to Population Health 1
+MAORIHTH 26H,Introduction to Population Health 2
+MAORIHTH 27H,Academic and Professional Development inMaori and Pacific Health 1
+MAORIHTH 28H,Academic and Professional Development inMaori and Pacific Health 2
+MAORIHTH 29H,Introduction to Mathematics
+MAORIHTH 301,M芋ori  Health and Practice
+MAORIHTH 31H,Introduction to Physics
+MAORIHTH 706,M芋ori  Health: Policy and Practice
+MAORIHTH 711,Special Topic:Maori Quantitative Methods
+MBCHB 221A,MBChB Part II
+MBCHB 311A,Medical Humanities
+MBCHB 321A,MBCHB Part III
+MBCHB 401A,MBChB Part IV
+MBCHB 501A,MBChB Part V
+MEDICINE 700,Designing Safer Systems
+MEDIMAGE 199,English Language Competency
+MEDIMAGE 201,Fundamentals of Medical Imaging
+MEDIMAGE 202,Medical Imaging Science
+MEDIMAGE 203,Radiographic Imaging I
+MEDIMAGE 301,Radiographic Imaging II
+MEDIMAGE 302,Sectional Imaging Anatomy and Pathology
+MEDIMAGE 304,Advanced Radiographic Imaging
+MEDIMAGE 305,Professional Practice in Medical Imaging
+MEDIMAGE 306,Specialised Medical Imaging
+MEDIMAGE 307,Research Methods
+MEDIMAGE 701,Imaging Anatomy and Pathology
+MEDIMAGE 702,Professional Issues in Medical Imaging
+MEDIMAGE 708,Nuclear Medicine Technology
+MEDIMAGE 711,Musculoskeletal Trauma Image Evaluation
+MEDIMAGE 714,Fundamentals of Clinical MRI
+MEDIMAGE 715,MRI Technology
+MEDIMAGE 716,Fundamentals of Clinical Ultrasound
+MEDIMAGE 717,Ultrasound Imaging Technology
+MEDIMAGE 720,Fundamentals of Clinical Nuclear Medicine
+MEDIMAGE 721,MRI Safety
+MEDIMAGE 723,Research Methods
+MEDIMAGE 740A,Research Project
+MEDSCI 100G,Human Mind and Body Relationships
+MEDSCI 101G,Environmental Threats to Human Health
+MEDSCI 142,Biology for Biomedical Science: Organ Systems
+MEDSCI 201,Human Structure and Function
+MEDSCI 202,Microbiology and Immunology
+MEDSCI 203,Mechanisms of Disease
+MEDSCI 204,Pharmacology and Toxicology
+MEDSCI 206,Principles of Neuroscience
+MEDSCI 300,Analytical Anatomy and Visualisation
+MEDSCI 301,Molecular Basis of Disease
+MEDSCI 302,Cancer Biology
+MEDSCI 309,Biophysics of Nerve and Muscle
+MEDSCI 311,Cardiovascular Biology
+MEDSCI 312,Neuroendocrinology of Growth and Metabolism
+MEDSCI 313,Reproductive Biology
+MEDSCI 314,Immunology
+MEDSCI 315,"Nutrition, Diet and Gene Interactions"
+MEDSCI 316,Sensory Neuroscience: From Molecules to Disease
+MEDSCI 317,Integrative Neuroscience: From Fetus to Adult
+MEDSCI 318,Pharmacokinetics and Drug Toxicity
+MEDSCI 319,Molecular Pharmacology
+MEDSCI 320,Pharmacology of the Brain and Body
+MEDSCI 700,Drug Discovery Biology
+MEDSCI 701,Special Studies in Medical Science
+MEDSCI 704,Stem Cells and Development
+MEDSCI 705,"Infection, Immunity and Disease"
+MEDSCI 706,Genomic Medicine
+MEDSCI 707,Antimicrobials and Resistance
+MEDSCI 708,Advanced Immunology and Immunotherapy
+MEDSCI 709,Nutrition in Health and Disease
+MEDSCI 714,Advanced Cancer Biology
+MEDSCI 715,Molecular Toxicology
+MEDSCI 716,Advanced Drug Disposition and Kinetics
+MEDSCI 717,Advanced Neuroscience: Neuropharmacology
+MEDSCI 719,Pharmacometrics
+MEDSCI 720,Biomedical Research Techniques
+MEDSCI 721,Advanced Toxicology
+MEDSCI 722,Clinical Pharmacology
+MEDSCI 727,Advanced Neuroscience: Neurophysiology
+MEDSCI 729,Perinatal Physiology and Medicine
+MEDSCI 730,Reproductive Science
+MEDSCI 731,Advanced Reproductive Biology
+MEDSCI 733,Advanced Methods in Cell Physiology
+MEDSCI 734,Advanced Cardiovascular Science
+MEDSCI 735,Concepts in Pharmacology
+MEDSCI 739,Advanced Sensory Neuroscience
+MEDSCI 740,Stem Cell Biology and Transgenesis
+MEDSCI 743,Design and Analysis in Biomedical Research
+MEDSCI 744,Project Design in Biomedical Science
+MEDSCI 745,Drug Development
+NURSING 104,Applied Science for Nurses
+NURSING 105,Nursing in Practice
+NURSING 199,English Language Competency
+NURSING 201,Nursing Clients with a Pathophysiological Problem
+NURSING 202,"Mental Health, Addiction, (Dis)Ability and Enablement"
+NURSING 301,Community Health and Wellbeing
+NURSING 302,Professional Nursing Practice
+NURSING 701,Research Project
+NURSING 732,Leading and Managing Changes in Healthcare
+NURSING 735,Clinical Education Practicum
+NURSING 740,Nurse Practitioner Prescribing Practicum
+NURSING 741,Education for Clinical Practice
+NURSING 742,Biological Science for Practice
+NURSING 743,Nurse Practitioner Advanced Practicum
+NURSING 744,Specialty Nursing Practicum
+NURSING 746,Evidence-based Practice and Implementation
+NURSING 770,Clinical Practice Development
+NURSING 773,Advanced Assessment and Clinical Reasoning
+NURSING 774,Nursing People in Acute Mental Health Crisis
+NURSING 780,Mental Health and Addiction Nursing
+NURSING 782,Research Methods in Nursing and Health
+NURSING 785,Clinical Reasoning in Pharmacotherapeutics
+NURSING 787,Fundamentals of Nursing Care
+NURSING 795A,Dissertation
+NURSPRAC 702A,Critical Care Specialty Nursing
+NURSPRAC 707,Registered Nurse First Surgical Assist
+NURSPRAC 708,Emergency Specialty Nursing
+NURSPRAC 711,Pain Nursing Specialty Nursing
+NURSPRAC 713,Paediatric Intensive Care Nursing
+NURSPRAC 717,Practicum for RN Designated Prescribers
+NURSPRAC 718,Contemporary Mental Health and Addictions Nursing Practice
+NURSPRAC 719,Clinical Practice in Mental Health and Addictions
+NURSPRAC 720,Advanced Mental Health Assessment
+NURSPRAC 721,Integrative Nursing Practice
+NURSPRAC 722,Transition to Professional Nursing Practice
+NURSPRAC 726,Mental Health Nursing Practicum
+NURSPRAC 727,Special Topic: Perioperative Nursing Specialty
+OPTOM 101G,How We See
+OPTOM 216A,Introduction to Optometry
+OPTOM 263A,Essential Optics
+OPTOM 272A,Visual Science 1: Structure and Function of the Visual System
+OPTOM 316A,Optometry
+OPTOM 345A,Principles of Ocular Pharmacology
+OPTOM 353A,Ocular Pathology
+OPTOM 375A,Visual Science 2
+OPTOM 416A,Clinical Optometry
+OPTOM 430A,Contact Lens Practice
+OPTOM 442A,Optometry for Special Populations
+OPTOM 450A,Diseases of the Eye and Visual System: Diagnosis and Management
+OPTOM 510A,Advanced Clinical Optometry 1
+OPTOM 520A,Advanced Clinical Optometry 2
+OPTOM 561A,Optometry in Practice
+OPTOM 757A,Special Study in Optometry
+OPTOM 757B,Special Study in Optometry
+OPTOM 783A,Research Project in Vision Science
+PAEDS 714,Emergency Paediatrics
+PAEDS 719,"Health, Education and Youth Development"
+PHARMACY 199,English Language Competency
+PHARMACY 211,Applied Science for Pharmacy
+PHARMACY 212,Pharmaceutical Science and Practice
+PHARMACY 213,Pharmacy 1
+PHARMACY 311,Pharmacy 2
+PHARMACY 312,Pharmacy 3
+PHARMACY 413A,Research Inquiry in Pharmacy
+PHARMACY 702,Medicine Optimisation 2
+PHARMACY 750,Pharmaceutical Formulation
+PHARMACY 751,Pharmaceutical Techniques
+PHARMACY 764,Medicines Information and Critical Appraisal
+PHARMACY 765,Medicines Management and Pharmaceutical Care
+PHARMACY 766,Applied Pharmacotherapy
+PHARMACY 767,Advanced Pharmacotherapy
+PHARMACY 769,Principles of Prescribing
+PHARMACY 770,Prescribing Practicum
+PHARMCOL 399,Capstone: Integrated Pharmacology
+PHYSIOL 399,Capstone: Physiology
+POPLHLTH 101,Introduction to Health Systems
+POPLHLTH 111,Population Health
+POPLHLTH 202,Research Methods in Health
+POPLHLTH 203,Health Promotion: Philosophy and Practice
+POPLHLTH 204,Health Care Ethics
+POPLHLTH 206,Life Cycle Nutrition
+POPLHLTH 207,Community and Cultural Development
+POPLHLTH 208,Mental Health Development
+POPLHLTH 210,Equity and Inequalities in Health
+POPLHLTH 211,Introduction to Environmental Health
+POPLHLTH 215,Dynamics of Health Systems
+POPLHLTH 216,Quantitative Methods in Health
+POPLHLTH 300,Health Sector Professional Competencies
+POPLHLTH 301,Strengthening Health Systems
+POPLHLTH 302,Health Services Placement
+POPLHLTH 303,Health Informatics
+POPLHLTH 304,Principles of Applied Epidemiology
+POPLHLTH 305,Community Nutrition
+POPLHLTH 306,Health Promotion 2
+POPLHLTH 307,Communities and Addictions
+POPLHLTH 311,Shaping Health Policy
+POPLHLTH 313,Health in Asian Communities
+POPLHLTH 315,Special Topic: Systematic Reviews and Meta-analysis
+POPLHLTH 316,Translating Health Information
+POPLHLTH 700,Community Health Development
+POPLHLTH 701,Research Methods in Health
+POPLHLTH 704,Undertaking Qualitative Health Research
+POPLHLTH 705,Evaluation Research Methods
+POPLHLTH 706,Statistics in Health Science
+POPLHLTH 708,Epidemiology
+POPLHLTH 709,Evidence for Best Practice
+POPLHLTH 711,Systematic Reviews and Meta-analysis
+POPLHLTH 715,Global Public Health
+POPLHLTH 718,Health and Public Policy
+POPLHLTH 720,Cost Effectiveness Evaluation
+POPLHLTH 722,Organisation of Health Systems
+POPLHLTH 724,Quality in Health Care
+POPLHLTH 725,Environmental Health
+POPLHLTH 726,Health Protection
+POPLHLTH 733,Health Promotion Theory and Models
+POPLHLTH 734,Health Promotion Strategies
+POPLHLTH 735,Mental Health Development: Theory and Principles
+POPLHLTH 736,Mental Health Promotion
+POPLHLTH 737,"Alcohol, Tobacco and Other Drug Studies"
+POPLHLTH 739,Pacific Health
+POPLHLTH 746,"Ethics, Culture and Societal Approaches to Death"
+POPLHLTH 752,Case Studies in Global Health
+POPLHLTH 758,Theoretical Concepts of Health
+POPLHLTH 760,Principles of Public Health
+POPLHLTH 762,Advanced Qualitative Health Research
+POPLHLTH 765,Nutrition Interventions in Public Health
+POPLHLTH 767,Health Services Research Methods
+POPLHLTH 769,Interpersonal and Family Violence
+POPLHLTH 774,Addictive Consumptions and Public Health
+POPLHLTH 776,Public Health in Practice
+POPLHLTH 777,Ethics and Societal Approaches to Death
+POPLPRAC 702,Adult Mental Health and CBT Skills for Primary Care
+POPLPRAC 707,Theory and Skills in Counselling Practice
+POPLPRAC 712,Project Planning for Lifestyle Change
+POPLPRAC 720,Psychosocial Issues in Palliative Care
+POPLPRAC 722,Symptom Management in Palliative Care
+POPLPRAC 723,Advanced Symptom Management in Palliative Care
+POPLPRAC 754,"Infant, Child and Adolescent Primary Mental Health"
+POPLPRAC 758,Biology of Ageing
+POPLPRAC 765,Coexisting Problems: Theory and Principles
+POPLPRAC 767,Dementia Care
+POPLPRAC 772,Symptom Management in Palliative Care
+POPLPRAC 773,Challenges in Symptom Management in Palliative Care
+POPLPRAC 774,Psychosocial Issues in Palliative Care
+PSYCHIAT 740,Child and Adolescent Psychopathology
+PSYCHIAT 747,Child and Adolescent Development
+PSYCHIAT 766,Youth Addiction and Co-existing Problems
+PSYCHIAT 768A,"Assessment, Formulation and Treatment Planning in ICAMH"
+PSYCHIAT 769,"CBT with Children, Adolescents and their Families 1"
+PSYCHIAT 770,"CBT with Children, Adolescents and their Families 2"
+AUDIOL 716B,Clinical Practicum I
+AUDIOL 718B,Clinical Practicum II
+CLINED 707,Advanced Studies in Clinical Education
+CLINED 711,E-learning and Clinical Education
+CLINIMAG 303B,Radiographic Clinical Practice II
+CLINIMAG 402B,Radiographic Clinical Practice IV
+DIETETIC 709B,Professional Skills 3
+DIGIHLTH 707,Directed Study
+HLTHMGT 755B,Project in Health Leadership
+HLTHPSYC 122,"Behaviour, Health and Development"
+HLTHPSYC 714,Health Psychology
+HLTHPSYC 715,Research Methods in Health Psychology
+HLTHPSYC 716,Psychoneuroimmunology
+HLTHPSYC 717,"Emotions, Emotion Regulation, and Health"
+HLTHPSYC 719,Health Psychology Assessment
+HLTHPSYC 720,Health Psychology Interventions
+HLTHPSYC 742A,Professional Practice in Health Psychology
+HLTHPSYC 742B,Professional Practice in Health Psychology
+HLTHPSYC 743,Psychopathology and Clinical Interviewing
+HLTHPSYC 744,Research Topic in Health Psychology
+HLTHPSYC 745A,Practicum in Health Psychology
+HLTHPSYC 745B,Practicum in Health Psychology
+HLTHPSYC 746A,Pre-Internship Placement
+HLTHPSYC 746B,Pre-Internship Placement
+HLTHPSYC 758,Technology and Health
+HLTHSCI 706,Special Topic
+HLTHSCI 707,Special Topic
+HLTHSCI 711,Stroke Rehabilitation
+MAORIHTH 701,Foundations ofMaori Health
+MAORIHTH 708,Special Studies
+MAORIHTH 709,Transformational Research forMaori Health
+MAORIHTH 710,KaupapaMaori Theory
+MBCHB 221B,MBChB Part II
+MBCHB 311B,Medical Humanities
+MBCHB 321B,MBCHB Part III
+MBCHB 401B,MBChB Part IV
+MBCHB 501B,MBChB Part V
+MBCHB 551A,MBChB Part VI
+MBCHB 551B,MBChB Part VI
+MEDIMAGE 300,Medical Imaging for Biomedical Science
+MEDIMAGE 713,Special Studies
+MEDIMAGE 740B,Research Project
+MEDSCI 205,The Physiology of Human Organ Systems
+MEDSCI 703,Advanced Biomedical Imaging
+MEDSCI 710,Nutrition Mechanisms
+MEDSCI 712,Critical Evaluation of Nutritional Therapies
+MEDSCI 713,Principles of Cancer Therapy
+MEDSCI 718,Pharmacology of Anaesthetics and Analgesics
+MEDSCI 723,Cancer Pharmacology
+MEDSCI 732,Molecular Aspects of Endocrinology and Metabolism
+MEDSCI 737,Biomedical MRI
+MEDSCI 738,Biological Clocks
+NURSING 745,Principles of Medication Management
+NURSING 748,Primary Health Care Nursing
+NURSING 784,Advanced Emergency Nursing Practicum
+NURSING 795B,Dissertation
+NURSING 898,PhD Thesis in Nursing
+NURSPRAC 702B,Critical Care Specialty Nursing
+NURSPRAC 723,Special Topic: Paediatric Intensive Care
+NURSPRAC 728,Special Topic
+OBSTGYN 705,Special Topic in Obstetrics and Gynaecology
+OBSTGYN 712,Contraception and Pre and Early Pregnancy
+OBSTGYN 713,Pregnancy and Postnatal Care in the Community
+OBSTGYN 715,Medical Gynaecology 1
+OBSTGYN 716,Medical Gynaecology 2
+OBSTGYN 717A,Practical Obstetrics and Gynaecology
+OBSTGYN 717B,Practical Obstetrics and Gynaecology
+OBSTGYN 721,Obstetrics Residential
+OBSTGYN 722,Gynaecology Residential
+OBSTGYN 723,Special Studies
+OBSTGYN 724,Obstetrics Residential
+OBSTGYN 725,Gynaecology Residential
+OPHTHAL 704,Special Topic: Ophthalmic Technology
+OPTOM 216B,Introduction to Optometry
+OPTOM 263B,Essential Optics
+OPTOM 272B,Visual Science 1: Structure and Function of the Visual System
+OPTOM 316B,Optometry
+OPTOM 345B,Principles of Ocular Pharmacology
+OPTOM 353B,Ocular Pathology
+OPTOM 375B,Visual Science 2
+OPTOM 416B,Clinical Optometry
+OPTOM 430B,Contact Lens Practice
+OPTOM 442B,Optometry for Special Populations
+OPTOM 450B,Diseases of the Eye and Visual System: Diagnosis and Management
+OPTOM 510B,Advanced Clinical Optometry 1
+OPTOM 520B,Advanced Clinical Optometry 2
+OPTOM 561B,Optometry in Practice
+OPTOM 783B,Research Project in Vision Science
+PAEDS 705,Neonate and Infant Health
+PAEDS 706A,Paediatric Care (Toddler-Adolescent)
+PAEDS 706B,Paediatric Care (Toddler-Adolescent)
+PAEDS 707A,Clinical Portfolio
+PAEDS 708,Population Youth Health
+PAEDS 712,Youth Health Clinical Skills
+PAEDS 721,Clinical Care of Adolescents and Young Adults with Cancer
+PHARMACY 111G,Drugs and Society
+PHARMACY 413B,Research Inquiry in Pharmacy
+PHARMACY 701,Medicine Optimisation 1
+PHARMACY 752,Pharmaceutical Quality Assurance
+PHARMACY 753,Pharmaceutical Regulatory Affairs
+PHARMACY 754,Pharmaceutical Science Research Proposal
+PHARMACY 760,Literature Review in Pharmaceutical Sciences
+PHARMACY 771,Special Studies
+PHARMACY 773,Special Topic
+POPLHLTH 102,Social Determinants of Health
+POPLHLTH 103G,Epidemics: Black Death to Bioterrorism
+POPLHLTH 213,Special Topic: Positioning Pacific Health
+POPLHLTH 312,Health and Pacific People in NZ
+POPLHLTH 768,Special Studies in Addiction and Mental Health
+POPLHLTH 770,Special Topic
+POPLPRAC 708A,Assessment and Intervention with Addiction
+POPLPRAC 708B,Assessment and Intervention with Addiction
+POPLPRAC 711,Health Promotion in Pacific Community Development
+PSYCHIAT 730A,Early Childhood Mental Health
+PSYCHIAT 730B,Early Childhood Mental Health
+PSYCHIAT 741,Therapy in Child and Adolescent Mental Health 每 Theory
+PSYCHIAT 768B,"Assessment, Formulation and Treatment Planning in ICAMH"
+PSYCHIAT 773A,Youth Forensic Psychiatry
+PSYCHIAT 773B,Youth Forensic Psychiatry
