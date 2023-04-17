@@ -109,6 +109,35 @@
                 android:text="Sign In"
                 app:cornerRadius="10dp"
                 android:onClick="signIn"/>
+
+        </FrameLayout>
+
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="50dp">
+
+            <ProgressBar
+                android:id="@+id/signInGoogleProgressBar"
+                android:layout_width="50dp"
+                android:layout_height="50dp"
+                android:layout_gravity="center_horizontal"
+                android:visibility="invisible"/>
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnGoogleSignIn"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:backgroundTint="#000080"
+                android:fontFamily="@font/comfortaa"
+                android:paddingStart="20dp"
+                android:paddingTop="10dp"
+                android:paddingEnd="20dp"
+                android:paddingBottom="20dp"
+                android:text="Google Sign In"
+                app:cornerRadius="10dp"
+                android:onClick="signIn"/>
+
         </FrameLayout>
 
         <!--forgot pw-->
