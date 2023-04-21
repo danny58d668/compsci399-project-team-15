@@ -87,27 +87,8 @@ public class LogInActivity extends AppCompatActivity {
         startActivity(intent);
     }
     //Philip's Google Integration test -<end
-    public void goToSignUp(View v) {
-        Intent intent = new Intent(this, SignUpActivity.class);
-        startActivity(intent);
+
+
+
     }
 
-    public void forgotPw(View v) {
-        Intent intent = new Intent(this, ResetPasswordActivity.class);
-        startActivity(intent);
-    }
-
-    public void signIn(View v) {
-
-        String email = ((TextInputLayout)findViewById(R.id.etSignInEmail)).getEditText().getText().toString();
-        String pw = ((TextInputLayout)findViewById(R.id.etSignInPassword)).getEditText().getText().toString();
-
-        if (email.equals("dami") && pw.equals("oh")) {
-            Intent i = new Intent(this, MainActivity.class);
-            startActivity(i);
-        } else {
-            Toast.makeText(this, "Invalid username or password!", Toast.LENGTH_LONG).show();
-        }
-    }
-
-}
