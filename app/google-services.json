@@ -14,7 +14,7 @@
       },
       "oauth_client": [
         {
-          "client_id": "441221059637-i18mav7qem5778sqsf7fp95f7sqf8dlt.apps.googleusercontent.com",
+          "client_id": "441221059637-mmcecemhe9380m1p783cek2epjnjip6a.apps.googleusercontent.com",
           "client_type": 1,
           "android_info": {
             "package_name": "com.example.myapplication",
@@ -22,7 +22,7 @@
           }
         },
         {
-          "client_id": "441221059637-4qkgjiq3d4ffuimjmo0geacdu0dbb7ik.apps.googleusercontent.com",
+          "client_id": "441221059637-r3as75e597i09rc20fi7gqjasopp155g.apps.googleusercontent.com",
           "client_type": 3
         }
       ],
