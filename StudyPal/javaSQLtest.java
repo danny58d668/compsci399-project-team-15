@@ -19,7 +19,7 @@ public class SelectRecords {
     }  
    
   
-    public void selectAll(){  
+    /* public void selectAll(){  
         String sql = "SELECT * FROM courses";  
           
         try {  
@@ -35,7 +35,30 @@ public class SelectRecords {
         } catch (SQLException e) {  
             System.out.println(e.getMessage());  
         }  
-    }  
+    }   */
+
+    public List selectAll(){
+        List<String> return_list = new ArrayList<>();
+
+        String sql = "SELECT * FROM courses";  
+        try {  
+            Connection conn = this.connect();  
+            Statement stmt  = conn.createStatement();  
+            ResultSet rs    = stmt.executeQuery(sql);  
+              
+            // loop through the result set  
+            while (rs.next()) {  
+                List<String> sub_list = new ArrayList<>()
+                sub_list.add(rs.getString("course_id"));
+                sub_list.add(rs.getString("course_name"));
+                return_list.add(sub_list);
+            }
+        return sub_list;
+
+    } catch (SQLException e) {  
+        System.out.println(e.getMessage());
+    }
+}
       
      
     /** 
