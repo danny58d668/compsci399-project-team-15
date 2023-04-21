@@ -97,7 +97,7 @@ public class LogInActivity extends AppCompatActivity {
         startActivity(intent);
     }
 
-    public void signIn(View v) {
+    /*public void signIn(View v) {
 
         String email = ((TextInputLayout)findViewById(R.id.etSignInEmail)).getEditText().getText().toString();
         String pw = ((TextInputLayout)findViewById(R.id.etSignInPassword)).getEditText().getText().toString();
@@ -108,6 +108,6 @@ public class LogInActivity extends AppCompatActivity {
         } else {
             Toast.makeText(this, "Invalid username or password!", Toast.LENGTH_LONG).show();
         }
-    }
+    }*/
 
 }
