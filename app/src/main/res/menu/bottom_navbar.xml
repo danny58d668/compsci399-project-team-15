@@ -23,8 +23,8 @@
     <item
         android:id="@+id/mm"
         android:enabled="true"
-        android:icon="@drawable/notification"
-        android:title="dd"
+        android:icon="@drawable/setting"
+        android:title="Setting"
         />
 
 </menu>
