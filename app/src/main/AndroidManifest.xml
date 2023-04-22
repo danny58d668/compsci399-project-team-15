@@ -39,8 +39,14 @@
         <activity
             android:name=".MainActivity"
             android:exported="true"/>
+        <activity
+            android:name=".Personal_info"
+            android:exported="true"/>
 
-        <uses-library android:name="androidx.preference" />
+        <activity android:name=".courseEditActivity"
+            android:exported="true"/>
+
+
 
 
 
