@@ -36,7 +36,9 @@ public class MainActivity extends AppCompatActivity {
         addPostButton.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View v) {
-                // Add post logic here
+                Intent i = new Intent(MainActivity.this, createPostActivity.class);
+                startActivity(i);
+
             }
         });
 

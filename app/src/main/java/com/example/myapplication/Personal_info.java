@@ -36,13 +36,6 @@ public class Personal_info extends AppCompatActivity {
         });
     }
 
-    // button not working properly
-    /*
-    public void second_page(View view) {
-        Intent intent = new Intent(this, courseEditActivity.class);
-        startActivity(intent);
-    }
-    */
     private void showDatePickerDialog() {
         Calendar calendar = Calendar.getInstance();
         int year = calendar.get(Calendar.YEAR);
@@ -59,6 +52,8 @@ public class Personal_info extends AppCompatActivity {
                 },
                 year, month, day);
         datePickerDialog.show();
+        Log.d("DATE", "Year: " + year + ", Month: " + month + ", Day: " + day);
+
     }
 
 
