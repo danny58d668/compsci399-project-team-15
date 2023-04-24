@@ -9,22 +9,9 @@
         />
 
     <item
-        android:id="@+id/menuCalendar"
-        android:enabled="true"
-        android:icon="@drawable/calendar"
-        android:title="Calendar"/>
-
-    <item
         android:id="@+id/menuInbox"
         android:enabled="true"
         android:icon="@drawable/notification"
         android:title="Inbox"/>
-
-    <item
-        android:id="@+id/mm"
-        android:enabled="true"
-        android:icon="@drawable/notification"
-        android:title="dd"
-        />
 
 </menu>
