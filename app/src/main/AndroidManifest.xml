@@ -23,19 +23,20 @@
         </activity>
         <activity
             android:name=".testActivity"
-            android:exported="false" />
+            android:exported="true" />
         <activity
             android:name=".Account"
-            android:exported="false" />
+            android:exported="true" />
         <activity
             android:name=".ResetPasswordActivity"
-            android:exported="false" />
+            android:exported="true" />
         <activity
             android:name=".LogInActivity"
             android:exported="false" />
         <activity
             android:name=".SignUpActivity"
             android:exported="false" />
+
         <activity
             android:name=".MainActivity"
             android:exported="true"/>
@@ -46,6 +47,8 @@
         <activity android:name=".courseEditActivity"
             android:exported="true"/>
         <activity android:name=".createPostActivity"
+            android:exported="true"/>
+        <activity android:name=".dashboardActivity"
             android:exported="true"/>
 
 

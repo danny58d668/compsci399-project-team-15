@@ -4,11 +4,13 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent">
 
-    <Button
-        android:id="@+id/button"
+    <TextView
+        android:id="@+id/textView2"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="Button"
-        tools:layout_editor_absoluteX="158dp"
-        tools:layout_editor_absoluteY="370dp" />
+        android:text="Place holder for setting page"
+        tools:layout_editor_absoluteX="122dp"
+        tools:layout_editor_absoluteY="227dp" />
+
+
 </androidx.constraintlayout.widget.ConstraintLayout>
