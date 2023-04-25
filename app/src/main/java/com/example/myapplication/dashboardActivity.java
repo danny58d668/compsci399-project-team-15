@@ -4,7 +4,6 @@ import androidx.appcompat.app.AppCompatActivity;
 
 import android.content.Intent;
 import android.os.Bundle;
-import android.view.ContextMenu;
 import android.view.Menu;
 import android.view.MenuInflater;
 import android.view.MenuItem;
@@ -69,7 +68,7 @@ public class dashboardActivity extends AppCompatActivity {
         switch(item.getItemId()) {
             case R.id.nav_account:
                 Toast.makeText(this, "account", Toast.LENGTH_SHORT).show();
-                Intent i = new Intent(this, Account.class);
+                Intent i = new Intent(this, MyAccountActivity.class);
                 startActivity(i);
                 return true;
 

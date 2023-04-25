@@ -9,19 +9,19 @@
         />
 
     <item
-        android:id="@+id/menuCalendar"
+        android:id="@+id/menuSearch"
         android:enabled="true"
-        android:icon="@drawable/calendar"
-        android:title="Calendar"/>
+        android:icon="@drawable/search"
+        android:title="Search"/>
 
     <item
-        android:id="@+id/menuInbox"
+        android:id="@+id/menuMyAccount"
         android:enabled="true"
-        android:icon="@drawable/notification"
-        android:title="Inbox"/>
+        android:icon="@drawable/account"
+        android:title="My Account"/>
 
     <item
-        android:id="@+id/mm"
+        android:id="@+id/menuSettings"
         android:enabled="true"
         android:icon="@drawable/setting"
         android:title="Setting"
