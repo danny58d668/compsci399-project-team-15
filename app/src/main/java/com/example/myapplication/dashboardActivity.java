@@ -24,7 +24,7 @@ public class dashboardActivity extends AppCompatActivity {
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
-        setContentView(R.layout.activity_main);
+        setContentView(R.layout.activity_dashboard);
 
         // post/course dashboard
         addPostButton = findViewById(R.id.add_post_button);
@@ -37,13 +37,6 @@ public class dashboardActivity extends AppCompatActivity {
                 Intent i = new Intent(dashboardActivity.this, createPostActivity.class);
                 startActivity(i);
 
-            }
-        });
-
-        removePostButton.setOnClickListener(new View.OnClickListener() {
-            @Override
-            public void onClick(View v) {
-                // Remove post logic here
             }
         });
 
