@@ -26,9 +26,6 @@
             android:name=".testActivity"
             android:exported="false" />
         <activity
-            android:name=".Account"
-            android:exported="false" />
-        <activity
             android:name=".LogInActivity"
             android:exported="false" />
         <activity
