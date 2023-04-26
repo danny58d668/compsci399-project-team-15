@@ -39,7 +39,9 @@
             android:exported="true"/>
         <activity android:name=".dashboardActivity"
             android:exported="true"/>
-
+        
+        <activity android:name=".settingActivity"
+            android:exported="true"/>
     </application>
 
 </manifest>

@@ -5,7 +5,7 @@
         android:id="@+id/menuHome"
         android:enabled="true"
         android:icon="@drawable/home"
-        android:title="Home"
+        android:title="Home(CP)"
         />
 
     <item
@@ -15,12 +15,6 @@
         android:title="Search"/>
 
     <item
-        android:id="@+id/menuMyAccount"
-        android:enabled="true"
-        android:icon="@drawable/account"
-        android:title="My Account"/>
-
-    <item
         android:id="@+id/menuSettings"
         android:enabled="true"
         android:icon="@drawable/setting"
@@ -28,3 +22,11 @@
         />
 
 </menu>
+
+    <!--
+    <item
+        android:id="@+id/menuMyAccount"
+        android:enabled="true"
+        android:icon="@drawable/account"
+        android:title="My Account"/>
+    -->
