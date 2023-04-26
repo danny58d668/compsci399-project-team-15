@@ -29,13 +29,7 @@
             android:name=".Account"
             android:exported="false" />
         <activity
-            android:name=".ResetPasswordActivity"
-            android:exported="false" />
-        <activity
             android:name=".LogInActivity"
-            android:exported="false" />
-        <activity
-            android:name=".SignUpActivity"
             android:exported="false" />
         <activity
             android:name=".MainActivity"
