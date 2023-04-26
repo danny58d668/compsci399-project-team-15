@@ -1,9 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
-    android:layout_height="match_parent">
+    android:layout_height="match_parent"
+    android:id="@+id/personal_info"
+    tools:context=".Personal_info">
 
     <LinearLayout
         android:layout_width="match_parent"
@@ -29,18 +32,13 @@
             android:layout_height="wrap_content">
 
             <EditText
-                android:id="@+id/first_name"
-                android:layout_width="150dp"
+                android:id="@+id/location_edit"
+                android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:hint="First name"
-                android:padding="8dp" />
+                android:hint="User name"
+                android:inputType="text" />
 
-            <EditText
-                android:id="@+id/last_name"
-                android:layout_width="150dp"
-                android:layout_height="wrap_content"
-                android:hint="Last name"
-                android:padding="8dp" />
+
         </LinearLayout>
 
         <RelativeLayout
@@ -59,15 +57,13 @@
 
         </RelativeLayout>
 
-        <EditText
-            android:id="@+id/birthday_input"
-            android:layout_width="match_parent"
+        <Button
+            android:id="@+id/datePickerButton"
+            android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:hint="Select your birthday"
-            android:inputType="none"
-            android:focusable="false"
-            android:clickable="true"
-            />
+            android:text="Select Date"
+            android:onClick="showDatePickerDialog" />
+
 
 
         <LinearLayout
@@ -77,17 +73,19 @@
 
             <!-- Add button-->
             <!-- List of items-->
+
             <TextView
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="perfered study location:"
+                android:text="preferred study location:"
                 android:textSize="25sp" />
 
             <Button
                 android:id="@+id/button2"
                 android:layout_width="25dp"
                 android:layout_height="25dp"
-                android:background="@drawable/add_button" /><!--somehow this + sign not showing-->
+                android:background="@drawable/add_button"
+                android:backgroundTint="@android:color/transparent" /><!--somehow this + sign not showing-->
 
             <LinearLayout
                 android:id="@+id/course_taking"
@@ -101,12 +99,14 @@
     </LinearLayout>
 
     <Button
-        android:id="@+id/save_button"
+        android:id="@+id/next_page"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
+        android:layout_marginEnd="23dp"
         android:layout_marginBottom="33dp"
         android:text="Next"
         app:layout_constraintBottom_toBottomOf="parent"
-        tools:layout_editor_absoluteX="300dp" />
+        app:layout_constraintEnd_toEndOf="parent"
+        android:onClick="second_page"/>
 
 </androidx.constraintlayout.widget.ConstraintLayout>

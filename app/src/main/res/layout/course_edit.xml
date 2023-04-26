@@ -3,7 +3,9 @@
     xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
-    android:layout_height="match_parent">
+    android:layout_height="match_parent"
+    android:id="@+id/course_edit"
+    tools:context=".courseEditActivity">
 
     <LinearLayout
         android:layout_width="match_parent"
@@ -124,11 +126,24 @@
 
     </LinearLayout>
 
-    <Button
-        android:id="@+id/save_button"
+    <LinearLayout
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="Save"
-        tools:layout_editor_absoluteX="301dp"
-        tools:layout_editor_absoluteY="667dp" />
+        android:layout_marginEnd="30dp"
+        android:layout_marginBottom="26dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        tools:ignore="MissingConstraints">
+
+        <Button
+            android:id="@+id/save_button"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Save"
+            tools:layout_editor_absoluteX="293dp"
+            tools:layout_editor_absoluteY="657dp"
+            android:onClick="goToDashboard"/>
+    </LinearLayout>
+
+
 </androidx.constraintlayout.widget.ConstraintLayout>
