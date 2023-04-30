@@ -7,7 +7,7 @@
     tools:context=".IntroPage">
 
     <ImageView
-        android:id="@+id/imageView2"
+        android:id="@+id/logoimg"
         android:layout_width="272dp"
         android:layout_height="349dp"
         app:layout_constraintBottom_toBottomOf="parent"
@@ -20,7 +20,7 @@
         app:srcCompat="@drawable/logo" />
 
     <TextView
-        android:id="@+id/textView"
+        android:id="@+id/bottomtext"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:text="Created by team-15 for Capstone399 project"
