@@ -6,8 +6,7 @@
     tools:context=".LogInActivity"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:orientation="vertical"
-    >
+    android:orientation="vertical">
 
     <LinearLayout
         xmlns:android="http://schemas.android.com/apk/res/android"
@@ -18,11 +17,11 @@
         android:gravity="bottom">
 
         <com.google.android.material.bottomnavigation.BottomNavigationView
+            android:id="@+id/mainBottomNavbar"
             app:labelVisibilityMode="labeled"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             app:menu="@menu/bottom_navbar"/>
-
 
     </LinearLayout>
 

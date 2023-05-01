@@ -2,7 +2,9 @@ package com.example.myapplication;
 
 import androidx.appcompat.app.AppCompatActivity;
 
+import android.content.Intent;
 import android.os.Bundle;
+import android.view.View;
 import android.widget.TextView;
 
 import com.google.android.gms.auth.api.signin.GoogleSignIn;
@@ -39,4 +41,15 @@ public class MyAccountActivity extends AppCompatActivity {
             email.setText(personEmail);
         }
     }
+
+    public void goToDashboard(View v) {
+        Intent i = new Intent(this, MainActivity.class);
+        startActivity(i);
+    }
+
+    public void goToLogIn(View v) {
+        Intent i = new Intent(this, LogInActivity.class);
+        startActivity(i);
+    }
+
 }

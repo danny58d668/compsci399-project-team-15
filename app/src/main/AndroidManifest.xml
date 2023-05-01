@@ -39,6 +39,8 @@
             android:exported="true"/>
         <activity android:name=".dashboardActivity"
             android:exported="true"/>
+        <activity android:name=".MyAccountActivity"
+            android:exported="true"/>
 
     </application>
 

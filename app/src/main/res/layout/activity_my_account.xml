@@ -263,11 +263,11 @@
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:fontFamily="@font/comfortaabold"
-                android:text="LOGOUT" />
+                android:text="LOGOUT"
+                android:onClick="goToLogIn"/>
 
         </LinearLayout>
 
     </LinearLayout>
-
 
 </ScrollView>
