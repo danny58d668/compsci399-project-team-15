@@ -9,17 +9,21 @@ import com.google.android.gms.auth.api.signin.GoogleSignIn;
 import com.google.android.gms.auth.api.signin.GoogleSignInAccount;
 import com.google.android.gms.auth.api.signin.GoogleSignInClient;
 import com.google.android.gms.auth.api.signin.GoogleSignInOptions;
+import com.google.android.material.textfield.TextInputEditText;
 
 public class MyAccountActivity extends AppCompatActivity {
     GoogleSignInOptions gso;
     GoogleSignInClient gsc;
     TextView name, email;
+    TextInputEditText name2;
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_my_account);
+        getSupportActionBar().hide();
 
         name = findViewById(R.id.accountName);
+        name2 = findViewById(R.id.accountName2);
         email = findViewById(R.id.accountEmail);
 
         gso = new GoogleSignInOptions.Builder(GoogleSignInOptions.DEFAULT_SIGN_IN).requestEmail().build();
@@ -31,6 +35,7 @@ public class MyAccountActivity extends AppCompatActivity {
             String personName = acct.getDisplayName();
             String personEmail = acct.getEmail();
             name.setText(personName);
+            name2.setText(personName);
             email.setText(personEmail);
         }
     }
