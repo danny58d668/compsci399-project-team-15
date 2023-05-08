@@ -48,8 +48,7 @@
             android:exported="true"/>
         <activity android:name=".createPostActivity"
             android:exported="true"/>
-        <activity android:name=".settingActivity"
-            android:exported="true"/>
+
     </application>
 
 </manifest>

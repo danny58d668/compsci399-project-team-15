@@ -2,36 +2,25 @@
 <menu xmlns:android="http://schemas.android.com/apk/res/android">
 
     <item
-        android:id="@+id/menuHome"
-
+        android:id="@+id/navigation_home"
         android:icon="@drawable/home"
         android:title="Home"
         />
 
     <item
-        android:id="@+id/menuSearch"
-
+        android:id="@+id/navigation_search"
         android:icon="@drawable/search"
         android:title="Search"/>
 
     <item
-        android:id="@+id/menuDashboard"
-
+        android:id="@+id/navigation_dashboard"
         android:icon="@drawable/dashboard"
         android:title="Dashboard"/>
     <item
-        android:id="@+id/menuSettings"
-
+        android:id="@+id/navigation_setting"
         android:icon="@drawable/setting"
         android:title="Setting"
         />
 <!-- android:enabled="true" -->
 </menu>
 
-    <!--
-    <item
-        android:id="@+id/menuMyAccount"
-        android:enabled="true"
-        android:icon="@drawable/account"
-        android:title="My Account"/>
-    -->
