@@ -28,4 +28,13 @@
         tools:layout_editor_absoluteX="138dp"
         tools:layout_editor_absoluteY="139dp"
         tools:ignore="MissingConstraints" />
+
+    <Button
+        android:id="@+id/test_DB_Course"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="test_DB_Course"
+        tools:layout_editor_absoluteX="97dp"
+        tools:layout_editor_absoluteY="244dp"
+        tools:ignore="MissingConstraints" />
 </androidx.constraintlayout.widget.ConstraintLayout>

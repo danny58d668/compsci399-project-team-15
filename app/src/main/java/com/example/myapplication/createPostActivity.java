@@ -13,7 +13,7 @@ import android.widget.Toast;
 import androidx.appcompat.app.AppCompatActivity;
 import androidx.fragment.app.Fragment;
 import androidx.fragment.app.FragmentTransaction;
-import androidx.navigation.NavController;
+import com.example.myapplication.database.App;
 
 import com.example.myapplication.dashboard.DashboardFragment;
 
@@ -40,6 +40,8 @@ public class createPostActivity extends AppCompatActivity {
                 if (gender.getCheckedRadioButtonId() == -1) {
                     Toast.makeText(getApplicationContext(), "Please select gender", Toast.LENGTH_SHORT).show();
                 } else {
+
+
 
                     //Return to dashboard
                     Fragment fragment = new DashboardFragment();
@@ -79,6 +81,7 @@ public class createPostActivity extends AppCompatActivity {
                     EditText location = findViewById(R.id.location_edit);
                     String location_str = location.getText().toString();
                     Log.d("Location", location_str);
+                    System.out.println(location_str);
 
                     //Description
                     EditText description = findViewById(R.id.description_edit);
