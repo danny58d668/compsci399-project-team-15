@@ -1,6 +1,5 @@
 package com.example.myapplication;
 
-import android.content.Intent;
 import android.os.Bundle;
 import android.util.Log;
 import android.view.View;
@@ -19,7 +18,7 @@ import androidx.navigation.NavController;
 import com.example.myapplication.dashboard.DashboardFragment;
 
 public class createPostActivity extends AppCompatActivity {
-    private NavController navController;
+
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_create_post);
@@ -42,15 +41,14 @@ public class createPostActivity extends AppCompatActivity {
                     Toast.makeText(getApplicationContext(), "Please select gender", Toast.LENGTH_SHORT).show();
                 } else {
 
-                    //Intent i = new Intent(createPostActivity.this, DashboardFragment.class);
-                    //startActivity(i);
-
-                                        //gpt method
+                    //Return to dashboard
                     Fragment fragment = new DashboardFragment();
                     FragmentTransaction transaction = getSupportFragmentManager().beginTransaction();
                     transaction.replace(R.id.createPost_activity, fragment);
                     transaction.addToBackStack(null);
                     transaction.commit();
+                    Toast.makeText(getApplicationContext(), "Post Created", Toast.LENGTH_LONG).show();
+
 
                     //collect data from create post
                     //course number
@@ -86,11 +84,11 @@ public class createPostActivity extends AppCompatActivity {
                     EditText description = findViewById(R.id.description_edit);
                     String description_str = description.getText().toString();
                     Log.d("Description", description_str);
+
+                    finish();
                 }
             }
         });
-
-    finish();
     }
 
 
