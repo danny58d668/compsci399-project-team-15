@@ -83,7 +83,7 @@ public class LogInActivity extends AppCompatActivity {
     //navigation after login
     public void navigateToHomePage(){
         Log.d("LogInActivity", "Navigating to testActivity");
-        Intent intent = new Intent(LogInActivity.this, testActivity.class);
+        Intent intent = new Intent(LogInActivity.this, MainActivity.class);
         startActivity(intent);
     }
     //Philip's Google Integration test -<end

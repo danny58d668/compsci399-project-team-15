@@ -1,4 +1,5 @@
 package com.example.myapplication.search;
+import android.content.Context;
 import android.content.Intent;
 import android.os.Bundle;
 import android.view.LayoutInflater;
@@ -16,7 +17,7 @@ import com.example.myapplication.R;
 import com.example.myapplication.createPostActivity;
 import com.example.myapplication.databinding.FragmentSearchBinding;
 import com.example.myapplication.search.SearchViewModel;
-import com.example.myapplication.database.App;
+import com.example.myapplication.App;
 public class SearchFragment extends Fragment {
 
     private FragmentSearchBinding binding;
@@ -33,8 +34,9 @@ public class SearchFragment extends Fragment {
             public void onClick(View view) {
                 System.out.println("SOMETHING");
 
-                App course = new App();
-                course.selectAll();
+                Context context = getContext();
+                App course = new App(context);
+                course.selectAll(context);
             }
         });
 

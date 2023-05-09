@@ -1,5 +1,5 @@
 package com.example.myapplication.dashboard;
-
+import android.content.Context;
 import android.os.Bundle;
 import android.view.LayoutInflater;
 import android.view.View;
@@ -9,7 +9,7 @@ import androidx.fragment.app.Fragment;
 import androidx.lifecycle.ViewModelProvider;
 import com.example.myapplication.R;
 import com.example.myapplication.createPostActivity;
-import com.example.myapplication.database.App;
+import com.example.myapplication.App;
 import com.example.myapplication.databinding.FragmentDashboardBinding;
 import android.content.Intent;
 import android.widget.ArrayAdapter;
@@ -17,7 +17,7 @@ import android.widget.Button;
 import android.widget.ListView;
 import java.util.ArrayList;
 import java.util.List;
-import com.example.myapplication.database.App.*;
+import com.example.myapplication.App.*;
 public class DashboardFragment extends Fragment {
 
     private FragmentDashboardBinding binding;
@@ -45,14 +45,15 @@ public class DashboardFragment extends Fragment {
         posts.add("Post 1");
         posts.add("Post 2");
         posts.add("Post 3");
-        App course = new App();
+        Context context = getContext();
+        App course = new App(context);
         ArrayAdapter<String> adapter = new ArrayAdapter<String>(getContext(), android.R.layout.simple_list_item_1, posts);
         listView.setAdapter(adapter);
 
 
         // Test selectAll()
         System.out.println("selectAll Test");
-        ArrayList<ArrayList<String>> selectAll_result = course.selectAll();
+        ArrayList<ArrayList<String>> selectAll_result = course.selectAll(context);
         System.out.println(selectAll_result);
 
 

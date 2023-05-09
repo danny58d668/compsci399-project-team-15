@@ -13,7 +13,7 @@ import android.widget.Toast;
 import androidx.appcompat.app.AppCompatActivity;
 import androidx.fragment.app.Fragment;
 import androidx.fragment.app.FragmentTransaction;
-import com.example.myapplication.database.App;
+import com.example.myapplication.App;
 
 import com.example.myapplication.dashboard.DashboardFragment;
 
