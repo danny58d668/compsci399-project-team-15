@@ -66,4 +66,70 @@ public class App {
         System.out.println(return_list);
         return return_list;
     }
+    public ArrayList<ArrayList<String>> selectLike(String input, Context context) {
+        // Function to select courses based off of user input, takes a single string as
+        // input and returns nested list
+        ArrayList<ArrayList<String>> return_list = new ArrayList<>();
+        String sql = String.format("SELECT * FROM courses WHERE courses.course_id LIKE '%%%s%%'", input); 
+        System.out.print(sql);
+        try {
+            Connection conn = this.connect(context);
+            Statement stmt = conn.createStatement();
+            ResultSet rs = stmt.executeQuery(sql);
+            // loop through the result set
+            while (rs.next()) {
+                ArrayList<String> sub_list = new ArrayList<>();
+                sub_list.add(rs.getString("course_id"));
+                sub_list.add(rs.getString("course_name"));
+                return_list.add(sub_list);
+            }
+            conn.close();
+        } catch (SQLException e) {
+            System.out.println(e.getMessage());
+        }
+        return return_list;
+    }
+
+    public boolean findUser(String input, Context context) {
+        // Function to find whether a user has been created or not, takes user email as
+        // input and returns True or False Bool
+        String sql = String.format("SELECT EXISTS(SELECT 1 FROM users WHERE user_email='%s')", input);
+        // System.out.print(sql);
+        try {
+            Connection conn = this.connect(context);
+            Statement stmt = conn.createStatement();
+            ResultSet rs = stmt.executeQuery(sql);
+            Boolean boolReturn = rs.getBoolean(1);
+            conn.close();
+            return (boolReturn);
+        } catch (SQLException e) {
+            System.out.println(e.getMessage());
+            return false;
+        }
+
+    }
+
+    public Boolean addUser(String username, String email, Context context) {
+        // Function to add user to the db
+        String sql = String.format("INSERT INTO users VALUES ('%s', '%s')", username, email);
+        System.out.print(sql);
+        try {
+            if (findUser(email) == false) {
+                Connection conn = this.connect(context);
+                conn.setAutoCommit(false);
+                Statement stmt = conn.createStatement();
+                stmt.execute(sql);
+                conn.commit();
+                conn.close();
+                return true;
+            }
+            else{
+                return false;
+            }
+        } catch (SQLException e) {
+            System.out.println(e.getMessage());
+            return false;
+        }
+
+    }
 }
