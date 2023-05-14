@@ -150,7 +150,7 @@ public class App {
                 sub_list.add(rs.getString("subject"));
                 sub_list.add(rs.getString("description"));
                 return_list.add(sub_list);
-                System.out.println(rs.getString("post_id"));
+                //System.out.println(rs.getString("post_id"));
             }
             conn.close();
 
