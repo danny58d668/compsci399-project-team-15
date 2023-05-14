@@ -1,5 +1,6 @@
 package com.example.myapplication;
 import android.Manifest;
+import android.content.ContentValues;
 import android.content.Context;
 
 import java.io.File;
@@ -20,6 +21,8 @@ public class App {
     public App(Context context){
         this.context = context;
     }
+    //reupload libsqlitejdbc.so every time restart this app!!
+    //data/app/com.example.myapplication-2/lib/x86(or x86_64)/libsqlitejdbc.so
     private Connection connect(Context context) throws SQLException {
         File dbFile = context.getDatabasePath("StudyPalDB.db");
         String path = dbFile.getAbsolutePath();
@@ -54,16 +57,15 @@ public class App {
                 sub_list.add(rs.getString("course_id"));
                 sub_list.add(rs.getString("course_name"));
                 return_list.add(sub_list);
-                System.out.println("Sub list--");
-                System.out.println(rs.getString("course_id"));
+                //System.out.println(rs.getString("course_id"));
             }
             conn.close();
 
         } catch (SQLException e) {
             System.out.println(e.getMessage());
         }
-        System.out.println("app print list");
-        System.out.println(return_list);
+       // System.out.println("app print list");
+       // System.out.println(return_list);
         return return_list;
     }
     public ArrayList<ArrayList<String>> selectLike(String input, Context context) {
@@ -114,7 +116,7 @@ public class App {
         String sql = String.format("INSERT INTO users VALUES ('%s', '%s')", username, email);
         System.out.print(sql);
         try {
-            if (findUser(email) == false) {
+            if (findUser(email,context) == false) {
                 Connection conn = this.connect(context);
                 conn.setAutoCommit(false);
                 Statement stmt = conn.createStatement();
@@ -132,4 +134,47 @@ public class App {
         }
 
     }
+
+    public ArrayList<ArrayList<String>> get_post(Context context){
+        ArrayList<ArrayList<String>> return_list = new ArrayList<>();
+        String sql = "SELECT * FROM posts";
+        try {
+            Connection conn = this.connect(context);
+            Statement stmt = conn.createStatement();
+            ResultSet rs = stmt.executeQuery(sql);
+            // loop through the result set
+            while (rs.next()) {
+                ArrayList<String> sub_list = new ArrayList<>();
+                sub_list.add(rs.getString("post_id"));
+                sub_list.add(rs.getString("user_id"));
+                sub_list.add(rs.getString("subject"));
+                sub_list.add(rs.getString("description"));
+                return_list.add(sub_list);
+                System.out.println(rs.getString("post_id"));
+            }
+            conn.close();
+
+        } catch (SQLException e) {
+            System.out.println(e.getMessage());
+        }
+        return return_list;
+    }
+    public void create_post(Context context, String user_id, String subject, String description, String location, String time, String gender) {
+
+        String sql = String.format("INSERT INTO posts(user_id, subject, description, location, time, gender) VALUES ('%s', '%s', '%s', '%s', '%s', '%s')", user_id, subject, description, location, time, gender);
+        try {
+
+            Connection conn = this.connect(context);
+            Statement stmt = conn.createStatement();
+            stmt.execute(sql);
+            conn.commit();
+            conn.close();
+
+            }
+        catch (SQLException e) {
+            System.out.println(e.getMessage());
+        }
+
+    }
+
 }

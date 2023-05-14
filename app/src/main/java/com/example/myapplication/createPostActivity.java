@@ -1,5 +1,6 @@
 package com.example.myapplication;
 
+import android.content.Context;
 import android.os.Bundle;
 import android.util.Log;
 import android.view.View;
@@ -17,6 +18,8 @@ import com.example.myapplication.App;
 
 import com.example.myapplication.dashboard.DashboardFragment;
 
+import java.util.ArrayList;
+
 public class createPostActivity extends AppCompatActivity {
 
     protected void onCreate(Bundle savedInstanceState) {
@@ -25,22 +28,20 @@ public class createPostActivity extends AppCompatActivity {
 
     }
     public void create_post(View v) {
-
-
-
         //Gender
         RadioGroup gender = findViewById(R.id.gender_group);
 
-
+        EditText course = findViewById(R.id.course_number_edit_text);
+        String course_number = course.getText().toString();
         //Jump back to dashboard
         Button submitButton = findViewById(R.id.post_button);
         submitButton.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View view) {
+                //check if user input all fields
                 if (gender.getCheckedRadioButtonId() == -1) {
                     Toast.makeText(getApplicationContext(), "Please select gender", Toast.LENGTH_SHORT).show();
                 } else {
-
 
 
                     //Return to dashboard
@@ -54,8 +55,6 @@ public class createPostActivity extends AppCompatActivity {
 
                     //collect data from create post
                     //course number
-                    EditText course = findViewById(R.id.course_number_edit_text);
-                    String course_number = course.getText().toString();
                     Log.d("Course number", course_number);
                     //Weekday
                     Spinner weekday = findViewById(R.id.day_of_week_spinner);
@@ -71,6 +70,13 @@ public class createPostActivity extends AppCompatActivity {
                             Log.d("Nothing  ", "onNothingSelected");
                         }
                     });
+                    /*
+                    Context context = getContext();
+                    App post = new App(context);
+                    ArrayList<ArrayList<String>> selectAll_result = course.post(context);
+
+                     */
+                    //create_post
                     //Log gender
                     int selectedId = gender.getCheckedRadioButtonId();
                     RadioButton selectedRadioButton = findViewById(selectedId);
@@ -81,7 +87,7 @@ public class createPostActivity extends AppCompatActivity {
                     EditText location = findViewById(R.id.location_edit);
                     String location_str = location.getText().toString();
                     Log.d("Location", location_str);
-                    System.out.println(location_str);
+
 
                     //Description
                     EditText description = findViewById(R.id.description_edit);
