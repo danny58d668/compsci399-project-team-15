@@ -58,11 +58,12 @@ public class createPostActivity extends AppCompatActivity {
                     Log.d("Course number", course_number);
                     //Weekday
                     Spinner weekday = findViewById(R.id.day_of_week_spinner);
+                    final String[] weekday_str = new String[1];
                     weekday.setOnItemSelectedListener(new AdapterView.OnItemSelectedListener() {
                         @Override
                         public void onItemSelected(AdapterView<?> parent, View view, int position, long id) {
-                            String selectedItem = parent.getItemAtPosition(position).toString();
-                            Log.d("weekday:", selectedItem);
+                            weekday_str[0] = parent.getItemAtPosition(position).toString();
+                            Log.d("weekday:", weekday_str[0]);
                         }
                         @Override
                         public void onNothingSelected(AdapterView<?> parent) {
@@ -70,12 +71,7 @@ public class createPostActivity extends AppCompatActivity {
                             Log.d("Nothing  ", "onNothingSelected");
                         }
                     });
-                    /*
-                    Context context = getContext();
-                    App post = new App(context);
-                    ArrayList<ArrayList<String>> selectAll_result = course.post(context);
 
-                     */
                     //create_post
                     //Log gender
                     int selectedId = gender.getCheckedRadioButtonId();
@@ -93,6 +89,10 @@ public class createPostActivity extends AppCompatActivity {
                     EditText description = findViewById(R.id.description_edit);
                     String description_str = description.getText().toString();
                     Log.d("Description", description_str);
+
+                    Context context = getBaseContext();
+                    App post = new App(context);
+                    post.create_post(context, "USERID", course_number, description_str, location_str,weekday_str[0], gender_text);
 
                     finish();
                 }
