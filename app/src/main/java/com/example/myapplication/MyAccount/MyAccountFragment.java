@@ -28,6 +28,7 @@ public class MyAccountFragment extends Fragment {
     TextView name, email;
     TextInputEditText name2;
     TextInputEditText gender;
+    TextInputEditText DOB;
     private FragmentMyAccountBinding binding;
 
     public View onCreateView(@NonNull LayoutInflater inflater,
@@ -38,6 +39,7 @@ public class MyAccountFragment extends Fragment {
         name2 = view.findViewById(R.id.accountName2);
         email = view.findViewById(R.id.accountEmail);
         gender = view.findViewById(R.id.accountGender);
+        DOB = view.findViewById(R.id.accountDOB);
 
         gso = new GoogleSignInOptions.Builder(GoogleSignInOptions.DEFAULT_SIGN_IN).requestEmail().build();
         gsc = GoogleSignIn.getClient(requireContext(), gso);
@@ -47,15 +49,11 @@ public class MyAccountFragment extends Fragment {
 
         Context context = getContext();
         App app = new App(context);
-        ArrayList<String> userDetails = app.get_user_details("doh912", context);
-        ArrayList<ArrayList<String>> selectAll_result = app.get_post(context);
-        ArrayList<ArrayList<String>> dd = app.get_user_post_data(user_id, context);
-
-        Log.d("results", selectAll_result.toString());
+        ArrayList<String> userDetails = app.get_user_details(user_id, context);
+        ArrayList<ArrayList<String>> dd = app.get_user_post_data("doh912", context);
 
         Log.d("userDetails", userDetails.toString());
         Log.d("dd", dd.toString());
-//        String gender = userDetails.get(0);
 
         if (acct != null) {
             String personName = acct.getDisplayName();
@@ -63,7 +61,8 @@ public class MyAccountFragment extends Fragment {
             name.setText(personName);
             name2.setText(personName);
             email.setText(personEmail);
-//            gender.setText(userDetails.get(0));
+            gender.setText(userDetails.get(0));
+            DOB.setText(userDetails.get(1));
         }
 
         return view;
