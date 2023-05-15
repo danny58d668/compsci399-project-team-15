@@ -40,7 +40,7 @@ public class MyAccountFragment extends Fragment {
         gender = view.findViewById(R.id.accountGender);
 
         gso = new GoogleSignInOptions.Builder(GoogleSignInOptions.DEFAULT_SIGN_IN).requestEmail().build();
-        gsc = GoogleSignIn.getClient(requireContext(),gso);
+        gsc = GoogleSignIn.getClient(requireContext(), gso);
         GoogleSignInAccount acct = GoogleSignIn.getLastSignedInAccount(requireContext());
         String email2 = acct.getEmail().toString();
         String user_id = email2.substring(0, email2.indexOf("@"));
@@ -49,9 +49,12 @@ public class MyAccountFragment extends Fragment {
         App app = new App(context);
         ArrayList<String> userDetails = app.get_user_details(user_id, context);
         ArrayList<ArrayList<String>> selectAll_result = app.get_post(context);
+        ArrayList<ArrayList<String>> dd = app.get_user_post_data(user_id, context);
+
         Log.d("results", selectAll_result.toString());
 
         Log.d("userDetails", userDetails.toString());
+        Log.d("dd", dd.toString());
 //        String gender = userDetails.get(0);
 
         if (acct != null) {
