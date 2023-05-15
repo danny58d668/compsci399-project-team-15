@@ -23,8 +23,6 @@ public class SettingFragment extends Fragment {
 
     public View onCreateView(@NonNull LayoutInflater inflater,
                              ViewGroup container, Bundle savedInstanceState) {
-        SettingViewModel homeViewModel =
-                new ViewModelProvider(this).get(SettingViewModel.class);
 
         binding = FragmentSettingBinding.inflate(inflater, container, false);
 
@@ -33,8 +31,8 @@ public class SettingFragment extends Fragment {
         my_account.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View view) {
-                Intent i = new Intent(getActivity(), MyAccountActivity.class);
-                startActivity(i);
+               // Intent i = new Intent(getActivity(), MyAccountActivity.class);
+               // startActivity(i);
             }
         });
 
