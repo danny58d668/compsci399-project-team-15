@@ -11,17 +11,18 @@
         android:icon="@drawable/search"
         android:title="Search"/>
 
+    <item
+        android:id="@+id/navigation_my_account"
+        android:icon="@drawable/user"
+        android:title="Account"
+        />
 
     <item
         android:id="@+id/navigation_setting"
         android:icon="@drawable/setting"
         android:title="Setting"
         />
-    <item
-        android:id="@+id/navigation_my_account"
-        android:icon="@drawable/user"
-        android:title="Home"
-        />
+
 <!-- android:enabled="true" -->
 </menu>
 
