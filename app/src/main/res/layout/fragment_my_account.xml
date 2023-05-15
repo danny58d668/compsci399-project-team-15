@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
-<androidx.core.widget.NestedScrollView
-    xmlns:android="http://schemas.android.com/apk/res/android"
+
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/fragment_myAccount"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    tools:context=".MyAccount.MyAccountFragment"
-    android:id="@+id/fragment_myAccount">
+    tools:context=".MyAccount.MyAccountFragment">
 
     <LinearLayout
         android:layout_width="match_parent"
@@ -16,7 +16,7 @@
         <!-- profile pic -->
         <RelativeLayout
             android:layout_width="match_parent"
-            android:layout_height="300dp"
+            android:layout_height="250dp"
             android:background="@color/colorPrimary"
             android:padding="20dp">
 
@@ -26,7 +26,7 @@
                 android:layout_height="100dp"
                 android:layout_centerHorizontal="true"
                 android:layout_centerVertical="true"
-                android:src="@drawable/baseline_account_circle_24"/>
+                android:src="@drawable/baseline_account_circle_24" />
 
             <TextView
                 android:id="@+id/accountName"
@@ -121,9 +121,9 @@
                         android:layout_height="wrap_content"
                         android:layout_below="@id/accountNumOfTutors"
                         android:layout_centerInParent="true"
-                        android:paddingTop="5dp"
                         android:fontFamily="@font/comfortaa"
                         android:includeFontPadding="false"
+                        android:paddingTop="5dp"
                         android:text="Active tutor posts"
                         android:textColor="@color/white"
                         android:textSize="12sp" />
@@ -172,9 +172,9 @@
                         android:layout_height="wrap_content"
                         android:layout_below="@id/accountNumOfStudents"
                         android:layout_centerInParent="true"
-                        android:paddingTop="5dp"
                         android:fontFamily="@font/comfortaa"
                         android:includeFontPadding="false"
+                        android:paddingTop="5dp"
                         android:text="Looking for tutor posts"
                         android:textColor="@color/white"
                         android:textSize="12sp" />
@@ -270,11 +270,15 @@
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:fontFamily="@font/comfortaabold"
-                android:text="LOGOUT"
-                android:onClick="goToLogIn"/>
+                android:onClick="goToLogIn"
+                android:text="LOGOUT" />
 
         </LinearLayout>
 
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="45dp"/>
+        
     </LinearLayout>
 
-</androidx.core.widget.NestedScrollView>
+</ScrollView>
