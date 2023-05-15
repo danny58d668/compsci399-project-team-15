@@ -5,6 +5,7 @@ import android.util.Log;
 import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
+import android.widget.EditText;
 import android.widget.TextView;
 import androidx.annotation.NonNull;
 import androidx.fragment.app.Fragment;
@@ -29,6 +30,8 @@ public class MyAccountFragment extends Fragment {
     TextInputEditText name2;
     TextInputEditText gender;
     TextInputEditText DOB;
+    TextView tutorPost;
+    TextView studentPost;
     private FragmentMyAccountBinding binding;
 
     public View onCreateView(@NonNull LayoutInflater inflater,
@@ -40,6 +43,8 @@ public class MyAccountFragment extends Fragment {
         email = view.findViewById(R.id.accountEmail);
         gender = view.findViewById(R.id.accountGender);
         DOB = view.findViewById(R.id.accountDOB);
+        tutorPost = view.findViewById(R.id.accountNumOfTutors);
+        studentPost = view.findViewById(R.id.accountNumOfStudents);
 
         gso = new GoogleSignInOptions.Builder(GoogleSignInOptions.DEFAULT_SIGN_IN).requestEmail().build();
         gsc = GoogleSignIn.getClient(requireContext(), gso);
@@ -50,10 +55,11 @@ public class MyAccountFragment extends Fragment {
         Context context = getContext();
         App app = new App(context);
         ArrayList<String> userDetails = app.get_user_details(user_id, context);
-        ArrayList<ArrayList<String>> dd = app.get_user_post_data("doh912", context);
+        ArrayList<ArrayList<String>> numPosts = app.get_user_post_data(user_id, context);
+        tutorPost.setText(numPosts.get(0).get(0));
+        studentPost.setText(numPosts.get(1).get(0));
 
         Log.d("userDetails", userDetails.toString());
-        Log.d("dd", dd.toString());
 
         if (acct != null) {
             String personName = acct.getDisplayName();
