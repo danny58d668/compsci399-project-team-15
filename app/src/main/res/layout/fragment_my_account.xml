@@ -234,6 +234,24 @@
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:layout_marginBottom="10dp"
+                android:hint="Date of Birth"
+                app:boxBackgroundColor="@color/white">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/accountDOB"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:drawableLeft="@drawable/baseline_man_4_24"
+                    android:drawablePadding="10dp"
+                    android:editable="false"
+                    android:text="DOB" />
+
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="10dp"
                 android:hint="Gender"
                 app:boxBackgroundColor="@color/white">
 
@@ -245,6 +263,7 @@
                     android:drawablePadding="10dp"
                     android:editable="false"
                     android:text="gender" />
+
             </com.google.android.material.textfield.TextInputLayout>
 
             <Button
