@@ -170,10 +170,10 @@ public class App {
             conn.commit();
             conn.close();
 
-            }
-        catch (SQLException e) {
+        } catch (SQLException e) {
             System.out.println(e.getMessage());
-        }     
+        }
+    }
         public ArrayList<ArrayList<String>> get_user_post_data(String user_id_input, Context context){
             //1 for tutor, 0 for student
             //column called tutor
