@@ -10,6 +10,7 @@ import android.widget.EditText;
 import android.widget.RadioButton;
 import android.widget.RadioGroup;
 import android.widget.Spinner;
+import android.widget.TextView;
 import android.widget.Toast;
 import androidx.appcompat.app.AppCompatActivity;
 import androidx.fragment.app.Fragment;
@@ -17,11 +18,17 @@ import androidx.fragment.app.FragmentTransaction;
 import com.example.myapplication.App;
 
 import com.example.myapplication.dashboard.DashboardFragment;
+//Pull userID
+import com.google.android.gms.auth.api.signin.GoogleSignIn;
+import com.google.android.gms.auth.api.signin.GoogleSignInAccount;
+import com.google.android.gms.auth.api.signin.GoogleSignInClient;
+import com.google.android.gms.auth.api.signin.GoogleSignInOptions;
 
 import java.util.ArrayList;
 
 public class createPostActivity extends AppCompatActivity {
-
+    GoogleSignInOptions gso;
+    GoogleSignInClient gsc;
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_create_post);
@@ -33,6 +40,15 @@ public class createPostActivity extends AppCompatActivity {
 
         EditText course = findViewById(R.id.course_number_edit_text);
         String course_number = course.getText().toString();
+        //get user id
+        gso = new GoogleSignInOptions.Builder(GoogleSignInOptions.DEFAULT_SIGN_IN).requestEmail().build();
+        gsc = GoogleSignIn.getClient(this,gso);
+        GoogleSignInAccount acct = GoogleSignIn.getLastSignedInAccount(this);
+        String email = acct.getEmail().toString();
+        String user_id = email.substring(0,email.indexOf("@"));
+
+        //String id = ;
+        //Log.d("PRINT ID    :",id);
         //Jump back to dashboard
         Button submitButton = findViewById(R.id.post_button);
         submitButton.setOnClickListener(new View.OnClickListener() {
@@ -90,9 +106,13 @@ public class createPostActivity extends AppCompatActivity {
                     String description_str = description.getText().toString();
                     Log.d("Description", description_str);
 
+
+
+
+                    //Add posts to database
                     Context context = getBaseContext();
                     App post = new App(context);
-                    post.create_post(context, "USERID", course_number, description_str, location_str,weekday_str[0], gender_text);
+                    post.create_post(context, user_id, course_number, description_str, location_str,weekday_str[0], gender_text);
 
                     finish();
                 }

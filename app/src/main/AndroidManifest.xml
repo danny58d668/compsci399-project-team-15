@@ -48,7 +48,9 @@
             android:exported="true"/>
         <activity android:name=".createPostActivity"
             android:exported="true"/>
-
+        <activity android:name=".MyAccountActivity"
+            android:exported="true"
+            />
     </application>
 
 </manifest>

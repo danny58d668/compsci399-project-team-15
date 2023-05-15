@@ -28,4 +28,13 @@
         tools:layout_editor_absoluteX="138dp"
         tools:layout_editor_absoluteY="139dp"
         tools:ignore="MissingConstraints" />
+
+    <Button
+        android:id="@+id/my_account_btn"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="My Account"
+        tools:layout_editor_absoluteX="162dp"
+        tools:layout_editor_absoluteY="176dp"
+        tools:ignore="MissingConstraints" />
 </androidx.constraintlayout.widget.ConstraintLayout>

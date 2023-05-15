@@ -29,7 +29,7 @@ public class DashboardFragment extends Fragment {
         View root = binding.getRoot();
         View view = inflater.inflate(R.layout.fragment_dashboard, container, false);
         Button addPostButton = view.findViewById(R.id.add_post_button);
-        ;
+
         addPostButton.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View view) {
