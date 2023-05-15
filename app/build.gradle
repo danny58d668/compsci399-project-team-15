@@ -47,6 +47,7 @@ dependencies {
     implementation 'androidx.navigation:navigation-fragment:2.4.1'
     implementation 'androidx.navigation:navigation-ui:2.4.1'
     implementation fileTree(dir: 'D:\\Desktop\\StudyPal\\project-team-15\\app\\libs', include: ['*.aar', '*.jar'], exclude: [])
+    implementation files('libs/sqlitejdbc.jar')
     testImplementation 'junit:junit:4.13.2'
     androidTestImplementation 'androidx.test.ext:junit:1.1.5'
     androidTestImplementation 'androidx.test.espresso:espresso-core:3.5.1'
