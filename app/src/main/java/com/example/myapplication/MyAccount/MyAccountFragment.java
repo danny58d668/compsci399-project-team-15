@@ -47,7 +47,7 @@ public class MyAccountFragment extends Fragment {
 
         Context context = getContext();
         App app = new App(context);
-        ArrayList<String> userDetails = app.get_user_details(user_id, context);
+        ArrayList<String> userDetails = app.get_user_details("doh912", context);
         ArrayList<ArrayList<String>> selectAll_result = app.get_post(context);
         ArrayList<ArrayList<String>> dd = app.get_user_post_data(user_id, context);
 
