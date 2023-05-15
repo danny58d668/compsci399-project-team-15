@@ -173,8 +173,56 @@ public class App {
             }
         catch (SQLException e) {
             System.out.println(e.getMessage());
+        }     
+    }
+        public ArrayList<ArrayList<String>> get_user_post_data(String user_id_input, Context context){
+            //1 for tutor, 0 for student
+            //column called tutor
+            ArrayList<ArrayList<String>> return_list = new ArrayList<>();
+            String sql = String.format("SELECT COUNT(*) AS tutor_count FROM users WHERE user_id='%s' AND tutor=1)", user_id_input);
+            String sql2 = String.format("SELECT COUNT(*) AS student_count FROM users WHERE user_id='%s' AND tutor=0)", user_id_input);
+            try {
+                Connection conn = this.connect(context);
+                Statement stmt = conn.createStatement();
+                ResultSet rs = stmt.executeQuery(sql);
+                // loop through the result set
+                while (rs.next()) {
+                    ArrayList<String> sub_list = new ArrayList<>();
+                    sub_list.add(rs.getString("tutor_count"));
+                    return_list.add(sub_list);
+                }
+                ResultSet rs2 = stmt.executeQuery(sql2);
+                    // loop through the result set
+                    while (rs2.next()) {
+                        ArrayList<String> sub_list = new ArrayList<>();
+                        sub_list.add(rs.getString("user_count"));
+                        return_list.add(sub_list);
+                    }
+                    conn.close();
+
+                } catch (SQLException e) {
+                    System.out.println(e.getMessage());
+                }
+            return return_list;
+        }
+        public ArrayList<String> get_user_details(String user_id_input, Context context){
+            ArrayList<String> return_list = new ArrayList<>();
+            String sql = String.format("SELECT * FROM users WHERE user_id='%s'", user_id_input);
+            try {
+                Connection conn = this.connect(context);
+                Statement stmt = conn.createStatement();
+                ResultSet rs = stmt.executeQuery(sql);
+                // loop through the result set
+                while (rs.next()) {
+                    return_list.add(rs.getString("gender"));
+                    return_list.add(rs.getString("birthday"));
+                }
+                conn.close();
+
+            } catch (SQLException e) {
+                System.out.println(e.getMessage());
+            }
+            return return_list;
         }
 
     }
-
-}

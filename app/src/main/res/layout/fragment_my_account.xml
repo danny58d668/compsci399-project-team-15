@@ -124,7 +124,7 @@
                         android:layout_centerInParent="true"
                         android:fontFamily="@font/comfortaa"
                         android:includeFontPadding="false"
-                        android:text="Number of tutors"
+                        android:text="Active tutor posts"
                         android:textColor="@color/white"
                         android:textSize="12sp" />
 
@@ -175,7 +175,7 @@
                         android:layout_centerHorizontal="true"
                         android:fontFamily="@font/comfortaa"
                         android:includeFontPadding="false"
-                        android:text="Number of students"
+                        android:text="Looking for tutor posts"
                         android:textColor="@color/white"
                         android:textSize="12sp" />
 
