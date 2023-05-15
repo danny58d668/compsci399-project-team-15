@@ -172,7 +172,11 @@ public class App {
 
         } catch (SQLException e) {
             System.out.println(e.getMessage());
+<<<<<<< HEAD
         }
+=======
+        }     
+>>>>>>> c5e483474a423d3a28aded55edb609806584819e
     }
         public ArrayList<ArrayList<String>> get_user_post_data(String user_id_input, Context context){
             //1 for tutor, 0 for student

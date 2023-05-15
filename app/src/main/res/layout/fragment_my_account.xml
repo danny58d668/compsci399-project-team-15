@@ -1,46 +1,17 @@
 <?xml version="1.0" encoding="utf-8"?>
-<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    tools:context=".MyAccountActivity">
+    tools:context=".MyAccount.MyAccountFragment"
+    android:id="@+id/fragment_myAccount">
 
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="match_parent"
         android:orientation="vertical">
-
-        <!-- top bar -->
-        <RelativeLayout
-            android:layout_width="match_parent"
-            android:layout_height="50dp"
-            android:background="@color/colorPrimary"
-            android:padding="5dp">
-
-            <ImageView
-                android:id="@+id/accountBackArrow"
-                android:layout_width="30dp"
-                android:layout_height="match_parent"
-                android:paddingLeft="10dp"
-                android:layout_centerVertical="true"
-                android:src="@drawable/baseline_arrow_back_25"
-                android:clickable="true"
-                android:onClick="goToDashboard"/>
-
-            <TextView
-                android:layout_width="wrap_content"
-                android:layout_height="match_parent"
-                android:layout_toRightOf="@id/accountBackArrow"
-                android:layout_centerVertical="true"
-                android:text="My Account"
-                android:textSize="13dp"
-                android:textColor="@color/white"
-                android:background="@color/colorPrimary"
-                android:fontFamily="@font/comfortaabold"
-                android:padding="10dp"/>
-
-        </RelativeLayout>
 
         <!-- profile pic -->
         <RelativeLayout
@@ -288,4 +259,4 @@
 
     </LinearLayout>
 
-</ScrollView>
+</androidx.constraintlayout.widget.ConstraintLayout>

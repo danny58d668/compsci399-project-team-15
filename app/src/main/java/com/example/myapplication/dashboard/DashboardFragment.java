@@ -23,13 +23,11 @@ public class DashboardFragment extends Fragment {
     private FragmentDashboardBinding binding;
     private ListView listView;
     public View onCreateView(@NonNull LayoutInflater inflater, ViewGroup container, Bundle savedInstanceState) {
-        DashboardViewModel dashboardViewModel =
-                new ViewModelProvider(this).get(DashboardViewModel.class);
-        binding = FragmentDashboardBinding.inflate(inflater, container, false);
-        View root = binding.getRoot();
-        View view = inflater.inflate(R.layout.fragment_dashboard, container, false);
-        Button addPostButton = view.findViewById(R.id.add_post_button);
 
+        binding = FragmentDashboardBinding.inflate(inflater, container, false);
+        View view = inflater.inflate(R.layout.fragment_dashboard, container, false);
+
+        Button addPostButton = view.findViewById(R.id.add_post_button);
         addPostButton.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View view) {
