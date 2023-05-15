@@ -16,14 +16,31 @@ import com.google.android.gms.auth.api.signin.GoogleSignInClient;
 import com.google.android.gms.auth.api.signin.GoogleSignInOptions;
 import com.google.android.material.textfield.TextInputEditText;
 public class MyAccountFragment extends Fragment {
-
+    GoogleSignInOptions gso;
+    GoogleSignInClient gsc;
+    TextView name, email;
+    TextInputEditText name2;
     private FragmentMyAccountBinding binding;
 
     public View onCreateView(@NonNull LayoutInflater inflater,
                              ViewGroup container, Bundle savedInstanceState) {
         binding = FragmentMyAccountBinding.inflate(inflater, container, false);
         View view = inflater.inflate(R.layout.fragment_my_account, container, false);
+        name = view.findViewById(R.id.accountName);
+        name2 = view.findViewById(R.id.accountName2);
+        email = view.findViewById(R.id.accountEmail);
 
+        gso = new GoogleSignInOptions.Builder(GoogleSignInOptions.DEFAULT_SIGN_IN).requestEmail().build();
+        gsc = GoogleSignIn.getClient(requireContext(),gso);
+        GoogleSignInAccount acct = GoogleSignIn.getLastSignedInAccount(requireContext());
+
+        if (acct != null) {
+            String personName = acct.getDisplayName();
+            String personEmail = acct.getEmail();
+            name.setText(personName);
+            name2.setText(personName);
+            email.setText(personEmail);
+        }
 
         return view;
     }
