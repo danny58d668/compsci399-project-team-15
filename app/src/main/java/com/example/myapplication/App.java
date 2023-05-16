@@ -205,6 +205,7 @@ public class App {
                 }
             return return_list;
         }
+
         public ArrayList<String> get_user_details(String user_id_input, Context context){
             ArrayList<String> return_list = new ArrayList<>();
             String sql = String.format("SELECT * FROM users WHERE user_id='%s'", user_id_input);

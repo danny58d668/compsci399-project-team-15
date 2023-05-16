@@ -59,9 +59,35 @@
                 android:layout_height="wrap_content"
                 android:text="Other"
                 android:buttonTint="@color/colorPrimary"/>
+        </RadioGroup>
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Wish to be tutor?"
+            android:textSize="18sp"/>
+
+        <RadioGroup
+            android:id="@+id/tutor"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <RadioButton
+                android:id="@+id/tutor_yes"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Yes"
+                android:buttonTint="@color/colorPrimary"/>
+
+            <RadioButton
+                android:id="@+id/tutor_no"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="No"
+                android:checked="true"
+                android:buttonTint="@color/colorPrimary"/>
 
         </RadioGroup>
-
         <Spinner
             android:id="@+id/day_of_week_spinner"
             android:layout_width="match_parent"

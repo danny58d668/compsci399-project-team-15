@@ -37,9 +37,10 @@ public class createPostActivity extends AppCompatActivity {
     public void create_post(View v) {
         //Gender
         RadioGroup gender = findViewById(R.id.gender_group);
-
+        RadioGroup tutor = findViewById(R.id.tutor);
         EditText course = findViewById(R.id.course_number_edit_text);
         String course_number = course.getText().toString();
+
         //get user id
         gso = new GoogleSignInOptions.Builder(GoogleSignInOptions.DEFAULT_SIGN_IN).requestEmail().build();
         gsc = GoogleSignIn.getClient(this,gso);
@@ -106,8 +107,11 @@ public class createPostActivity extends AppCompatActivity {
                     String description_str = description.getText().toString();
                     Log.d("Description", description_str);
 
-
-
+                    //tutor
+                    int tutor_id = tutor.getCheckedRadioButtonId();
+                    RadioButton radio_btn = findViewById(tutor_id);
+                    String tutorship = radio_btn.getText().toString();
+                    Log.d("Tutor", ""+tutorship);
 
                     //Add posts to database
                     Context context = getBaseContext();
