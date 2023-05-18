@@ -15,42 +15,45 @@
         android:theme="@style/Theme.MyApplication"
         tools:targetApi="31">
         <activity
+            android:name=".Search"
+            android:exported="false" />
+        <activity
             android:name=".IntroPage"
             android:exported="true">
-        <intent-filter>
-            <action android:name="android.intent.action.MAIN" />
-            <category android:name="android.intent.category.LAUNCHER" />
-        </intent-filter>
-        </activity>
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
 
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
         <activity
             android:name=".LogInActivity"
             android:exported="true" />
-
-
         <activity
             android:name=".MainActivity"
             android:exported="true">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
+
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
+
             <meta-data
                 android:name="android.support.PARENT_ACTIVITY"
                 android:value=".MainActivity" />
         </activity>
-
         <activity
             android:name=".Personal_info"
-            android:exported="true"/>
-
-        <activity android:name=".courseEditActivity"
-            android:exported="true"/>
-        <activity android:name=".createPostActivity"
-            android:exported="true"/>
-        <activity android:name=".MyAccountActivity"
-            android:exported="true"
-            />
+            android:exported="true" />
+        <activity
+            android:name=".courseEditActivity"
+            android:exported="true" />
+        <activity
+            android:name=".createPostActivity"
+            android:exported="true" />
+        <activity
+            android:name=".MyAccountActivity"
+            android:exported="true" />
     </application>
 
 </manifest>
