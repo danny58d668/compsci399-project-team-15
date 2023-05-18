@@ -1,5 +1,6 @@
 package com.example.myapplication.search;
 import android.content.Context;
+import android.content.Intent;
 import android.os.Bundle;
 import android.view.LayoutInflater;
 import android.view.View;
@@ -13,13 +14,15 @@ import androidx.recyclerview.widget.LinearLayoutManager;
 import androidx.recyclerview.widget.RecyclerView;
 
 import com.example.myapplication.App;
+import com.example.myapplication.IntroPage;
+import com.example.myapplication.LogInActivity;
 import com.example.myapplication.R;
 import com.example.myapplication.databinding.FragmentSearchBinding;
 
 import java.util.ArrayList;
 import java.util.List;
 
-public class SearchFragment extends Fragment {
+public class SearchFragment extends Fragment implements RecyclerViewInterface {
 
     private FragmentSearchBinding binding;
     ArrayList<PostTModel> postTModels = new ArrayList<>();
@@ -56,7 +59,7 @@ public class SearchFragment extends Fragment {
         //listView.setAdapter(adapter);
 
         // set up adapter
-        Post_RecyclerViewAdapter adapter = new Post_RecyclerViewAdapter(context, postTModels);
+        Post_RecyclerViewAdapter adapter = new Post_RecyclerViewAdapter(context, postTModels, this);
         recyclerView.setAdapter(adapter);
         recyclerView.setLayoutManager(new LinearLayoutManager(context));
         return view;
@@ -79,5 +82,16 @@ public class SearchFragment extends Fragment {
     public void onDestroyView () {
         super.onDestroyView();
         binding = null;
+    }
+
+    @Override
+    public void onRowClick(int position) {
+        // direct to new activity
+        Intent intent = new Intent(getActivity(), ItemDisplayed.class);
+
+        intent.putExtra("Name: ", postTModels.get(position).getName());
+        intent.putExtra("Description: ", postTModels.get(position).getDesc());
+
+        startActivity(intent);
     }
 }

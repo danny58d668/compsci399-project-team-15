@@ -16,12 +16,14 @@ import com.example.myapplication.R;
 import java.util.ArrayList;
 
 public class Post_RecyclerViewAdapter extends RecyclerView.Adapter<Post_RecyclerViewAdapter.MyViewHolder> {
+    private final RecyclerViewInterface recyclerViewInterface;
     Context context;
     ArrayList<PostTModel> postTModels;
 
-    public Post_RecyclerViewAdapter(Context context, ArrayList<PostTModel> postTModels){
+    public Post_RecyclerViewAdapter(Context context, ArrayList<PostTModel> postTModels, RecyclerViewInterface recyclerViewInterface){
         this.context = context;
         this.postTModels = postTModels;
+        this.recyclerViewInterface = recyclerViewInterface;
 
     }
 
@@ -32,7 +34,7 @@ public class Post_RecyclerViewAdapter extends RecyclerView.Adapter<Post_Recycler
         LayoutInflater inflater = LayoutInflater.from(context);
         View view = inflater.inflate(R.layout.row_items, parent, false);
 
-        return new Post_RecyclerViewAdapter.MyViewHolder(view);
+        return new Post_RecyclerViewAdapter.MyViewHolder(view, recyclerViewInterface);
     }
 
     @Override
@@ -59,12 +61,26 @@ public class Post_RecyclerViewAdapter extends RecyclerView.Adapter<Post_Recycler
         ImageView imageView;
         TextView tvName, tvDesc;
 
-        public MyViewHolder(@NonNull View itemView) {
+        public MyViewHolder(@NonNull View itemView, RecyclerViewInterface recyclerViewInterface) {
             super(itemView);
 
             imageView = itemView.findViewById(R.id.imageView);
             tvName = itemView.findViewById(R.id.tvName);
             tvDesc = itemView.findViewById(R.id.tvDescription);
+
+            // attach on click listener to itemview
+            itemView.setOnClickListener(new View.OnClickListener() {
+                @Override
+                public void onClick(View view) {
+                    if(recyclerViewInterface != null){
+                        int pos =getAdapterPosition();
+
+                        if(pos != RecyclerView.NO_POSITION){
+                            recyclerViewInterface.onRowClick(pos);
+                        }
+                    }
+                }
+            });
         }
     }
 }
