@@ -13,11 +13,6 @@
         tools:layout="@layout/fragment_dashboard" />
 
     <fragment
-        android:id="@+id/navigation_setting"
-        android:name="com.example.myapplication.setting.SettingFragment"
-        android:label="@string/action_settings"
-        tools:layout="@layout/fragment_setting" />
-    <fragment
         android:id="@+id/navigation_search"
         android:name="com.example.myapplication.search.SearchFragment"
         android:label="Search"

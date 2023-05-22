@@ -17,12 +17,6 @@
         android:title="Account"
         />
 
-    <item
-        android:id="@+id/navigation_setting"
-        android:icon="@drawable/setting"
-        android:title="Setting"
-        />
-
 <!-- android:enabled="true" -->
 </menu>
 
