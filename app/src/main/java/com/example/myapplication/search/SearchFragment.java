@@ -31,29 +31,21 @@ public class SearchFragment extends Fragment implements RecyclerViewInterface {
     SearchView searchView;
     @SuppressLint("MissingInflatedId")
     public View onCreateView(@NonNull LayoutInflater inflater, ViewGroup container, Bundle savedInstanceState) {
-        SearchViewModel searchViewModel =
-                new ViewModelProvider(this).get(SearchViewModel.class);
+        /*SearchViewModel searchViewModel =
+                new ViewModelProvider(this).get(SearchViewModel.class);*/
         binding = FragmentSearchBinding.inflate(inflater, container, false);
         View root = binding.getRoot();
         View view = inflater.inflate(R.layout.fragment_search, container, false);
-        /*Button course_list = view.findViewById(R.id.test_DB_Course);
-        course_list.setOnClickListener(new View.OnClickListener() {
-            @Override
-            public void onClick(View view) {
-                System.out.println("SOMETHING");
 
-            }
-        });*/
-
+        //setup connection
         Context context = getContext();
         App course = new App(context);
         ArrayList<ArrayList<String>> selectAll_result = course.get_post(context);
         System.out.println("Here");
         System.out.println(selectAll_result);
-        //listView = view.findViewById(R.id.post_list);
-        //List<String> posts = new ArrayList<>();
 
         setUpList(selectAll_result);
+        //search bar here
         searchView = view.findViewById(R.id.searchView);
         searchView.clearFocus();
         searchView.setOnQueryTextListener(new SearchView.OnQueryTextListener() {
