@@ -1,6 +1,5 @@
 package com.example.myapplication.search;
 
-import android.content.ContentValues;
 import android.content.Context;
 import android.view.LayoutInflater;
 import android.view.View;
@@ -19,6 +18,10 @@ public class Post_RecyclerViewAdapter extends RecyclerView.Adapter<Post_Recycler
     private final RecyclerViewInterface recyclerViewInterface;
     Context context;
     ArrayList<PostTModel> postTModels;
+    public void setFilterList(ArrayList<PostTModel> filteredList){
+        this.postTModels = filteredList;
+        notifyDataSetChanged();
+    }
 
     public Post_RecyclerViewAdapter(Context context, ArrayList<PostTModel> postTModels, RecyclerViewInterface recyclerViewInterface){
         this.context = context;

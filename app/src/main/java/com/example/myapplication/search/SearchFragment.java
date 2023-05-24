@@ -1,21 +1,22 @@
 package com.example.myapplication.search;
+
+import android.annotation.SuppressLint;
 import android.content.Context;
 import android.content.Intent;
 import android.os.Bundle;
 import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
-import android.widget.ArrayAdapter;
+import android.widget.Toast;
 
 import androidx.annotation.NonNull;
+import androidx.appcompat.widget.SearchView;
 import androidx.fragment.app.Fragment;
 import androidx.lifecycle.ViewModelProvider;
 import androidx.recyclerview.widget.LinearLayoutManager;
 import androidx.recyclerview.widget.RecyclerView;
 
 import com.example.myapplication.App;
-import com.example.myapplication.IntroPage;
-import com.example.myapplication.LogInActivity;
 import com.example.myapplication.R;
 import com.example.myapplication.databinding.FragmentSearchBinding;
 
@@ -26,6 +27,9 @@ public class SearchFragment extends Fragment implements RecyclerViewInterface {
 
     private FragmentSearchBinding binding;
     ArrayList<PostTModel> postTModels = new ArrayList<>();
+    Post_RecyclerViewAdapter adapter;
+    SearchView searchView;
+    @SuppressLint("MissingInflatedId")
     public View onCreateView(@NonNull LayoutInflater inflater, ViewGroup container, Bundle savedInstanceState) {
         SearchViewModel searchViewModel =
                 new ViewModelProvider(this).get(SearchViewModel.class);
@@ -50,7 +54,20 @@ public class SearchFragment extends Fragment implements RecyclerViewInterface {
         //List<String> posts = new ArrayList<>();
 
         setUpList(selectAll_result);
+        searchView = view.findViewById(R.id.searchView);
+        searchView.clearFocus();
+        searchView.setOnQueryTextListener(new SearchView.OnQueryTextListener() {
+            @Override
+            public boolean onQueryTextSubmit(String query) {
+                return false;
+            }
 
+            @Override
+            public boolean onQueryTextChange(String newText) {
+                filterList(newText);
+                return true;
+            }
+        });
 
         RecyclerView recyclerView = view.findViewById(R.id.recyclerview);
         // posts.add("Post 1");
@@ -59,10 +76,25 @@ public class SearchFragment extends Fragment implements RecyclerViewInterface {
         //listView.setAdapter(adapter);
 
         // set up adapter
-        Post_RecyclerViewAdapter adapter = new Post_RecyclerViewAdapter(context, postTModels, this);
+        adapter = new Post_RecyclerViewAdapter(context, postTModels, this);
         recyclerView.setAdapter(adapter);
         recyclerView.setLayoutManager(new LinearLayoutManager(context));
         return view;
+    }
+
+    private void filterList(String newText) {
+        List<PostTModel> filteredList = new ArrayList<>();
+        for (PostTModel item : postTModels){
+            if(item.getName().toLowerCase().contains(newText.toLowerCase()) ||
+            item.getDesc().toLowerCase().contains(newText.toLowerCase())){
+                filteredList.add(item);
+            }
+        }
+        if(filteredList.isEmpty()){
+            Toast.makeText(getContext(), "Sorry, No data found", Toast.LENGTH_SHORT).show();
+        }else{
+            adapter.setFilterList((ArrayList<PostTModel>) filteredList);
+        }
     }
 
     private void setUpList(ArrayList<ArrayList<String>> selectAll_result) {
