@@ -45,9 +45,17 @@ public class Post_RecyclerViewAdapter extends RecyclerView.Adapter<Post_Recycler
         // assining values to the views we created in the recycler_view_row_layout file
         // based on the position of the recyclerview
 
-        holder.tvName.setText(postTModels.get(position).getName());
-        holder.tvDesc.setText(postTModels.get(position).getDesc());
-        // set image here
+        holder.tvName.setText("Course Name: "+postTModels.get(position).getName());
+        holder.tvDesc.setText("Description: " + postTModels.get(position).getDesc());
+        holder.tvLoc.setText("Location: " + postTModels.get(position).getLoc());
+        holder.tvTime.setText(postTModels.get(position).getTime());
+        if(postTModels.get(position).getRole().equals("1")){
+            holder.tvRole.setText("Posted by: Tutor");
+            holder.imageView.setImageResource(R.drawable.icons8_training_64);
+        }else{
+            holder.tvRole.setText("Posted by: Student");
+            holder.imageView.setImageResource(R.drawable.icons8_student_64);
+        }
 
     }
 
@@ -62,7 +70,7 @@ public class Post_RecyclerViewAdapter extends RecyclerView.Adapter<Post_Recycler
         // Like a oncreate method
 
         ImageView imageView;
-        TextView tvName, tvDesc;
+        TextView tvName, tvDesc, tvLoc, tvRole, tvTime;
 
         public MyViewHolder(@NonNull View itemView, RecyclerViewInterface recyclerViewInterface) {
             super(itemView);
@@ -70,6 +78,10 @@ public class Post_RecyclerViewAdapter extends RecyclerView.Adapter<Post_Recycler
             imageView = itemView.findViewById(R.id.imageView);
             tvName = itemView.findViewById(R.id.tvName);
             tvDesc = itemView.findViewById(R.id.tvDescription);
+            tvLoc = itemView.findViewById(R.id.tvLocation);
+            tvRole = itemView.findViewById(R.id.tvRole);
+            tvTime = itemView.findViewById(R.id.tvTime);
+            tvTime.setVisibility(View.GONE);
 
             // attach on click listener to itemview
             itemView.setOnClickListener(new View.OnClickListener() {

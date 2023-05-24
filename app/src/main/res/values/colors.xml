@@ -11,5 +11,5 @@
     <color name="colorPrimaryDark">#2B2F6C</color>
     <color name="colorAccent">#2B2F6C</color>
     <color name="google_blue">#4285F4</color>
-
+    <color name="border">#122039</color>
 </resources>

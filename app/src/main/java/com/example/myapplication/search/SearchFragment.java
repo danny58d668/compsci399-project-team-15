@@ -86,7 +86,8 @@ public class SearchFragment extends Fragment implements RecyclerViewInterface {
         List<PostTModel> filteredList = new ArrayList<>();
         for (PostTModel item : postTModels){
             if(item.getName().toLowerCase().contains(newText.toLowerCase()) ||
-            item.getDesc().toLowerCase().contains(newText.toLowerCase())){
+            item.getDesc().toLowerCase().contains(newText.toLowerCase()) ||
+                    item.getLoc().toLowerCase().contains(newText.toLowerCase())){
                 filteredList.add(item);
             }
         }
@@ -99,13 +100,8 @@ public class SearchFragment extends Fragment implements RecyclerViewInterface {
 
     private void setUpList(ArrayList<ArrayList<String>> selectAll_result) {
         for (int i = 0; i < selectAll_result.size() ; i++) {
-           /* posts.add(selectAll_result.get(i).get(0));
-            System.out.println(selectAll_result.get(i).get(1));
-            posts.add(selectAll_result.get(i).get(1));
-            System.out.println(selectAll_result.get(i).get(3));
-            posts.add(selectAll_result.get(i).get(2));
-            posts.add(selectAll_result.get(i).get(3));*/
-            postTModels.add(new PostTModel(selectAll_result.get(i).get(1), selectAll_result.get(i).get(3)));
+            postTModels.add(new PostTModel(selectAll_result.get(i).get(0), selectAll_result.get(i).get(1),
+                    selectAll_result.get(i).get(2), selectAll_result.get(i).get(3), selectAll_result.get(i).get(4)));
         }
     }
 
@@ -123,7 +119,9 @@ public class SearchFragment extends Fragment implements RecyclerViewInterface {
 
         intent.putExtra("Name: ", postTModels.get(position).getName());
         intent.putExtra("Description: ", postTModels.get(position).getDesc());
-
+        intent.putExtra("Location: ", postTModels.get(position).getLoc());
+        intent.putExtra("Date&Time: ", postTModels.get(position).getTime());
+        intent.putExtra("Posted by: ", postTModels.get(position).getRole());
         startActivity(intent);
     }
 }

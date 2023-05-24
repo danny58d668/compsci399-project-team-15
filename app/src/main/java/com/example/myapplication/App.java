@@ -145,10 +145,13 @@ public class App {
             // loop through the result set
             while (rs.next()) {
                 ArrayList<String> sub_list = new ArrayList<>();
-                sub_list.add(rs.getString("post_id"));
-                sub_list.add(rs.getString("user_id"));
+                //sub_list.add(rs.getString("post_id"));
+                //sub_list.add(rs.getString("user_id"));
                 sub_list.add(rs.getString("subject"));
                 sub_list.add(rs.getString("description"));
+                sub_list.add(rs.getString("location"));
+                sub_list.add(rs.getString("time"));
+                sub_list.add(rs.getString("tutor"));
                 return_list.add(sub_list);
                 //System.out.println(rs.getString("post_id"));
             }
