@@ -43,7 +43,7 @@
                 android:value=".MainActivity" />
         </activity>
         <activity
-            android:name=".Personal_info"
+            android:name=".createUserActivity"
             android:exported="true" />
         <activity
             android:name=".courseEditActivity"

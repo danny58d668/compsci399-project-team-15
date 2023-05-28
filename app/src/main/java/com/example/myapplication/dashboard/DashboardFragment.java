@@ -73,7 +73,6 @@ public class DashboardFragment extends Fragment implements RecyclerViewInterface
             posts.add(selectAll_result.get(i).get(3));
         }
 
-        posts.add("Post 1");
         //display posts
         ArrayAdapter<String> adapter = new ArrayAdapter<String>(getContext(), android.R.layout.simple_list_item_1, posts);
         listView.setAdapter(adapter);*/

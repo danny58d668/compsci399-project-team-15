@@ -1,10 +1,12 @@
 package com.example.myapplication.MyAccount;
 import android.content.Context;
+import android.content.Intent;
 import android.os.Bundle;
 import android.util.Log;
 import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
+import android.widget.Button;
 import android.widget.EditText;
 import android.widget.TextView;
 import androidx.annotation.NonNull;
@@ -12,12 +14,18 @@ import androidx.fragment.app.Fragment;
 import androidx.lifecycle.ViewModelProvider;
 
 import com.example.myapplication.App;
+import com.example.myapplication.IntroPage;
+import com.example.myapplication.LogInActivity;
 import com.example.myapplication.R;
+import com.example.myapplication.createPostActivity;
 import com.example.myapplication.databinding.FragmentMyAccountBinding;
+import com.example.myapplication.testActivity;
 import com.google.android.gms.auth.api.signin.GoogleSignIn;
 import com.google.android.gms.auth.api.signin.GoogleSignInAccount;
 import com.google.android.gms.auth.api.signin.GoogleSignInClient;
 import com.google.android.gms.auth.api.signin.GoogleSignInOptions;
+import com.google.android.gms.tasks.OnCompleteListener;
+import com.google.android.gms.tasks.Task;
 import com.google.android.material.textfield.TextInputEditText;
 import com.example.myapplication.App;
 
@@ -58,7 +66,7 @@ public class MyAccountFragment extends Fragment {
         ArrayList<ArrayList<String>> numPosts = app.get_user_post_data(user_id, context);
         tutorPost.setText(numPosts.get(0).get(0));
         studentPost.setText(numPosts.get(1).get(0));
-
+        Log.d("user id: ", user_id);
         Log.d("userDetails", userDetails.toString());
 
         if (acct != null) {
@@ -70,6 +78,21 @@ public class MyAccountFragment extends Fragment {
             gender.setText(userDetails.get(0));
             DOB.setText(userDetails.get(1));
         }
+
+        //Sign out and jump to login page
+        Button signout = view.findViewById(R.id.signoutbtn);
+        signout.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View view) {
+                gsc.signOut().addOnCompleteListener(new OnCompleteListener<Void>() {
+                    @Override
+                    public void onComplete(Task<Void> task) {
+                        Intent i = new Intent(getActivity(), LogInActivity.class);
+                        startActivity(i);
+                    }
+                });
+            }
+        });
 
         return view;
     }

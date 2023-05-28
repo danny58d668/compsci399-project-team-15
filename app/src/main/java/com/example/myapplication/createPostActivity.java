@@ -48,8 +48,6 @@ public class createPostActivity extends AppCompatActivity {
         String email = acct.getEmail().toString();
         String user_id = email.substring(0,email.indexOf("@"));
 
-        //String id = ;
-        //Log.d("PRINT ID    :",id);
         //Jump back to dashboard
         Button submitButton = findViewById(R.id.post_button);
         submitButton.setOnClickListener(new View.OnClickListener() {

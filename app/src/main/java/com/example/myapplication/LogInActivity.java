@@ -2,30 +2,21 @@ package com.example.myapplication;
 import com.google.android.material.button.MaterialButton;
 import com.google.android.gms.tasks.Task;
 import com.google.android.gms.common.api.ApiException;
-import androidx.annotation.Nullable;
+
 import androidx.appcompat.app.AppCompatActivity;
 
+import android.content.Context;
 import android.content.Intent;
 import android.os.Bundle;
-import android.preference.PreferenceManager;
 import android.util.Log;
 import android.view.View;
-import android.view.View.OnClickListener;
-import android.widget.Button;
-import android.widget.EditText;
-import android.widget.ImageView;
-import android.widget.TextView;
 import android.widget.Toast;
 
-import com.example.myapplication.LogInActivity;
 import com.google.android.gms.auth.api.signin.GoogleSignIn;
 import com.google.android.gms.auth.api.signin.GoogleSignInAccount;
 import com.google.android.gms.auth.api.signin.GoogleSignInClient;
 import com.google.android.gms.auth.api.signin.GoogleSignInOptions;
-import com.google.android.material.textfield.TextInputEditText;
-import com.google.android.material.textfield.TextInputLayout;
 
-import com.google.android.gms.auth.api.signin.GoogleSignInAccount;
 //sdadas
 public class LogInActivity extends AppCompatActivity {
     //Philip test google login code
@@ -69,7 +60,16 @@ public class LogInActivity extends AppCompatActivity {
                 String email = account.getEmail();
                 if (email.endsWith("@aucklanduni.ac.nz")) {
                     Log.d("LogInActivity", "onActivityResult: Google sign in successful");
-                    navigateToHomePage();
+                    Context context = getBaseContext();
+                    App user = new App(context);
+                    Boolean check_DB = user.findUser(email,context);
+                    Log.d("Boolean checking: ", String.valueOf(check_DB));
+                    if (check_DB){
+                        navigateToHomePage();
+                    }
+                    else{
+                        new_user_signup();
+                    }
                 } else {
                     Toast.makeText(getApplicationContext(), "Please sign in with an @auckland.ac.nz email address", Toast.LENGTH_SHORT ).show();
                     GoogleSignIn.getClient(this, GoogleSignInOptions.DEFAULT_SIGN_IN).signOut();
@@ -84,6 +84,11 @@ public class LogInActivity extends AppCompatActivity {
     public void navigateToHomePage(){
         Log.d("LogInActivity", "Navigating to testActivity");
         Intent intent = new Intent(LogInActivity.this, MainActivity.class);
+        startActivity(intent);
+    }
+    public void new_user_signup(){
+        Log.d("LogInActivity", "Navigating to Personal_info");
+        Intent intent = new Intent(LogInActivity.this, createUserActivity.class);
         startActivity(intent);
     }
     //Philip's Google Integration test -<end

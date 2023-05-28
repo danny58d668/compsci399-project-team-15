@@ -14,6 +14,8 @@ import java.sql.SQLException;
 import java.sql.Statement;
 import java.util.ArrayList;
 import android.content.Context;
+import android.util.Log;
+
 public class App {
 
     private Context context;
@@ -95,14 +97,17 @@ public class App {
     public boolean findUser(String input, Context context) {
         // Function to find whether a user has been created or not, takes user email as
         // input and returns True or False Bool
+
         String sql = String.format("SELECT EXISTS(SELECT 1 FROM users WHERE user_email='%s')", input);
-        // System.out.print(sql);
         try {
             Connection conn = this.connect(context);
             Statement stmt = conn.createStatement();
             ResultSet rs = stmt.executeQuery(sql);
+            String a = rs.getString(1);
+            Log.d("Print ResultSet", a);
             Boolean boolReturn = rs.getBoolean(1);
             conn.close();
+
             return (boolReturn);
         } catch (SQLException e) {
             System.out.println(e.getMessage());
@@ -111,9 +116,9 @@ public class App {
 
     }
 
-    public Boolean addUser(String username, String email, Context context) {
+    public Boolean addUser(String username, String email,String gender, String birthday, int show_gender, int major_id, Context context) {
         // Function to add user to the db
-        String sql = String.format("INSERT INTO users VALUES ('%s', '%s')", username, email);
+        String sql = String.format("INSERT INTO users VALUES ('%s', '%s', '%s', '%s', '%d', '%d')", username, email,gender, birthday,show_gender, major_id);
         System.out.print(sql);
         try {
             if (findUser(email,context) == false) {
