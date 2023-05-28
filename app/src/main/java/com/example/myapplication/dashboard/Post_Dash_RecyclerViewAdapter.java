@@ -36,7 +36,7 @@ public class Post_Dash_RecyclerViewAdapter extends RecyclerView.Adapter<Post_Das
     @Override
     public void onBindViewHolder(@NonNull Post_Dash_RecyclerViewAdapter.MyViewHolder holder, int position) {
         holder.tvNam.setText("Course Name: "+postTModels.get(position).getName());
-        if(postTModels.get(position).getRole().equals("1")){
+        if (postTModels.get(position).getRole() != null && postTModels.get(position).getRole().equals("1")) {
             //holder.tvRole.setText("Posted by: Tutor");
             holder.img.setImageResource(R.drawable.icons8_training_64);
         }else{

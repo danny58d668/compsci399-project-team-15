@@ -49,7 +49,7 @@ public class Post_RecyclerViewAdapter extends RecyclerView.Adapter<Post_Recycler
         holder.tvDesc.setText("Description: " + postTModels.get(position).getDesc());
         holder.tvLoc.setText("Location: " + postTModels.get(position).getLoc());
         holder.tvTime.setText(postTModels.get(position).getTime());
-        if(postTModels.get(position).getRole().equals("1")){
+        if (postTModels.get(position).getRole() != null && postTModels.get(position).getRole().equals("1")) {
             holder.tvRole.setText("Posted by: Tutor");
             holder.imageView.setImageResource(R.drawable.icons8_training_64);
         }else{
