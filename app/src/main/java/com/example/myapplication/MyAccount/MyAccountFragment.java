@@ -34,6 +34,7 @@ public class MyAccountFragment extends Fragment {
     TextInputEditText DOB;
     TextView tutorPost;
     TextView studentPost;
+    TextView major;
     private FragmentMyAccountBinding binding;
 
     public View onCreateView(@NonNull LayoutInflater inflater,
@@ -45,6 +46,7 @@ public class MyAccountFragment extends Fragment {
         email = view.findViewById(R.id.accountEmail);
         gender = view.findViewById(R.id.accountGender);
         DOB = view.findViewById(R.id.accountDOB);
+        major = view.findViewById(R.id.accountMajor);
         tutorPost = view.findViewById(R.id.accountNumOfTutors);
         studentPost = view.findViewById(R.id.accountNumOfStudents);
 
@@ -71,6 +73,7 @@ public class MyAccountFragment extends Fragment {
             email.setText(personEmail);
             gender.setText(userDetails.get(0));
             DOB.setText(userDetails.get(1));
+            major.setText(userDetails.get(2));
         }
 
         //Sign out and jump to login page

@@ -104,10 +104,8 @@ public class App {
             Statement stmt = conn.createStatement();
             ResultSet rs = stmt.executeQuery(sql);
             String a = rs.getString(1);
-            Log.d("Print ResultSet", a);
             Boolean boolReturn = rs.getBoolean(1);
             conn.close();
-
             return (boolReturn);
         } catch (SQLException e) {
             System.out.println(e.getMessage());
@@ -115,9 +113,52 @@ public class App {
         }
 
     }
+    public int find_major_id(String major, Context context) {
+        // Function to find major id inside database.
 
-    public Boolean addUser(String username, String email,String gender, String birthday, int show_gender, int major_id, Context context) {
+        String sql = String.format("SELECT major_id FROM Major WHERE major LIKE '%s'", major);
+        try {
+            Connection conn = this.connect(context);
+            Statement stmt = conn.createStatement();
+            ResultSet rs = stmt.executeQuery(sql);
+            int a = rs.getInt(1);
+            Log.d("MAJOR ID FROM DB ", String.valueOf(a));
+            conn.close();
+
+            return (a);
+        } catch (SQLException e) {
+            Log.d("find_major_id error",e.getMessage());
+            return 1; //Academic English Studies
+        }
+
+    }
+
+    public String find_major(int major_id, Context context){
+        String sql = String.format("SELECT major FROM Major WHERE major_id LIKE %d", major_id);
+        try {
+            Connection conn = this.connect(context);
+            Statement stmt = conn.createStatement();
+            ResultSet rs = stmt.executeQuery(sql);
+            Log.d("SQL Exe == ", sql);
+            String a = "";
+            if (rs.next()) {
+                a = rs.getString(1);
+            }
+            //Log.d("FIND MAJOR PRINT ", a);
+            conn.close();
+            return a;
+        }
+        catch (SQLException e){
+            Log.d("find_major error : ",e.getMessage());
+            return "";
+        }
+    }
+
+
+    public Boolean addUser(String username, String email,String gender, String birthday, int show_gender, String major, Context context) {
         // Function to add user to the db
+        int major_id = this.find_major_id(major,context);
+
         String sql = String.format("INSERT INTO users VALUES ('%s', '%s', '%s', '%s', '%d', '%d')", username, email,gender, birthday,show_gender, major_id);
         System.out.print(sql);
         try {
@@ -125,6 +166,7 @@ public class App {
                 Connection conn = this.connect(context);
                 conn.setAutoCommit(false);
                 Statement stmt = conn.createStatement();
+                Log.d("ADD USER IS NOT WORKING ", sql);
                 stmt.execute(sql);
                 conn.commit();
                 conn.close();
@@ -225,6 +267,7 @@ public class App {
                 while (rs.next()) {
                     return_list.add(rs.getString("gender"));
                     return_list.add(rs.getString("birthday"));
+                    return_list.add(this.find_major(rs.getInt("major_id"),context));
                 }
                 conn.close();
 

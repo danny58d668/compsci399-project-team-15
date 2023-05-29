@@ -76,7 +76,7 @@ public class createUserActivity extends AppCompatActivity {
         ArrayList<ArrayList<String>> majors = majorsApp.getAllMajors(contxt);
         ArrayList<String> allMajorsName = new ArrayList<>();
 
-        RadioGroup display_gender = findViewById(R.id.gender_display);
+
         //get user id
         gso = new GoogleSignInOptions.Builder(GoogleSignInOptions.DEFAULT_SIGN_IN).requestEmail().build();
         gsc = GoogleSignIn.getClient(this,gso);
@@ -87,45 +87,31 @@ public class createUserActivity extends AppCompatActivity {
         user_data[1] = email;
         //Log.d("birthday=======  ", user_data[3]);
 
-        Spinner gender = findViewById(R.id.gender_spinner);
-        ArrayAdapter<CharSequence> adapter = ArrayAdapter.createFromResource(this, R.array.gender_list, android.R.layout.simple_spinner_item);
-        adapter.setDropDownViewResource(android.R.layout.simple_spinner_dropdown_item);
-        gender.setAdapter(adapter);
-        gender.setOnItemSelectedListener(new AdapterView.OnItemSelectedListener() {
-            @Override
-            public void onItemSelected(AdapterView<?> parent, View view, int position, long id) {
-                String gender_str = parent.getItemAtPosition(position).toString();
-                Log.d("create user gender==  ", gender_str);
-                user_data[2] = gender_str;
-            }
-            @Override
-            public void onNothingSelected(AdapterView<?> parent) {
-                // Handle the case where no item is selected
-            }
-        });
-
         //Log display gender option
+        RadioGroup display_gender = findViewById(R.id.gender_display);
         int selectedId = display_gender.getCheckedRadioButtonId();
         RadioButton selectedRadioButton = findViewById(selectedId);
-        String gender_text = selectedRadioButton.getText().toString();
+        String gender_bool = selectedRadioButton.getText().toString();
         String yes = "Yes";
-        Boolean display_gender_boo = gender_text.equals(yes);
+        Boolean display_gender_boo = gender_bool.equals(yes);
         user_data[4] = String.valueOf(display_gender_boo ? 1 : 0);
-        Log.d("GENDER OPTION ID ==== ", gender_text);
+        Log.d("GENDER OPTION ID ==== ", gender_bool);
         Log.d("GENDER OPTION BOOLEAN ==== ", String.valueOf(display_gender_boo));
 
+        RadioGroup gender_selection = findViewById(R.id.gender_selection);
+        int gender_id = gender_selection.getCheckedRadioButtonId();
+        RadioButton gender = findViewById(gender_id);
+        String gender_text = gender.getText().toString();
+        Log.d("GENDERRRRRRRRRRRRRRRRRRRRRR ", gender_text);
+        user_data[2] = gender_text;
         // here do major
         extracteMajorNames(majors, allMajorsName);
-
         AutoCompleteTextView editText = findViewById(R.id.major1AutoCompleteTextView);
+
         //setup adapter
         ArrayAdapter<String> majorAdapter = new ArrayAdapter<String>(this, android.R.layout.simple_list_item_1, allMajorsName);
         editText.setAdapter(majorAdapter);
 
-        // getuser input
-
-        String input = editText.getText().toString();
-        System.out.println(input);
         //EditText major = findViewById(R.id.major_input);
         //user_data[5] = major.getText().toString();
 
@@ -137,7 +123,14 @@ public class createUserActivity extends AppCompatActivity {
                 Intent i = new Intent(createUserActivity.this, MainActivity.class);
                 Context context = getBaseContext();
                 App create = new App(context);
-                create.addUser(user_data[0], user_data[1], user_data[2], user_data[3], Integer.parseInt(user_data[4]), Integer.parseInt(user_data[5]),context);
+
+
+                // get major input
+                String major = editText.getText().toString();
+                user_data[5] = major;
+                Log.d("MAJOOOOOOOOOOOOOOOOOOOOOR", major);
+                Log.d("CREATE USER TEST PRINt USER_DATA   :", String.format("userID  %s | EMAIL %s |GENDER  %s |DOB %s |SHOWGENDER %d |MAJOR %s ",user_data[0], user_data[1], user_data[2], user_data[3], Integer.parseInt(user_data[4]),user_data[5]));
+                create.addUser(user_data[0], user_data[1], user_data[2], user_data[3], Integer.parseInt(user_data[4]),user_data[5] ,context);
                 startActivity(i);
             }
         });
