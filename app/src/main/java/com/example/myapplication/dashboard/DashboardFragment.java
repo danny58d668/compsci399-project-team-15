@@ -1,6 +1,7 @@
 package com.example.myapplication.dashboard;
 import android.content.Context;
 import android.os.Bundle;
+import android.util.Log;
 import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
@@ -63,9 +64,10 @@ public class DashboardFragment extends Fragment implements RecyclerViewInterface
 
     private void setUpList(ArrayList<ArrayList<String>> selectAll_result) {
         postTModels.clear();
+        Log.d("DASHBOARD FRAGMENT PRINT FIRST LINE OF SELECTALL   ", "RESULT ++++");
         for (int i = 0; i < selectAll_result.size() ; i++) {
             postTModels.add(new PostTModel(selectAll_result.get(i).get(0), selectAll_result.get(i).get(1),
-                    selectAll_result.get(i).get(2), selectAll_result.get(i).get(3), selectAll_result.get(i).get(4)));
+                    selectAll_result.get(i).get(2), selectAll_result.get(i).get(3), selectAll_result.get(i).get(4), selectAll_result.get(i).get(5), selectAll_result.get(i).get(6)));
         }
     }
     @Override
@@ -77,12 +79,13 @@ public class DashboardFragment extends Fragment implements RecyclerViewInterface
     @Override
     public void onRowClick(int position) {
         Intent intent = new Intent(getActivity(), ItemDisplayed.class);
-
         intent.putExtra("Name: ", postTModels.get(position).getName());
         intent.putExtra("Description: ", postTModels.get(position).getDesc());
         intent.putExtra("Location: ", postTModels.get(position).getLoc());
         intent.putExtra("Date&Time: ", postTModels.get(position).getTime());
         intent.putExtra("Posted by: ", postTModels.get(position).getRole());
+        intent.putExtra("Post_ID", postTModels.get(position).getPost_id());
+        intent.putExtra("User_id", postTModels.get(position).getUser_id());
         startActivity(intent);
     }
 }

@@ -4,6 +4,7 @@ import android.annotation.SuppressLint;
 import android.content.Context;
 import android.content.Intent;
 import android.os.Bundle;
+import android.util.Log;
 import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
@@ -93,7 +94,7 @@ public class SearchFragment extends Fragment implements RecyclerViewInterface {
     private void setUpList(ArrayList<ArrayList<String>> selectAll_result) {
         for (int i = 0; i < selectAll_result.size() ; i++) {
             postTModels.add(new PostTModel(selectAll_result.get(i).get(0), selectAll_result.get(i).get(1),
-                    selectAll_result.get(i).get(2), selectAll_result.get(i).get(3), selectAll_result.get(i).get(4)));
+                    selectAll_result.get(i).get(2), selectAll_result.get(i).get(3), selectAll_result.get(i).get(4), selectAll_result.get(i).get(5), selectAll_result.get(i).get(6)));
         }
     }
 
@@ -114,6 +115,8 @@ public class SearchFragment extends Fragment implements RecyclerViewInterface {
         intent.putExtra("Location: ", postTModels.get(position).getLoc());
         intent.putExtra("Date&Time: ", postTModels.get(position).getTime());
         intent.putExtra("Posted by: ", postTModels.get(position).getRole());
+        intent.putExtra("Post_ID: ", postTModels.get(position).getPost_id());
+        intent.putExtra("User_ID: ", postTModels.get(position).getUser_id());
         startActivity(intent);
     }
 }

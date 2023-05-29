@@ -10,26 +10,16 @@ import android.widget.EditText;
 import android.widget.RadioButton;
 import android.widget.RadioGroup;
 import android.widget.Spinner;
-import android.widget.TextView;
 import android.widget.Toast;
 import androidx.appcompat.app.AppCompatActivity;
 import androidx.fragment.app.Fragment;
 import androidx.fragment.app.FragmentTransaction;
-import com.example.myapplication.App;
-
 import com.example.myapplication.dashboard.DashboardFragment;
 //Pull userID
 import com.google.android.gms.auth.api.signin.GoogleSignIn;
 import com.google.android.gms.auth.api.signin.GoogleSignInAccount;
 import com.google.android.gms.auth.api.signin.GoogleSignInClient;
 import com.google.android.gms.auth.api.signin.GoogleSignInOptions;
-
-import java.util.ArrayList;
-// auth on course number, valid course ids
-//UI design
-//instructions on UI tool tip
-//dashboard UI, different in header/color
-
 
 public class createPostActivity extends AppCompatActivity {
     GoogleSignInOptions gso;

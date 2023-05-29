@@ -1,19 +1,14 @@
 package com.example.myapplication;
-import android.Manifest;
-import android.content.ContentValues;
 import android.content.Context;
 
 import java.io.File;
-import java.sql.*;
 import java.util.ArrayList;
-import java.util.List;
 import java.sql.Connection;
 import java.sql.DriverManager;
 import java.sql.ResultSet;
 import java.sql.SQLException;
 import java.sql.Statement;
-import java.util.ArrayList;
-import android.content.Context;
+
 import android.util.Log;
 
 public class App {
@@ -155,14 +150,14 @@ public class App {
     }
 
 
-    public Boolean addUser(String username, String email,String gender, String birthday, int show_gender, String major, Context context) {
+    public void addUser(String username, String email, String gender, String birthday, int show_gender, String major, Context context) {
         // Function to add user to the db
         int major_id = this.find_major_id(major,context);
 
         String sql = String.format("INSERT INTO users VALUES ('%s', '%s', '%s', '%s', '%d', '%d')", username, email,gender, birthday,show_gender, major_id);
         System.out.print(sql);
         try {
-            if (findUser(email,context) == false) {
+            if (!findUser(email, context)) {
                 Connection conn = this.connect(context);
                 conn.setAutoCommit(false);
                 Statement stmt = conn.createStatement();
@@ -170,14 +165,11 @@ public class App {
                 stmt.execute(sql);
                 conn.commit();
                 conn.close();
-                return true;
             }
             else{
-                return false;
             }
         } catch (SQLException e) {
             System.out.println(e.getMessage());
-            return false;
         }
 
     }
@@ -192,15 +184,15 @@ public class App {
             // loop through the result set
             while (rs.next()) {
                 ArrayList<String> sub_list = new ArrayList<>();
-                //sub_list.add(rs.getString("post_id"));
-                //sub_list.add(rs.getString("user_id"));
                 sub_list.add(rs.getString("subject"));
                 sub_list.add(rs.getString("description"));
                 sub_list.add(rs.getString("location"));
                 sub_list.add(rs.getString("time"));
                 sub_list.add(rs.getString("tutor"));
-                return_list.add(sub_list);
+                sub_list.add(rs.getString("post_id"));
+                sub_list.add(rs.getString("user_id"));
                 //System.out.println(rs.getString("post_id"));
+                return_list.add(sub_list);
             }
             conn.close();
 

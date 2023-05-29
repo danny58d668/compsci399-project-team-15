@@ -69,13 +69,12 @@ public class createUserActivity extends AppCompatActivity {
     }
     public void create_user(View v){
         //setup the connection from database
-        Context contxt = getBaseContext();
-        App majorsApp = new App(contxt);
+        Context context = getBaseContext();
+        App majorsApp = new App(context);
 
         //call allMajors from database
-        ArrayList<ArrayList<String>> majors = majorsApp.getAllMajors(contxt);
+        ArrayList<ArrayList<String>> majors = majorsApp.getAllMajors(context);
         ArrayList<String> allMajorsName = new ArrayList<>();
-
 
         //get user id
         gso = new GoogleSignInOptions.Builder(GoogleSignInOptions.DEFAULT_SIGN_IN).requestEmail().build();
@@ -123,7 +122,6 @@ public class createUserActivity extends AppCompatActivity {
                 Intent i = new Intent(createUserActivity.this, MainActivity.class);
                 Context context = getBaseContext();
                 App create = new App(context);
-
 
                 // get major input
                 String major = editText.getText().toString();
