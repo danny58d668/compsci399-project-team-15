@@ -100,7 +100,14 @@
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content">
 
-                <androidx.appcompat.widget.SearchView
+                <AutoCompleteTextView
+                    android:id="@+id/major1AutoCompleteTextView"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:hint="Type Your Major"
+                    android:completionThreshold="1"
+                    />
+               <!-- <androidx.appcompat.widget.SearchView
                     android:id="@+id/major_input"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
@@ -113,8 +120,10 @@
                     android:layout_height="wrap_content"
                     android:layout_alignTop="@id/course_list"
                     android:layout_alignEnd="@id/course_list"
-                    android:layout_alignBottom="@id/course_list" />
+                    android:layout_alignBottom="@id/course_list" />-->
             </RelativeLayout>
+
+
         </LinearLayout>
 
 

@@ -11,6 +11,7 @@ import android.util.Log;
 import android.view.View;
 import android.widget.AdapterView;
 import android.widget.ArrayAdapter;
+import android.widget.AutoCompleteTextView;
 import android.widget.Button;
 import android.widget.DatePicker;
 import android.widget.EditText;
@@ -18,10 +19,13 @@ import android.widget.RadioButton;
 import android.widget.RadioGroup;
 import android.widget.Spinner;
 
+import com.example.myapplication.search.PostTModel;
 import com.google.android.gms.auth.api.signin.GoogleSignIn;
 import com.google.android.gms.auth.api.signin.GoogleSignInAccount;
 import com.google.android.gms.auth.api.signin.GoogleSignInClient;
 import com.google.android.gms.auth.api.signin.GoogleSignInOptions;
+
+import java.util.ArrayList;
 
 public class createUserActivity extends AppCompatActivity {
     GoogleSignInOptions gso;
@@ -32,6 +36,10 @@ public class createUserActivity extends AppCompatActivity {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_create_user);
         Button mDatePickerButton = findViewById(R.id.datePickerButton);
+
+        // Paste here
+
+
         mDatePickerButton.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View view) {
@@ -39,6 +47,11 @@ public class createUserActivity extends AppCompatActivity {
                 int year = calendar.get(Calendar.YEAR);
                 int month = calendar.get(Calendar.MONTH);
                 int day = calendar.get(Calendar.DAY_OF_MONTH);
+
+                // copy this to make major work
+                create_user(view);
+                // untill here
+
                 DatePickerDialog datePickerDialog = new DatePickerDialog(
                         createUserActivity.this,
                         new DatePickerDialog.OnDateSetListener() {
@@ -55,6 +68,13 @@ public class createUserActivity extends AppCompatActivity {
 
     }
     public void create_user(View v){
+        //setup the connection from database
+        Context contxt = getBaseContext();
+        App majorsApp = new App(contxt);
+
+        //call allMajors from database
+        ArrayList<ArrayList<String>> majors = majorsApp.getAllMajors(contxt);
+        ArrayList<String> allMajorsName = new ArrayList<>();
 
         RadioGroup display_gender = findViewById(R.id.gender_display);
         //get user id
@@ -94,9 +114,20 @@ public class createUserActivity extends AppCompatActivity {
         Log.d("GENDER OPTION ID ==== ", gender_text);
         Log.d("GENDER OPTION BOOLEAN ==== ", String.valueOf(display_gender_boo));
 
+        // here do major
+        extracteMajorNames(majors, allMajorsName);
 
-        EditText major = findViewById(R.id.major_input);
-        user_data[5] = major.getText().toString();
+        AutoCompleteTextView editText = findViewById(R.id.major1AutoCompleteTextView);
+        //setup adapter
+        ArrayAdapter<String> majorAdapter = new ArrayAdapter<String>(this, android.R.layout.simple_list_item_1, allMajorsName);
+        editText.setAdapter(majorAdapter);
+
+        // getuser input
+
+        String input = editText.getText().toString();
+        System.out.println(input);
+        //EditText major = findViewById(R.id.major_input);
+        //user_data[5] = major.getText().toString();
 
         //save to DB and jump to dashboard
         Button button = (Button) findViewById(R.id.save_register_btn);
@@ -112,6 +143,12 @@ public class createUserActivity extends AppCompatActivity {
         });
 
 
+    }
+
+    private void extracteMajorNames(ArrayList<ArrayList<String>> majors, ArrayList<String> allMajorsName) {
+        for (int i = 0; i < majors.size(); i++){
+            allMajorsName.add(majors.get(i).get(1));
+        }
     }
 
 }
