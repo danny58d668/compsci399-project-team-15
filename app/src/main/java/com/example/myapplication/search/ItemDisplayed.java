@@ -36,7 +36,7 @@ public class ItemDisplayed extends AppCompatActivity {
         dDes.setText("Description: " + des);
         dLoc.setText("Location: " + loc);
         dTime.setText("Date & Time: " + time);
-        if(role.equals("1")){
+        if(role != null && role.equals("1")){
             dRole.setText("Posted by: Tutor");
             dImage.setImageResource(R.drawable.icons8_training_64);
 

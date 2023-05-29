@@ -55,6 +55,7 @@ dependencies {
     implementation 'com.google.android.gms:play-services-auth:20.4.1'
     implementation 'com.google.android.material:material:1.4.0'
     implementation 'androidx.preference:preference:1.1.1'
+    implementation files ('libs/sqlitejdbc.jar')
 
     //implementation files('com/example/myapplication/StudyPalDB.db')
 

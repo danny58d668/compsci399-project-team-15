@@ -100,7 +100,7 @@
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content">
 
-                <EditText
+                <androidx.appcompat.widget.SearchView
                     android:id="@+id/major_input"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"

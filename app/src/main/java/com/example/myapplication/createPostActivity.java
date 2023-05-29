@@ -25,6 +25,11 @@ import com.google.android.gms.auth.api.signin.GoogleSignInClient;
 import com.google.android.gms.auth.api.signin.GoogleSignInOptions;
 
 import java.util.ArrayList;
+// auth on course number, valid course ids
+//UI design
+//instructions on UI tool tip
+//dashboard UI, different in header/color
+
 
 public class createPostActivity extends AppCompatActivity {
     GoogleSignInOptions gso;

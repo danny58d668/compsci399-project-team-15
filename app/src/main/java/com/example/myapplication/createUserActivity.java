@@ -94,6 +94,7 @@ public class createUserActivity extends AppCompatActivity {
         Log.d("GENDER OPTION ID ==== ", gender_text);
         Log.d("GENDER OPTION BOOLEAN ==== ", String.valueOf(display_gender_boo));
 
+
         EditText major = findViewById(R.id.major_input);
         user_data[5] = major.getText().toString();
 
