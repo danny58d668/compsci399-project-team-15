@@ -37,9 +37,6 @@ public class createUserActivity extends AppCompatActivity {
         setContentView(R.layout.activity_create_user);
         Button mDatePickerButton = findViewById(R.id.datePickerButton);
 
-        // Paste here
-
-
         mDatePickerButton.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View view) {
@@ -47,11 +44,6 @@ public class createUserActivity extends AppCompatActivity {
                 int year = calendar.get(Calendar.YEAR);
                 int month = calendar.get(Calendar.MONTH);
                 int day = calendar.get(Calendar.DAY_OF_MONTH);
-
-                // copy this to make major work
-                create_user(view);
-                // untill here
-
                 DatePickerDialog datePickerDialog = new DatePickerDialog(
                         createUserActivity.this,
                         new DatePickerDialog.OnDateSetListener() {
@@ -65,10 +57,6 @@ public class createUserActivity extends AppCompatActivity {
                 user_data[3] = String.format("%d/%d/%d", day, month, year);
             }
         });
-
-    }
-    public void create_user(View v){
-        //setup the connection from database
         Context context = getBaseContext();
         App majorsApp = new App(context);
 
@@ -101,15 +89,15 @@ public class createUserActivity extends AppCompatActivity {
         int gender_id = gender_selection.getCheckedRadioButtonId();
         RadioButton gender = findViewById(gender_id);
         String gender_text = gender.getText().toString();
-        Log.d("GENDERRRRRRRRRRRRRRRRRRRRRR ", gender_text);
+        Log.d("GENDER ", gender_text);
         user_data[2] = gender_text;
+
         // here do major
         extracteMajorNames(majors, allMajorsName);
-        AutoCompleteTextView editText = findViewById(R.id.major1AutoCompleteTextView);
-
+        AutoCompleteTextView major_list = findViewById(R.id.major1AutoCompleteTextView);
         //setup adapter
         ArrayAdapter<String> majorAdapter = new ArrayAdapter<String>(this, android.R.layout.simple_list_item_1, allMajorsName);
-        editText.setAdapter(majorAdapter);
+        major_list.setAdapter(majorAdapter);
 
         //EditText major = findViewById(R.id.major_input);
         //user_data[5] = major.getText().toString();
@@ -124,7 +112,7 @@ public class createUserActivity extends AppCompatActivity {
                 App create = new App(context);
 
                 // get major input
-                String major = editText.getText().toString();
+                String major = major_list.getText().toString();
                 user_data[5] = major;
                 Log.d("MAJOOOOOOOOOOOOOOOOOOOOOR", major);
                 Log.d("CREATE USER TEST PRINt USER_DATA   :", String.format("userID  %s | EMAIL %s |GENDER  %s |DOB %s |SHOWGENDER %d |MAJOR %s ",user_data[0], user_data[1], user_data[2], user_data[3], Integer.parseInt(user_data[4]),user_data[5]));
@@ -132,8 +120,6 @@ public class createUserActivity extends AppCompatActivity {
                 startActivity(i);
             }
         });
-
-
     }
 
     private void extracteMajorNames(ArrayList<ArrayList<String>> majors, ArrayList<String> allMajorsName) {

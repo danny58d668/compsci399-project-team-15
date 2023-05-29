@@ -286,8 +286,6 @@ public class App {
             return return_list;
         }
 
-
-
         // get all the data from Major table
         public ArrayList<ArrayList<String>> getAllMajors(Context context){
             ArrayList<ArrayList<String>> return_list = new ArrayList<>();
@@ -300,7 +298,6 @@ public class App {
                 // loop through the result set
                 while (rs.next()) {
                     ArrayList<String> sub_list = new ArrayList<>();
-
                     sub_list.add(rs.getString("major_id"));
                     sub_list.add(rs.getString("major"));
                     return_list.add(sub_list);
@@ -312,5 +309,22 @@ public class App {
             }
             return return_list;
         }
+    public ArrayList<String> get_course_name(Context context){
+        ArrayList<String> return_list = new ArrayList<>();
+        String sql = "SELECT * FROM courses";
+        try {
+            Connection conn = this.connect(context);
+            Statement stmt = conn.createStatement();
+            ResultSet rs = stmt.executeQuery(sql);
+            // loop through the result set
+            while (rs.next()) {
+                return_list.add(rs.getString("course_id"));
+            }
+            conn.close();
 
+        } catch (SQLException e) {
+            System.out.println(e.getMessage());
+        }
+        return return_list;
+    }
     }
