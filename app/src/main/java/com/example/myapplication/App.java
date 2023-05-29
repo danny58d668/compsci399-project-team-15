@@ -225,7 +225,24 @@ public class App {
 
         }
     }
-        public ArrayList<ArrayList<String>> get_user_post_data(String user_id_input, Context context){
+    public void delete_post(Context context,int post_id, String user_id) {
+
+        String sql = String.format("DELETE FROM posts where post_id like %d AND user_id LIKE '%s'", post_id, user_id);
+        try {
+            Connection conn = this.connect(context);
+            Statement stmt = conn.createStatement();
+            stmt.execute(sql);
+            conn.commit();
+            conn.close();
+            Log.d("DELETED POST FROM  ", String.format("%d by %s", user_id, post_id));
+        } catch (SQLException e) {
+            System.out.println(e.getMessage());
+
+        }
+    }
+
+
+    public ArrayList<ArrayList<String>> get_user_post_data(String user_id_input, Context context){
             //1 for tutor, 0 for student
             //column called tutor
             ArrayList<ArrayList<String>> return_list = new ArrayList<>();

@@ -45,9 +45,7 @@
         <activity
             android:name=".createUserActivity"
             android:exported="true" />
-        <activity
-            android:name=".courseEditActivity"
-            android:exported="true" />
+
         <activity
             android:name=".createPostActivity"
             android:exported="true" />

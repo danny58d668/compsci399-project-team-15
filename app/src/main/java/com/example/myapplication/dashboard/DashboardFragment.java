@@ -58,25 +58,6 @@ public class DashboardFragment extends Fragment implements RecyclerViewInterface
         recyclerView.setAdapter(adapter);
         GridLayoutManager gridLayoutManager = new GridLayoutManager(context, 2);
         recyclerView.setLayoutManager(gridLayoutManager);
-        //recyclerView.setLayoutManager(new LinearLayoutManager(context));
-        // Set up post list
-        /*Context context = getContext();
-        App course = new App(context);
-        ArrayList<ArrayList<String>> selectAll_result = course.get_post(context);
-        listView = view.findViewById(R.id.post_list);
-        List<String> posts = new ArrayList<>();
-
-        for (int i = 0; i < selectAll_result.size() ; i++) {
-            posts.add(selectAll_result.get(i).get(0));
-            posts.add(selectAll_result.get(i).get(1));
-            posts.add(selectAll_result.get(i).get(2));
-            posts.add(selectAll_result.get(i).get(3));
-        }
-
-        //display posts
-        ArrayAdapter<String> adapter = new ArrayAdapter<String>(getContext(), android.R.layout.simple_list_item_1, posts);
-        listView.setAdapter(adapter);*/
-
         return root;
     }
 

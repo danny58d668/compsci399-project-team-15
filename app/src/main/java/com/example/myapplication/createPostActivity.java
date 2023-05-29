@@ -120,7 +120,6 @@ public class createPostActivity extends AppCompatActivity {
                     Context context = getBaseContext();
                     App post = new App(context);
                     post.create_post(context, user_id, course_number, description_str, location_str,weekday_str[0], gender_text);
-
                     finish();
                 }
             }
