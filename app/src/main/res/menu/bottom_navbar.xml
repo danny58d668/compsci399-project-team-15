@@ -1,30 +1,22 @@
 <?xml version="1.0" encoding="utf-8"?>
 <menu xmlns:android="http://schemas.android.com/apk/res/android">
 
+
     <item
-        android:id="@+id/menuHome"
-        android:enabled="true"
-        android:icon="@drawable/home"
-        android:title="Home"
+        android:id="@+id/navigation_dashboard"
+        android:icon="@drawable/dashboard"
+        android:title="Dashboard"/>
+    <item
+        android:id="@+id/navigation_search"
+        android:icon="@drawable/search"
+        android:title="Search"/>
+
+    <item
+        android:id="@+id/navigation_my_account"
+        android:icon="@drawable/user"
+        android:title="Account"
         />
 
-    <item
-        android:id="@+id/menuCalendar"
-        android:enabled="true"
-        android:icon="@drawable/calendar"
-        android:title="Calendar"/>
-
-    <item
-        android:id="@+id/menuInbox"
-        android:enabled="true"
-        android:icon="@drawable/notification"
-        android:title="Inbox"/>
-
-    <item
-        android:id="@+id/mm"
-        android:enabled="true"
-        android:icon="@drawable/notification"
-        android:title="dd"
-        />
-
+<!-- android:enabled="true" -->
 </menu>
+

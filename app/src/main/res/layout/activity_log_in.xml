@@ -23,8 +23,8 @@
 
             <ImageView
                 android:id="@+id/imageView"
-                android:layout_width="373dp"
-                android:layout_height="446dp"
+                android:layout_width="364dp"
+                android:layout_height="179dp"
                 android:src="@drawable/logo"
                 app:layout_constraintBottom_toBottomOf="parent"
                 app:layout_constraintStart_toStartOf="parent"
@@ -32,105 +32,15 @@
                 app:layout_constraintVertical_bias="1.0" />
 
         </androidx.constraintlayout.widget.ConstraintLayout>
-
-        <!--- text logo -->
-<!--        <TextView-->
-<!--            android:layout_width="match_parent"-->
-<!--            android:layout_height="wrap_content"-->
-<!--            android:text="StudyPal"-->
-<!--            android:textAlignment="center"-->
-<!--            android:textColor="#000080"-->
-<!--            android:fontFamily="@font/comfortaa"-->
-<!--            android:textSize="50dp"-->
-<!--            android:layout_marginTop="40dp"/>-->
-
-        <!---email-->
-       <!-- <com.google.android.material.textfield.TextInputLayout
-            android:id="@+id/etSignInEmail"
+        <TextView
+            android:id="@+id/textView"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
-            android:hint="Email"
-            android:layout_marginTop="36dp">
-
-            <com.google.android.material.textfield.TextInputEditText
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:fontFamily="@font/comfortaa"
-                android:textColor="@color/black"
-                android:inputType="textEmailAddress"
-                android:singleLine="true"/>
-
-        </com.google.android.material.textfield.TextInputLayout>
-
-        &lt;!&ndash;-pw&ndash;&gt;
-        <com.google.android.material.textfield.TextInputLayout
-            android:id="@+id/etSignInPassword"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
-            android:hint="Password"
-            app:passwordToggleEnabled="true"
-            android:layout_marginTop="16dp">
-
-            <com.google.android.material.textfield.TextInputEditText
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:fontFamily="@font/comfortaa"
-                android:textColor="@color/black"
-                android:inputType="text"
-                android:singleLine="true"/>
-
-        </com.google.android.material.textfield.TextInputLayout>-->
-
-        <!---signin-->
-        <!--<FrameLayout
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:layout_marginTop="50dp">
-
-            <ProgressBar
-                android:id="@+id/signInProgressBar"
-                android:layout_width="50dp"
-                android:layout_height="50dp"
-                android:layout_gravity="center_horizontal"
-                android:visibility="invisible"/>
-
-            <com.google.android.material.button.MaterialButton
-                android:id="@+id/btnSignIn"
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:backgroundTint="#000080"
-                android:fontFamily="@font/comfortaa"
-                android:paddingStart="20dp"
-                android:paddingTop="10dp"
-                android:paddingEnd="20dp"
-                android:paddingBottom="20dp"
-                android:text="Sign In"
-                app:cornerRadius="10dp"
-                android:onClick="signIn"/>
-
-        </FrameLayout>-->
-
-        <LinearLayout
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:orientation="horizontal"
-            android:layout_marginTop="5dp"
-            android:gravity="center">
-
-            <TextView
-                android:id="@+id/textView"
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:layout_weight="1"
-                android:text="Please sign in with your University email"
-                android:textStyle="bold"
-                android:gravity="center"
-                android:textColor="@color/black"/>
-
-        </LinearLayout>
-
+            android:text="Please login with university email"
+            android:textSize="17dp"
+            android:gravity="center"
+            android:textStyle="bold"/>
+        <!--Google login-->
         <FrameLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
@@ -142,7 +52,17 @@
                 android:layout_height="50dp"
                 android:layout_gravity="center_horizontal"
                 android:visibility="invisible"/>
-
+            <Button
+                android:id="@+id/btnGoogleSignIn"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_margin="16dp"
+                android:background="@color/google_blue"
+                android:text="Sign in with Google"
+                android:drawableStart="@drawable/ic_add"
+                android:textColor="#ffffff"
+                android:textSize="16sp" />
+            <!--
             <com.google.android.material.button.MaterialButton
                 android:id="@+id/btnGoogleSignIn"
                 android:layout_width="match_parent"
@@ -155,58 +75,13 @@
                 android:paddingBottom="20dp"
                 android:text="Google Sign In"
                 app:cornerRadius="10dp"
-                android:onClick="signIn"/>
-
+                android:onClick="signIn"/>  -->
         </FrameLayout>
 
-        <!--forgot pw-->
-        <!--<LinearLayout
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:orientation="horizontal"
-            android:layout_marginTop="5dp"
-            android:gravity="center">
 
-            <TextView
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:text="Forgot your password?"
-                android:textColor="@color/black"
-                android:fontFamily="@font/comfortaa"
-                android:textSize="14sp"
-                android:onClick="forgotPw"/>
 
-        </LinearLayout>-->
 
-        <!--&lt;!&ndash;-bottom&ndash;&gt;
-        <LinearLayout
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:orientation="horizontal"
-            android:layout_marginTop="32dp"
-            android:gravity="center">
 
-            <TextView
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:text="Don't have an account?"
-                android:textColor="@color/black"
-                android:fontFamily="@font/comfortaa"
-                android:textSize="14sp"/>
-
-            <TextView
-                android:id="@+id/txtSignUp"
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:layout_marginStart="10dp"
-                android:clickable="true"
-                android:fontFamily="@font/comfortaa"
-                android:onClick="goToSignUp"
-                android:text="Sign up"
-                android:textColor="#FF0000"
-                android:textSize="14sp" />
-
-        </LinearLayout>-->
 
     </LinearLayout>
 
