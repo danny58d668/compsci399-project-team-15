@@ -72,25 +72,36 @@ public class createUserActivity extends AppCompatActivity {
         String user_id = email.substring(0,email.indexOf("@"));
         user_data[0] = user_id;
         user_data[1] = email;
-        //Log.d("birthday=======  ", user_data[3]);
+
 
         //Log display gender option
         RadioGroup display_gender = findViewById(R.id.gender_display);
-        int selectedId = display_gender.getCheckedRadioButtonId();
-        RadioButton selectedRadioButton = findViewById(selectedId);
-        String gender_bool = selectedRadioButton.getText().toString();
-        String yes = "Yes";
-        Boolean display_gender_boo = gender_bool.equals(yes);
-        user_data[4] = String.valueOf(display_gender_boo ? 1 : 0);
-        Log.d("GENDER OPTION ID ==== ", gender_bool);
-        Log.d("GENDER OPTION BOOLEAN ==== ", String.valueOf(display_gender_boo));
+        display_gender.setOnCheckedChangeListener(new RadioGroup.OnCheckedChangeListener() {
+            @Override
+            public void onCheckedChanged(RadioGroup group, int checkedId) {
+                RadioButton radioButton = findViewById(checkedId);
+                String selectedValue = radioButton.getText().toString();
+                // Use the selectedValue as needed
+                Log.d("display gender radio btn: ", selectedValue);
+                String yes = "Yes";
+                Boolean display_gender_boo = selectedValue.equals(yes);
+                user_data[4] = String.valueOf(display_gender_boo ? 1 : 0);
+            }
+        });
 
         RadioGroup gender_selection = findViewById(R.id.gender_selection);
-        int gender_id = gender_selection.getCheckedRadioButtonId();
-        RadioButton gender = findViewById(gender_id);
-        String gender_text = gender.getText().toString();
-        Log.d("GENDER ", gender_text);
-        user_data[2] = gender_text;
+        gender_selection.setOnCheckedChangeListener(new RadioGroup.OnCheckedChangeListener() {
+            @Override
+            public void onCheckedChanged(RadioGroup group, int checkedId) {
+                RadioButton radioButton = findViewById(checkedId);
+                String selectedValue = radioButton.getText().toString();
+                // Use the selectedValue as needed
+                Log.d("select gender radio btn: ", selectedValue);
+                user_data[2] = selectedValue;
+            }
+        });
+
+
 
         // here do major
         extracteMajorNames(majors, allMajorsName);
@@ -99,8 +110,6 @@ public class createUserActivity extends AppCompatActivity {
         ArrayAdapter<String> majorAdapter = new ArrayAdapter<String>(this, android.R.layout.simple_list_item_1, allMajorsName);
         major_list.setAdapter(majorAdapter);
 
-        //EditText major = findViewById(R.id.major_input);
-        //user_data[5] = major.getText().toString();
 
         //save to DB and jump to dashboard
         Button button = (Button) findViewById(R.id.save_register_btn);
