@@ -22,6 +22,10 @@ import java.util.ArrayList;
 import com.example.myapplication.search.ItemDisplayed;
 import com.example.myapplication.search.PostTModel;
 import com.example.myapplication.search.RecyclerViewInterface;
+import com.google.android.gms.auth.api.signin.GoogleSignIn;
+import com.google.android.gms.auth.api.signin.GoogleSignInAccount;
+import com.google.android.gms.auth.api.signin.GoogleSignInClient;
+import com.google.android.gms.auth.api.signin.GoogleSignInOptions;
 
 public class DashboardFragment extends Fragment implements RecyclerViewInterface {
 
@@ -29,6 +33,9 @@ public class DashboardFragment extends Fragment implements RecyclerViewInterface
     //private ListView listView;
     ArrayList<PostTModel> postTModels = new ArrayList<>();
     Post_Dash_RecyclerViewAdapter adapter;
+    GoogleSignInOptions gso;
+    GoogleSignInClient gsc;
+
     public View onCreateView(@NonNull LayoutInflater inflater, ViewGroup container, Bundle savedInstanceState) {
 
         binding = FragmentDashboardBinding.inflate(inflater, container, false);
@@ -43,6 +50,8 @@ public class DashboardFragment extends Fragment implements RecyclerViewInterface
                 startActivity(i);
             }
         });
+
+
 
         //setup connection
         Context context = getContext();
@@ -64,10 +73,17 @@ public class DashboardFragment extends Fragment implements RecyclerViewInterface
 
     private void setUpList(ArrayList<ArrayList<String>> selectAll_result) {
         postTModels.clear();
-        Log.d("DASHBOARD FRAGMENT PRINT FIRST LINE OF SELECTALL   ", "RESULT ++++");
+        gso = new GoogleSignInOptions.Builder(GoogleSignInOptions.DEFAULT_SIGN_IN).requestEmail().build();
+        gsc = GoogleSignIn.getClient(requireContext(),gso);
+        GoogleSignInAccount acct = GoogleSignIn.getLastSignedInAccount(requireContext());
+        String email = acct.getEmail().toString();
+        String user_id = email.substring(0,email.indexOf("@"));
+
         for (int i = 0; i < selectAll_result.size() ; i++) {
-            postTModels.add(new PostTModel(selectAll_result.get(i).get(0), selectAll_result.get(i).get(1),
-                    selectAll_result.get(i).get(2), selectAll_result.get(i).get(3), selectAll_result.get(i).get(4), selectAll_result.get(i).get(5), selectAll_result.get(i).get(6)));
+            if (selectAll_result.get(i).get(6).equals(user_id)) {
+                postTModels.add(new PostTModel(selectAll_result.get(i).get(0), selectAll_result.get(i).get(1),
+                        selectAll_result.get(i).get(2), selectAll_result.get(i).get(3), selectAll_result.get(i).get(4), selectAll_result.get(i).get(5), selectAll_result.get(i).get(6)));
+            }
         }
     }
     @Override
