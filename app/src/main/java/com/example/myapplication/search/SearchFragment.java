@@ -8,6 +8,7 @@ import android.util.Log;
 import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
+import android.widget.Button;
 import android.widget.Toast;
 
 import androidx.annotation.NonNull;
@@ -19,6 +20,7 @@ import androidx.recyclerview.widget.RecyclerView;
 
 import com.example.myapplication.App;
 import com.example.myapplication.R;
+import com.example.myapplication.createPostActivity;
 import com.example.myapplication.databinding.FragmentSearchBinding;
 
 import java.util.ArrayList;
@@ -37,6 +39,16 @@ public class SearchFragment extends Fragment implements RecyclerViewInterface {
         binding = FragmentSearchBinding.inflate(inflater, container, false);
         View root = binding.getRoot();
         View view = inflater.inflate(R.layout.fragment_search, container, false);
+
+        // add post button here
+        Button addpost = view.findViewById(R.id.button);
+        addpost.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View view) {
+                Intent intent = new Intent(getActivity(), createPostActivity.class);
+                startActivity(intent);
+            }
+        });
 
         //setup connection
         Context context = getContext();
