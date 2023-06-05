@@ -57,7 +57,11 @@ public class SearchFragment extends Fragment implements RecyclerViewInterface {
         System.out.println("Here");
         System.out.println(selectAll_result);
 
-        setUpList(selectAll_result);
+        for (int i = selectAll_result.size()-1; i > 0 ; i--) {
+            postTModels.add(new PostTModel(selectAll_result.get(i).get(0), selectAll_result.get(i).get(1),
+                    selectAll_result.get(i).get(2), selectAll_result.get(i).get(3), selectAll_result.get(i).get(4), selectAll_result.get(i).get(5), selectAll_result.get(i).get(6)));
+           }
+
         //search bar here
         searchView = view.findViewById(R.id.searchView);
         searchView.clearFocus();

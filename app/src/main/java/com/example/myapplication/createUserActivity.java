@@ -50,11 +50,13 @@ public class createUserActivity extends AppCompatActivity {
                             @Override
                             public void onDateSet(DatePicker view, int year, int month, int dayOfMonth) {
                                 // Do something with the selected date
+                                Log.d("BIRTHDAY:", String.format("%d/%d/%d", dayOfMonth, month+1, year));
+                                user_data[3] = String.format("%d/%d/%d", dayOfMonth, month+1, year);
                             }
                         },
                         year, month, day);
                 datePickerDialog.show();
-                user_data[3] = String.format("%d/%d/%d", day, month, year);
+
             }
         });
         Context context = getBaseContext();
