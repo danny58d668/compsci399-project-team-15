@@ -7,14 +7,15 @@
     tools:context=".IntroPage">
 
     <ImageView
-        android:id="@+id/imageView2"
+        android:id="@+id/imageView23"
         android:layout_width="330dp"
         android:layout_height="496dp"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.493"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent"
-        app:layout_constraintVertical_bias="0.222"
+        app:layout_constraintVertical_bias="0.221"
         app:srcCompat="@drawable/logo" />
 
     <TextView
