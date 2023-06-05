@@ -48,7 +48,7 @@ To run the app in Android Studio, follow these steps:
    - Choose any device and click next
    - select a system image where choose a release name (e.g., Nougat) and API level 24.
    - click the download button after Nougat.
-   - 
+   
    ![image](https://github.com/uoa-compsci399-s1-2023/project-team-15/assets/64885313/65284dc3-21c5-4ec1-9590-516cb65981b3)
    - Once the download has finsihed click the finish button.
    - CLick next and click finsih.
