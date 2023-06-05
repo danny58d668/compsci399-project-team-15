@@ -1,11 +1,12 @@
 # project-team-15
 project-team-15 created by GitHub Classroom
 # Project Title
-StudyPal
-Brief description of the project. The description should be clear enough for someone who is unfamiliar with the project to understand what it is and what it does.
-Studypal is the mobile application, which let user to 
-# Getting Started
-These instructions will get you a copy of the project up and running on your local machine for development and testing purposes.
+StudyPal \n
+Studypal is a mobile application that allow valid auckland university student to find a study partner to study with.
+Features:
+Once into the app>>
+a user can add a post where the user can add the details of the post such as course name, description, location etc. >> which will be added to post pool with other posts.
+>> the user can delete thier post and search the post of others.
 
 # Prerequisites
 What things you need to install the software and how to install them.
@@ -17,13 +18,15 @@ Android SDK
 Installing
 A step by step series of examples that tell you how to get a development environment running.
 
+# Run the app
 how to run the app in the android studio:
 
-git clone https://github.com/yourusername/your-repo.git
+git clone https://github.com/uoa-compsci399-s1-2023/project-team-15.git
 Open the project in Android Studio.
+Install the emulator: 
+Select any device>> select release name Nougat and API level 24>>>
 Run the project on the emulator or a physical device.
-Running the tests
-Explain how to run the automated tests for this system.
+
 
 # Deployment
 Add additional notes about how to deploy this on a live system.
