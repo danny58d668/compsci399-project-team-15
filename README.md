@@ -54,7 +54,15 @@ To run the app in Android Studio, follow these steps:
    - CLick next and click finsih.
 11. Run the project on the emulator by clicking the green play button.
    
-   ![image](https://github.com/uoa-compsci399-s1-2023/project-team-15/assets/64885313/68ab42e6-226e-4675-ae92-e890fec6ffea)
+    ![image](https://github.com/uoa-compsci399-s1-2023/project-team-15/assets/64885313/68ab42e6-226e-4675-ae92-e890fec6ffea)   
+12. Open the Gradle menu:
+   On the right side of the Android Studio interface, you'll see a tab named Gradle. Click on it to open the Gradle menu.
+
+13. Run signingReport:
+   In the Gradle menu, you'll see a tree of tasks. Navigate to your-app-module -> Tasks -> android -> signingReport. Double click on signingReport. This will run the Gradle task that will generate the SHA-1 fingerprint for your debug key.
+
+14. View the output:
+   After running signingReport, you'll see an output in the 'Run' tab at the bottom of Android Studio. This output includes the SHA-1 fingerprint for your debug key.
 
 ## Built With
 - Android Studio - The IDE used
