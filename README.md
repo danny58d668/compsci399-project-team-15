@@ -21,6 +21,9 @@ Follow these steps to set up the development environment:
 2. Download and install Java JDK 11.
 3. Install the Android SDK.
 
+## Project Management tool
+ - [Jira](https://studypal-399.atlassian.net/jira/software/projects/STUD/boards/1/roadmap)
+
 ## Running the App
 To run the app in Android Studio, follow these steps:
 1. Clone the project repository:
