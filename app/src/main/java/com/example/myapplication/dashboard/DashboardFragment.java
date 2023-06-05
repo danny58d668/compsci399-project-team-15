@@ -16,6 +16,7 @@ import com.example.myapplication.App;
 import com.example.myapplication.databinding.FragmentDashboardBinding;
 import android.content.Intent;
 import android.widget.Button;
+import android.widget.TextView;
 
 import java.util.ArrayList;
 
@@ -35,6 +36,8 @@ public class DashboardFragment extends Fragment implements RecyclerViewInterface
     Post_Dash_RecyclerViewAdapter adapter;
     GoogleSignInOptions gso;
     GoogleSignInClient gsc;
+
+    TextView noOfPost;
 
     public View onCreateView(@NonNull LayoutInflater inflater, ViewGroup container, Bundle savedInstanceState) {
 
@@ -66,8 +69,14 @@ public class DashboardFragment extends Fragment implements RecyclerViewInterface
         // set up adapter
         adapter = new Post_Dash_RecyclerViewAdapter(context, postTModels, this);
         recyclerView.setAdapter(adapter);
-        GridLayoutManager gridLayoutManager = new GridLayoutManager(context, 2);
+        GridLayoutManager gridLayoutManager = new GridLayoutManager(context, 1);
         recyclerView.setLayoutManager(gridLayoutManager);
+        noOfPost = binding.getRoot().findViewById(R.id.tt);
+
+        String num = String.valueOf(postTModels.size());
+
+        String ff = "Total number of\n your post: ".concat(num);
+        noOfPost.setText(ff);
         return root;
     }
 

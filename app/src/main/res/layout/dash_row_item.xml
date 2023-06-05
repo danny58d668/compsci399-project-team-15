@@ -21,16 +21,15 @@
         >
 
         <RelativeLayout
-            android:layout_width="408dp"
-            android:layout_height="211dp"
-            android:padding="15dp"
-            android:background="@drawable/border_bg">
+            android:layout_width="399dp"
+            android:layout_height="243dp"
+            android:background="@drawable/border_bg"
+            android:padding="15dp">
 
             <ImageView
                 android:id="@+id/dimg"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:layout_centerInParent="true"
                 tools:srcCompat="@tools:sample/avatars" />
 
             <TextView
@@ -50,7 +49,9 @@
                 android:layout_below="@id/dnam"
                 android:layout_centerHorizontal="true"
                 android:layout_marginTop="27dp"
+                android:ellipsize="end"
                 android:gravity="center"
+                android:maxLines="1"
                 android:text="des" />
 
             <TextView
@@ -72,6 +73,7 @@
                 android:layout_marginTop="27dp"
                 android:gravity="center"
                 android:text="role" />
+
             <TextView
                 android:id="@+id/dloc"
                 android:layout_width="wrap_content"

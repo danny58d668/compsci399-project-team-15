@@ -6,12 +6,15 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     tools:context=".dashboard.DashboardFragment"
-    android:id="@+id/fragment_dashboard">
+    android:id="@+id/fragment_dashboard"
+    >
 
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="match_parent"
-        android:orientation="vertical">
+        android:orientation="vertical"
+        tools:layout_editor_absoluteX="26dp"
+        tools:layout_editor_absoluteY="-67dp">
 
         <!-- Button container -->
         <LinearLayout
@@ -21,28 +24,73 @@
             android:padding="16dp">
 
             <!-- Add post button -->
+
             <Button
                 android:id="@+id/add_post_button"
-                android:layout_width="450dp"
+                android:layout_width="383dp"
                 android:layout_height="wrap_content"
+                android:layout_margin="10dp"
                 android:layout_weight="1"
-                android:text="Add Post"
-                android:layout_margin="10dp"/>
-
+                android:text="Add Post" />
 
         </LinearLayout>
         <!-- Post list -->
+
+        <TextView
+            android:id="@+id/textView4"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:text="My dashboard"
+            android:textColor="@color/black"
+            android:textSize="20dp"
+            android:textStyle="bold" />
+
+
+        <!--<View
+            android:id="@+id/myRectView"
+            android:layout_width="154dp"
+            android:layout_height="102dp"
+            android:background="@drawable/dashviewcount" />-->
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <View
+                android:layout_width="wrap_content"
+                android:layout_height="60dp"
+                android:layout_alignParentStart="true"
+                android:layout_alignParentEnd="true"
+                android:layout_marginStart="134dp"
+                android:layout_marginEnd="123dp"
+                android:background="@drawable/dashviewcount"></View>
+
+            <TextView
+                android:id="@+id/tt"
+                android:layout_width="138dp"
+                android:layout_height="53dp"
+                android:padding="4dp"
+                android:layout_alignParentStart="true"
+                android:layout_alignParentEnd="true"
+                android:layout_marginStart="139dp"
+                android:layout_marginEnd="134dp"
+                android:text="num"
+                android:gravity="center"
+                android:textColor="@color/white" />
+        </RelativeLayout>
 
         <androidx.recyclerview.widget.RecyclerView
             android:id="@+id/recyclerview2"
             android:layout_width="match_parent"
             android:layout_height="0dp"
+            android:layout_margin="4dp"
             android:layout_weight="1"
-            android:dividerHeight="16dp"
-            android:layout_margin="4dp" />
+            android:dividerHeight="16dp" />
+
         <View
             android:layout_width="match_parent"
-            android:layout_height="45dp"/>
+            android:layout_height="45dp" />
     </LinearLayout>
 
 </androidx.constraintlayout.widget.ConstraintLayout>
