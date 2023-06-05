@@ -1,22 +1,23 @@
 # project-team-15
 project-team-15 created by GitHub Classroom
-Project Title
+# Project Title
+StudyPal
 Brief description of the project. The description should be clear enough for someone who is unfamiliar with the project to understand what it is and what it does.
-
+Studypal is the mobile application, which let user to 
 # Getting Started
 These instructions will get you a copy of the project up and running on your local machine for development and testing purposes.
 
 # Prerequisites
 What things you need to install the software and how to install them.
 
-For example:
-Android Studio
-Java JDK 11
+such as:
+Download the latest version of Android Studio: https://developer.android.com/studio
+Download the Java JDK 11: https://www.oracle.com/java/technologies/downloads/
 Android SDK
 Installing
 A step by step series of examples that tell you how to get a development environment running.
 
-Clone the repository:
+how to run the app in the android studio:
 
 git clone https://github.com/yourusername/your-repo.git
 Open the project in Android Studio.
