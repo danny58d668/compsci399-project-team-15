@@ -1,51 +1,76 @@
-# project-team-15
-project-team-15 created by GitHub Classroom
-# Project Title
-StudyPal \n
-Studypal is a mobile application that allow valid auckland university student to find a study partner to study with.
-Features:
-Once into the app>>
-a user can add a post where the user can add the details of the post such as course name, description, location etc. >> which will be added to post pool with other posts.
->> the user can delete thier post and search the post of others.
+# Project Team 15
+**StudyPal**
 
-# Prerequisites
-What things you need to install the software and how to install them.
+StudyPal is a mobile application that allows valid Auckland University students to find a study partner to study with.
 
-such as:
-Download the latest version of Android Studio: https://developer.android.com/studio
-Download the Java JDK 11: https://www.oracle.com/java/technologies/downloads/
-Android SDK
-Installing
-A step by step series of examples that tell you how to get a development environment running.
+## Features
+Once inside the app, users can:
+- Add a study post with details such as course name, description, and location, which will be added to the post pool along with other posts.
+- Delete their own posts.
+- Search for posts made by other users.
 
-# Run the app
-how to run the app in the android studio:
+## Prerequisites
+To install and run the software, you will need:
+- [Android Studio](https://developer.android.com/studio) (latest version)
+- [Java JDK 11](https://www.oracle.com/java/technologies/downloads/)
+- Android SDK
 
-git clone https://github.com/uoa-compsci399-s1-2023/project-team-15.git
-Open the project in Android Studio.
-Install the emulator: 
-Select any device>> select release name Nougat and API level 24>>>
-Run the project on the emulator or a physical device.
+## Installation
+Follow these steps to set up the development environment:
+1. Download and install the latest version of Android Studio.
+2. Download and install Java JDK 11.
+3. Install the Android SDK.
 
+## Running the App
+To run the app in Android Studio, follow these steps:
+1. Clone the project repository:
+   ```
+   git clone https://github.com/uoa-compsci399-s1-2023/project-team-15.git
+   ```
+2. Open the project in Android Studio.
+3. Click the build hammer icon to build the project. 
 
-# Deployment
-Add additional notes about how to deploy this on a live system.
+    ![image](https://github.com/uoa-compsci399-s1-2023/project-team-15/assets/64885313/3cb40ce5-b9cc-4897-885e-b64da8c3d253)
+4. Define a valid SDK location with an ANDROID_HOME environment variable or by setting the sdk.dir path in your project's local properties file. (Choose any directory as you wish)
+   - Click Graddle script on your left side of the project and go to local properties and change the directory.
+5. Click the build hammer again wait for the build to finish.
+6 Click on Add Configuration.
 
-# Built With
-Android Studio - The IDE used
-Gradle - Dependency Management
-Your Libraries - Used Libraries
-# Contributing
-Please read CONTRIBUTING.md for details on our code of conduct, and the process for submitting pull requests to us.
+   ![image](https://github.com/uoa-compsci399-s1-2023/project-team-15/assets/64885313/9117eed2-6cc7-40a1-9845-9dd7786fb4c8)
+7. Click add new and click android app.
+8. Change the module and click ok.
 
-# Versioning
-We use SemVer for versioning.
+   ![image](https://github.com/uoa-compsci399-s1-2023/project-team-15/assets/64885313/98a778da-8bed-4afd-952d-b09ecd141cd1)
+9. Click on drowpmenu to open device manager(your will show device manager)
 
-# Authors
-Your Name - Initial work - YourUsername
-See also the list of contributors who participated in this project.
+   ![image](https://github.com/uoa-compsci399-s1-2023/project-team-15/assets/64885313/954e8526-d0b3-4ca1-995f-526d3ffa02be)
+10. Under Virtual, click create device.
+   - Choose any device and click next
+   - select a system image where choose a release name (e.g., Nougat) and API level 24.
+   - click the download button after Nougat.
+   - 
+   ![image](https://github.com/uoa-compsci399-s1-2023/project-team-15/assets/64885313/65284dc3-21c5-4ec1-9590-516cb65981b3)
+   - Once the download has finsihed click the finish button.
+   - CLick next and click finsih.
+11. Run the project on the emulator by clicking the green play button.
+   
+   ![image](https://github.com/uoa-compsci399-s1-2023/project-team-15/assets/64885313/68ab42e6-226e-4675-ae92-e890fec6ffea)
 
-# Acknowledgments
-Hat tip to anyone whose code was used
-Inspiration
-etc.
+## Built With
+- Android Studio - The IDE used
+- Gradle - Dependency Management
+
+## Technology used
+- back end - java
+- Front end - java and xml
+- database - SQLite 
+
+## Future Plans
+- Build a chat system on this application, so user can privately discuss and share thier personal details to each other.
+
+## Authors
+See the list of [contributors](https://github.com/uoa-compsci399-s1-2023/project-team-15/contributors) who participated in this project.
+
+## Acknowledgments
+- Learn about recyclerView https://www.youtube.com/watch?v=Mc0XT58A1Z4
+- Learn animantion of the screen https://www.youtube.com/watch?v=f7LFSFatQ1E&list=PLbKub4Jss9oWpmtxAPJ_q9Y_W89D6GeYs&index=6
