@@ -47,8 +47,7 @@ public class MyAccountFragment extends Fragment {
         gender = view.findViewById(R.id.accountGender);
         DOB = view.findViewById(R.id.accountDOB);
         major = view.findViewById(R.id.accountMajor);
-        tutorPost = view.findViewById(R.id.accountNumOfTutors);
-        studentPost = view.findViewById(R.id.accountNumOfStudents);
+
 
         gso = new GoogleSignInOptions.Builder(GoogleSignInOptions.DEFAULT_SIGN_IN).requestEmail().build();
         gsc = GoogleSignIn.getClient(requireContext(), gso);
@@ -59,9 +58,7 @@ public class MyAccountFragment extends Fragment {
         Context context = getContext();
         App app = new App(context);
         ArrayList<String> userDetails = app.get_user_details(user_id, context);
-        ArrayList<ArrayList<String>> numPosts = app.get_user_post_data(user_id, context);
-        tutorPost.setText(numPosts.get(0).get(0));
-        studentPost.setText(numPosts.get(1).get(0));
+
         Log.d("user id: ", user_id);
         Log.d("userDetails", userDetails.toString());
 
