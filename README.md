@@ -67,11 +67,10 @@ To run the app in Android Studio, follow these steps:
 14. View the output:
    After running signingReport, you'll see an output in the 'Run' tab at the bottom of Android Studio. This output includes the SHA-1 fingerprint for your debug key.
 
-15.Update database
-    Run the app first, then go to device file exploer, data>user>0> com.example.myapplication > databases
-    upload database from src/main/java/com/example/myapplication/StudyPal.db, relaunch the app to connect with the correct database
-
-
+15. Update database
+    - Run the app first, then go to device file exploer, data>user>0> com.example.myapplication > databases
+    - Upload database from src/main/java/com/example/myapplication/StudyPal.db, relaunch the app to connect with the correct database
+  
 ## Built With
 - Android Studio - The IDE used
 - Gradle - Dependency Management
